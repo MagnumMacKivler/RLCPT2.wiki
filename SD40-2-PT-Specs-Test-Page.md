@@ -45,6 +45,7 @@ Minimum Weight | N/A
 Maximum Weight | N/A
 Model Base Speed | N/A
 Geared Top Speed | N/A
+Fuel Saver | N/A
 
 
 
