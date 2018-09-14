@@ -1,5 +1,3 @@
-this may need to be split up between the specific prime mover and the locomotive, as it may be a bit annoying to copy paste all the engine info for each locomotive
-
 The SD40-2 was introduced by EMD in 1972.
 
 ## PT-Specific Information
