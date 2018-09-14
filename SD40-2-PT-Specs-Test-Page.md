@@ -16,6 +16,7 @@ Dynamic Braking Throttle | N/A
 Head-End Power | N/A
 HEP HP Consumption | N/A
 HEP Standby/Run | N/A
+Fuel Saver | N/A
 
 ---
 
@@ -45,7 +46,6 @@ Minimum Weight | N/A
 Maximum Weight | N/A
 Model Base Speed | N/A
 Geared Top Speed | N/A
-Fuel Saver | N/A
 
 
 
