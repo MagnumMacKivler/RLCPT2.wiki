@@ -13,3 +13,7 @@ Fairbanks-Morse (FM) / Canadian Locomotive Company (CLC)
 Baldwin Locomotive Works (BLW) / Baldwin-Lima-Hamilton (BLH)
 
 Morrison-Knudsen (MK) / MotivePower Inc. (MPI)
+
+Nation Rail Equipment (NRE)
+
+Brookville Locomotive Company (BLC) / Brookville Equipment Corporation (BEC)
