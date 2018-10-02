@@ -1,6 +1,6 @@
 Diesel-electric locomotives have been the backbone of the North American railroad since the 1950s. Making their debut in the North American market in the 1920s and 30s, the diesel-electric would grow over the years from a novel alternative to steam for small switching operations to becoming the unchallenged standard for nearly every branch of railroad service both in North America and in many places around the world.
 
-## What makes a Diesel-Electric?
+## What makes a diesel-electric?
 
 A diesel-electric, as the name suggests, uses a _diesel engine_ as its main power source. These engines come in a variety of shapes and sizes, and are discussed in greater detail **here.** What makes a diesel-electric different from any other kind of diesel locomotive is how the power from the diesel engine is transmitted to the wheels. Where a diesel-mechanical locomotive might use a clutch and gearbox to connect the engine to the wheels or a diesel-hydraulic might use a hydraulic torque converter, a diesel-electric uses a _generator and motors_ to transmit the power.
 
