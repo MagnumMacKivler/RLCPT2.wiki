@@ -1,4 +1,4 @@
-##General Information
+## General Information
 
 How a Diesel-Electric Locomotive Works
 
@@ -6,7 +6,7 @@ Categorizing a Locomotive
 
 The Builders
 
-##Nitty Gritty
+## Nitty Gritty
 
 Locomotive Diesel Engines
 
@@ -18,6 +18,6 @@ Air Brakes
 
 Dynamic Brakes
 
-##RLC Platinum
+## RLC Platinum
 
 Configuring RLC PT2 Locomotives
