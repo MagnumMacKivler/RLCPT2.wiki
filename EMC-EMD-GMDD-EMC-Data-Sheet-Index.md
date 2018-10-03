@@ -1,0 +1,86 @@
+<Write a description of EMD's megahistory here>
+
+## Locomotives by type
+
+Switchers
+* NW2/TR2
+* SW7
+* SW8
+* SW9
+* SW1200
+* SW900
+* SW1500
+* SW1000
+* SW1001
+* MP15DC
+* MP15AC
+
+Carbody Units (Passenger)
+* E3
+* E4
+* E5
+* E6
+* E7
+* E8
+* E9
+* FL9
+Carbody Units (Freight)
+* FT
+* F2
+* F3
+* F7
+* F9
+General Purpose (GP) Series
+* GP7
+* GP9
+* GP18
+* GP20
+* GP30
+* GP35
+* GP38
+* GP40
+* GP38-2
+* GP40-2
+* GP50
+* GP60
+
+Special Duty / Standard Duty (SD) Series
+* SD7
+* SD9
+* SD18
+* SD24
+* SD35/SDP35
+* SD38
+* SD40/SDP40
+* SD45/SDP45
+* SD38-2
+* [SD40-2/SD40-2F](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40-2)
+* SD45-2
+* SD50/SD50F
+* SD60/SD60F
+* SD60M/SD60I
+* SD60MAC
+* SD70
+* SD70M/SD70I
+* SD70MAC
+* SD80MAC
+* SD90MAC-H
+* SD9043-MAC
+* SD70M-2
+* SD70ACe
+* SD70ACe-T4
+
+Cowl Units
+* FP45
+* F45
+* SDP40F
+* F40PH
+* F40C
+* F40PH-2
+* F59PH/F59PHI
+
+Miscellaneous
+* BL2
+* DD35/DD35A
+* DDA40X
+
