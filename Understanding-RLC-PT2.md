@@ -1,6 +1,6 @@
 ## General Information
 
-How a Diesel-Electric Locomotive Works
+[How a Diesel-Electric Locomotive Works](https://github.com/MagnumMacKivler/RLCPT2/wiki/How-a-Diesel-Electric-Locomotive-Works)
 
 Categorizing a Locomotive
 
