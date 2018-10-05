@@ -1,9 +1,77 @@
-ALCO-GE / ALCO Products:
-* RS1
-* RSC1
-* RSD1
-* RS2
-* [RS3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS3)
-* RSC3
-* RSD4
-* RSD5
+📄 Denotes a "paper" engine: something that was designed and catalogued, but never built.
+Switchers
+* HH-660
+* HH-900
+* HH-1000
+* S-1
+* S-2
+* S-3
+* S-4
+* S-5
+* S-6
+* SB-8/SSB-9
+* T-6
+* S-7
+* S-10
+* S-11
+* S-12
+* S-13
+
+Carbody Units (Passenger)
+* DL-109
+* PA-1
+* PA-2
+* FPA-2
+* FPA-4
+
+Road Switcher (RS) Series
+* RS-1
+* RSC-1
+* RSD-1
+* RS-2
+* [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS3)
+* RSC-3
+* RSD-4
+* RSD-5
+* RSD-7
+* RS-10
+* RS-11/RS-18/RS-36
+* RSD-12
+* RSC-13
+* RSD-15/RSD-17
+* RS-23
+* RSC-24
+* RS-27
+* RSD-35 (DL535)
+
+Century Series
+* C415
+* C420
+* C424
+* C425
+* C430
+* C620 📄
+* C624 📄
+* C628
+* C630
+* C630M
+* C636
+* C855
+
+M Series (M-Liners)
+* M630
+* M636
+* M640
+* M420
+* M430 📄
+
+LRC Series
+*LRC-2
+*LRC-3
+
+HRC Series
+* HR-406 📄
+* HR-412
+* HR-416 📄
+* HR-616
+* HR-618 📄
