@@ -22,7 +22,7 @@ Generator Max Current | 3000 Amps
 Max Traction Motor (TM) Current | 1500 Amps
 Max Continuous TM Current | 1150 Amps ⚠
 Factor of Adhesion | 25%
-Transition Mode | Automatic with Selector 
+Transition Mode | Manual with Selector (2)
 Transition Groups | 2, 2, 1, 1
 Transition Shunts | 1, 0.75, 1, 0.75
 Generator Transition | No
@@ -48,3 +48,5 @@ Load Ramp Speed | 10 Amps/Tick
 ⚠: Not Verified or Educated Guess
 
 (1): Later units were built with G or even H blocks.
+
+(2): "Automatic with Selector" was optional on early units, and standard on later units.
