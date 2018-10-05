@@ -67,6 +67,7 @@ M Series (M-Liners)
 * M636
 * M640
 * M420
+* M424
 * M430 📄
 
 LRC Series
