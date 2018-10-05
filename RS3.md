@@ -46,4 +46,5 @@ Load Ramp Speed | 10 Amps/Tick
 ### Notes
 
 ⚠: Not Verified or Educated Guess
+
 (1): Later units were built with G or even H blocks.
