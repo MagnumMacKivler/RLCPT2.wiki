@@ -24,12 +24,14 @@ Carbody Units (Passenger)
 * E8
 * E9
 * FL9
+
 Carbody Units (Freight)
 * FT
 * F2
 * F3
 * F7
 * F9
+
 General Purpose (GP) Series
 * GP7
 * GP9
