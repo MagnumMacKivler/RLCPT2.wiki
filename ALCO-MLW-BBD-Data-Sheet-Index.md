@@ -1,4 +1,6 @@
 📄 Denotes a "paper" engine: something that was designed and catalogued, but never built.
+🛠 Denotes a notable rebuild.
+
 
 Switchers
 * HH-660
@@ -25,6 +27,7 @@ Carbody Units (Passenger)
 * PA-3 📄
 * FPA-2
 * FPA-4
+* PA-4 🛠
 
 Road Switcher (RS) Series
 * RS-1
