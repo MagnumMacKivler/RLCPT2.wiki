@@ -26,9 +26,16 @@ Carbody Units (Passenger)
 * PA-1
 * PA-2
 * PA-3 📄
+* PA-4 🛠
 * FPA-2
 * FPA-4
-* PA-4 🛠
+
+Carbody Units (Freight)
+
+* DL-202 (Black Maria)
+* FA-1
+* FA-2
+* FA-3 📄
 
 Road Switcher (RS) Series
 * RS-1
@@ -77,6 +84,7 @@ M Series (M-Liners)
 * M430 📄
 
 LRC Series
+* LRC-1
 * LRC-2
 * LRC-3
 
