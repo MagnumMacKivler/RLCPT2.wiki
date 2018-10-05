@@ -36,6 +36,7 @@ Carbody Units (Freight)
 * FA-1
 * FA-2
 * FA-3 📄
+* FA-4 📄
 
 Road Switcher (RS) Series
 * RS-1
@@ -72,16 +73,16 @@ Century Series
 * C630
 * C630M
 * C636
-* C643H (DH643)
+* C643-H (DH643)
 * C855
 
 M Series (M-Liners)
-* M630
-* M636
-* M640
 * M420
 * M424
 * M430 📄
+* M630
+* M636
+* M640
 
 LRC Series
 * LRC-1
