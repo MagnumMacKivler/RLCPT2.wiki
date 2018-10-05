@@ -71,8 +71,8 @@ M Series (M-Liners)
 * M430 📄
 
 LRC Series
-*LRC-2
-*LRC-3
+* LRC-2
+* LRC-3
 
 HRC Series
 * HR-406 📄
