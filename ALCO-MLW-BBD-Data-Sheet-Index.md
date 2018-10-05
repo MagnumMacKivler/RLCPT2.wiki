@@ -4,6 +4,8 @@
 
 
 Switchers
+* HH-300
+* HH-600
 * HH-660
 * HH-900
 * HH-1000
@@ -13,7 +15,6 @@ Switchers
 * S-4
 * S-5
 * S-6
-* SB-8/SSB-9
 * T-6
 * S-7
 * S-10
@@ -31,7 +32,6 @@ Carbody Units (Passenger)
 * FPA-4
 
 Carbody Units (Freight)
-
 * DL-202 (Black Maria)
 * FA-1
 * FA-2
