@@ -1,4 +1,4 @@
-ALCO / ALCO Products:
+ALCO-GE / ALCO Products:
 * RS1
 * RSC1
 * RSD1
