@@ -12,7 +12,7 @@ Fairbanks-Morse (FM) / Canadian Locomotive Company (CLC)
 
 Baldwin Locomotive Works (BLW) / Baldwin-Lima-Hamilton (BLH)
 
-Morrison-Knudsen (MK) / MotivePower Inc. (MPI)
+[Morrison-Knudsen (MK) / MotivePower Inc. (MPI)]https://github.com/MagnumMacKivler/RLCPT2/wiki/MK-MPI-Data-Sheet-Index
 
 Nation Rail Equipment (NRE)
 
