@@ -1,11 +1,11 @@
-Please write description for RS3 here, Flak.
+The RS-3, introduced in 1950, was Alco's first real road switcher after pioneering the class in the mid-40's with the RS-1. Powered by Alco's infamous 244 engine, the locomotive was plagued by mechanical failures from the start; Despite the engine's shortcomings, when maintained properly the RS-3 was a notoriously good puller and was heavily sought after by engineers. Having a significant production run of 1418 units (Alco's largest ever), you'd be mistaken to think they're a common sight, currently as it stands there are only six original RS-3s in revenue service.
 
 
 ## PT-Specific Information 
 
 General Info | -
 -|-
-Prime Mover | ALCO 12-244D
+Prime Mover | ALCO 12-244D (1)
 Horsepower | 1600
 Truck Type | AAR Type B
 Axles | 4
@@ -24,7 +24,7 @@ Max Continuous TM Current | 1150 Amps ⚠
 Factor of Adhesion | 25%
 Transition Mode | Automatic with Selector 
 Transition Groups | 2, 2, 1, 1
-Transition Shunts | 1, 0.75, 0.75
+Transition Shunts | 1, 0.75, 1, 0.75
 Generator Transition | No
 Traction Control | APR
 Dynamic Braking (DB) Mode (if used) | Fixed Cooling
@@ -46,3 +46,4 @@ Load Ramp Speed | 10 Amps/Tick
 ### Notes
 
 ⚠: Not Verified or Educated Guess
+(1):
