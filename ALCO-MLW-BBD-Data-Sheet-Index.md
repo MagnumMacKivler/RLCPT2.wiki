@@ -43,6 +43,8 @@ Road Switcher (RS) Series
 * RS-23
 * RSC-24
 * RS-27
+* RS-32
+* RSD-33 📄
 * RSD-35 (DL-535E)
 
 Century Series
