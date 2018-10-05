@@ -19,9 +19,10 @@ Switchers
 * S-13
 
 Carbody Units (Passenger)
-* DL-109
+* DL-103/105/107/109
 * PA-1
 * PA-2
+* PA-3 📄
 * FPA-2
 * FPA-4
 
@@ -30,6 +31,7 @@ Road Switcher (RS) Series
 * RSC-1
 * RSD-1
 * RS-2
+* RSC-2
 * [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS3)
 * RSC-3
 * RSD-4
