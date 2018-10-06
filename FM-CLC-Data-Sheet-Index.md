@@ -1,3 +1,5 @@
+![Monk where's the Train Master?](https://www.american-rails.com/images/FM_Logo.jpg)
+
 Switchers
 * H10-44
 * [H12-44](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-12-44)
