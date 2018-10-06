@@ -33,7 +33,7 @@ Carbody Units (Freight)
 * F9
 
 General Purpose (GP) Series
-* GP7
+* [GP7](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP7)
 * GP9
 * GP18
 * GP20
