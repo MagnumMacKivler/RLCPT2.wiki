@@ -1,3 +1,5 @@
+![You play the guitar on the E-M-D](http://www.trainweb.org/oldtimetrains/GMD/GMdd.jpg)
+
 <Write a description of EMD's megahistory here>
 
 ## Locomotives by type
