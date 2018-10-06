@@ -14,6 +14,6 @@ Baldwin Locomotive Works (BLW) / Baldwin-Lima-Hamilton (BLH)
 
 [Morrison-Knudsen (MK) / MotivePower Inc.](https://github.com/MagnumMacKivler/RLCPT2/wiki/MK-MPI-Data-Sheet-Index)
 
-Nation Rail Equipment (NRE)
+National Railway Equipment (NRE)
 
 Brookville Locomotive Company (BLC) / Brookville Equipment Corporation (BEC)
