@@ -73,6 +73,7 @@ Century Series
 * C630
 * C630M
 * C636
+* C636F/C636P 📄
 * C643-H (DH643)
 * C855
 
