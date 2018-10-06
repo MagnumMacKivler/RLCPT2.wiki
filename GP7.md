@@ -1,3 +1,8 @@
+![A typical GP7](http://trainiax.net/drawings/55-emd/gp7-8/55-emd-gp7-db.GIF)
+_Image Copyright 2014 Michael Eby_
+
+The GP7 was introduced in 1949 as the first locomotive in EMD's famous General Purpose (GP) series. Learning from their previous offering, the BL2, EMD cut away enough of the carbody to allow full-length walkways on either side, similar to how most switcher locomotives were set up. The GP7 was marketed for road freight service as well as switching, with options for steam generators and gearing up to 89 mph for passenger service.
+
 ## PT-Specific Information 
 
 General Info | -
@@ -8,7 +13,7 @@ Truck Type | EMD "Blomberg" B
 Axles | 4
 Traction Motors | 4
 Minimum Weight | 240000 lbs
-Maximum Weight | 270000 lbs
+Maximum Weight | 270000 lbs ⚠
 Model Base Speed | 65 MPH
 
 ---
@@ -17,15 +22,15 @@ Electrical System | -
 -|-
 Generator Max Current | 3000 Amps
 Max Traction Motor (TM) Current | 1500 Amps
-Max Continuous TM Current | 1050 Amps
+Max Continuous TM Current | 825 Amps
 Factor of Adhesion | 25%
 Transition Mode | Automatic with Selector 
-Transition Groups | 2, 2, 1, 1
-Transition Shunts | 1, 0.75, 1, 0.75
+Transition Groups | 2, 1
+Transition Shunts | 1, 1
 Generator Transition | No
-Traction Control | APR + Sand
+Traction Control | APR
 Dynamic Braking (DB) Mode (if used) | Proportional Cooling
-DB Max Rated Current | 700 Amps
+DB Max Rated Current | 600 Amps
 DB Fixed Cooling Throttle | N/A
 Blended Braking | No
 
@@ -39,3 +44,6 @@ HEP Standby/Run Mode | N/A
 Load Ramp Speed | 2 Amps/Tick
 
 ---
+
+Notes:
+⚠: Not Verified or Educated Guess
