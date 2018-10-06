@@ -1,3 +1,5 @@
+![Almost makes you want to yell](https://upload.wikimedia.org/wikipedia/en/c/cb/American_locomotive_co_logo.png)
+
 📄 Denotes a "paper" engine: something that was designed and catalogued, but never built.
 
 🛠 Denotes a notable rebuild.
