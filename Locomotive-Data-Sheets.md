@@ -8,7 +8,7 @@ Modeling a diesel-electric locomotive accurately is no simple task. The amount o
 
 General Electric Transportation (GE)
 
-Fairbanks-Morse (FM) / Canadian Locomotive Company (CLC)
+[Fairbanks-Morse (FM) / Canadian Locomotive Company (CLC)](https://github.com/MagnumMacKivler/RLCPT2/wiki/FM-CLC-Data-Sheet-Index)
 
 Baldwin Locomotive Works (BLW) / Baldwin-Lima-Hamilton (BLH)
 
