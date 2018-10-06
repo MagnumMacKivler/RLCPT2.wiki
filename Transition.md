@@ -13,12 +13,12 @@ There are two kinds of transition: _Motor Transition_ and _Generator Transition.
 Motor transition is the changing of the traction motor connections to allow the locomotive to operate over a wider range of speeds. You'll often hear words thrown about like "Series-Parallel" and "Parallel-Shunt" if you read into locomotive manuals, but it can be a bit tricky to understand.
 
 Let's examine a 4-motor locomotive setup. We'll assume the generator can put out 3000 Amps peak, and that the motors can take 1500 Amps peak (The GP38 has this exact setup). 4-motor locomotives can have 6 different transition states depending on the locomotive's purpose and function. Those 6 states are:
-1 Series
-2 Series Shunt
-3 Series-Parallel
-4 Series-Parallel Shunt
-5 Parallel
-6 Parallel Shunt
+1. Series
+2. Series Shunt
+3. Series-Parallel
+4. Series-Parallel Shunt
+5. Parallel
+6. Parallel Shunt
 
 To begin, let's examine a locomotive wired up in the Series configuration.
 
