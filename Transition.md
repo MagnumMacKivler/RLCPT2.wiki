@@ -24,7 +24,7 @@ To begin, let's examine a locomotive wired up in the Series configuration.
 
 ![Series](https://i.imgur.com/WVfBK9L.png)
 
-In the Series configuration, all four traction motors are wired in series with each other. For motors (or any electrical device) in series, the current through each one is exactly the same, and the voltages across them add up (Kirchoff's Laws). At a complete stall, the traction motors behave like short circuits, and the voltage drop across each one is very small. And because the current is the same for each motor, the generator only has to put out 1500 Amps to max out every single motor. This makes the Series configuration great for starting really heavy trains. This makes Series a good starting configuration for switchers, which typically have smaller generators.
+In the Series configuration, all four traction motors are wired in series with each other. For motors (or any electrical device) in series, the current through each one is exactly the same, and the voltages across them add up (Kirchoff's Laws). At a complete stall, the traction motors behave like short circuits, and the voltage drop across each one is very small. And because the current is the same for each motor, the generator only has to put out 1500 Amps to max out every single motor. This makes the Series configuration great for starting really heavy trains. As a result, Series is a good starting configuration for switchers, which typically have smaller generators.
 
 There's a problem, however, when the train begins to speed up. As the traction motors begin to spin, they generate a Back-EMF (Voltage) that opposes the flow of current. As long as the generator can output enough voltage to match the traction motors, the train can continue accelerating. But since the voltages of the traction motors add up due to them being in series, the generator has to put out 4x as much voltage to keep up with them! As a result, the generator very quickly becomes unable to accelerate the train past 10 or 12 mph.
 
@@ -40,7 +40,7 @@ As the train continues to accelerate, it'll run into the same problem it had bef
 
 ![Parallel](https://i.imgur.com/xMy8C7p.png)
 
-Now, all four traction motors are in parallel. The generator usually isn't able to supply enough current to all four motorsto max them out, so the engineer has to settle with what he gets. But the generator now only has to supply enough voltage for one traction motor, and thus the locomotive can accelerate even further!
+Now, all four traction motors are in parallel. The generator usually isn't able to supply enough current to all four motors to max them out, so the engineer has to settle with what he gets. But the generator now only has to supply enough voltage for one traction motor, and thus the locomotive can accelerate even further!
 
 These three steps will cover most of a locomotive's speed range, but they are pretty big jumps. Going from Series to Series Parallel doubles your voltage capacity and halves your current capacity, which can make for some pretty big jolts when the transition takes place!
 
@@ -50,4 +50,8 @@ To smooth things out, locomotives can take advantage of _Field Shunting_ to brid
 
 ![Parallel Shunt](https://i.imgur.com/IlQQW74.png)
 
-Field shunting can be used with the Parallel configuration to allow even higher speeds than what Parallel can do alone!
+Field shunting can be used with the Parallel configuration to allow even higher speeds than what Parallel can do alone! And of course, the field coils can be shunted in the Series configuration to help bridge the gap between Series and Series-Parallel.
+
+## Generator Transition
+
+
