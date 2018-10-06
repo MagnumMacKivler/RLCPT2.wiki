@@ -63,7 +63,7 @@ Road Switcher (RS) Series
 
 Century Series
 * C415
-* C420
+* [C420](https://github.com/MagnumMacKivler/RLCPT2/wiki/C420)
 * C424
 * C425
 * C430
