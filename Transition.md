@@ -2,7 +2,7 @@
 
 _Transition_ is a simple, but obscure part of locomotive operation that is incredibly important to a locomotive's performance. Transition allows a locomotive to make the most use of its horsepower over a wide range of speeds.
 
-Locomotive electrical equipment, namely the main generator and traction motors, are subject to certain limits. For example, they can only take (or put out) a certain amount of current before they fry. And they can only take (or put out) a certain voltage before they fry. And they can only spin at a certain speed before... you guessed it... they fry.
+Locomotive electrical equipment, namely the main generator and traction motors, is subject to certain limits. For example, they can only take (or put out) a certain amount of current before they fry. And they can only take (or put out) a certain voltage before they fry. And they can only spin at a certain speed before... you guessed it... they fry.
 
 The problem is unless you have generators and traction motors that are very big, you have pander to one limit or another. It's like gear ratios in an automobile: You can have a low gear ratio, which makes it easy to start and pull things with a top speed of 10 mph, or you can have a high gear ratio, which allows you to go 55 mph if you can get someone else to push you from a dead stop. Automobiles solve the problem by having multiple gear ratios that you can shift between. For locomotives, it's exactly the same... except instead of gear ratios, you change _how the motors and generator are connected_.
 
