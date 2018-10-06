@@ -1,6 +1,6 @@
 Switchers
 * H10-44
-* H12-44
+* [H12-44](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-12-44)
 
 Carbody Units (Passenger)
 * Erie-Built
