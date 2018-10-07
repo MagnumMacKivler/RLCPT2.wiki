@@ -30,7 +30,7 @@ Transition Shunts | 1, 0.75, 1, 0.75
 Generator Transition | No
 Traction Control | APR
 Dynamic Braking (DB) Mode (if used) | Fixed Cooling
-DB Max Rated Current | 800 Amps
+DB Max Rated Current | 650 Amps (3)
 DB Fixed Cooling Throttle | 50% ⚠
 Blended Braking | No
 
@@ -52,3 +52,5 @@ Load Ramp Speed | 10 Amps/Tick
 (1): Later units were built with G or even H blocks.
 
 (2): "Automatic with Selector" was optional on early units, and standard on later units.
+
+(3): Later units had a higher capacity dynamics with a rating of 800 amps.
