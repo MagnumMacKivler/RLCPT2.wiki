@@ -24,7 +24,6 @@ Cab Units
 * P-12-42
 
 C-Liners (1)
-* Erie-Built
 * CFA-16-4 | CPA-16-4 🍁 | CPA-16-5 🍁
 * CFA-20-4 | CPA-20-5
 * CFA-24-4 📄 | CPA-24-5
