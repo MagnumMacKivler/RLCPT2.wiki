@@ -53,4 +53,4 @@ Load Ramp Speed | 10 Amps/Tick
 
 (2): "Automatic with Selector" was optional on early units, and standard on later units.
 
-(3): Later units had a higher capacity dynamics with a rating of 800 amps.
+(3⚠): Later units had a higher capacity dynamics with a rating of 800 amps.
