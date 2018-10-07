@@ -1,5 +1,11 @@
 ![Monk where's the Train Master?](https://www.american-rails.com/images/FM_Logo.jpg)
 
+Fairbanks Morse Locomotives came from an interesting place - not from Steam, but from maritime diesel engines. Sporting the unusual opposed piston engine design and Westinghouse electronics, FM locomotives were consistently very powerful and arguably ahead of their time. However, FM failed to sell well in the market for a variety of reasons, and gracefully exited the locomotive market in the late 50s.
+
+Fairbanks Morse, at least in the engine manufacturing form, is still around today. They're even still making their distinctive opposed piston engines.
+
+-----
+
 📄 Denotes a "paper" engine: something that was designed and catalogued, but never built.
 
 🛠 Denotes a notable rebuild.
