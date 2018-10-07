@@ -1,15 +1,38 @@
 ![Monk where's the Train Master?](https://www.american-rails.com/images/FM_Logo.jpg)
 
+📄 Denotes a "paper" engine: something that was designed and catalogued, but never built.
+
+🛠 Denotes a notable rebuild.
+
+🍁 Denotes an engine only built by the Canadian Locomotive Company.
+
 Switchers
-* H10-44
-* [H12-44](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-12-44)
+* H-10-44
+* [H-12-44](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-12-44)
+* H-12-44TS
+* H-12-46 🍁
 
-Carbody Units (Passenger)
+Cab Units
 * Erie-Built
-* CPA-20
+* OP800
+* P-12-42
 
-Carbody Units (Freight)
-* CFA-20
+C-Liners (1)
+* Erie-Built
+* CFA-16-4
+* CFA-20-4
+* CFA-16-5 🍁
+* CFA-20-5
+* CFA-24-5
 
 Road Switchers
-* H24-66 (Train Master)
+* H-15-44
+* H-16-44
+* H-20-44
+* H-16-66
+* H-24-66
+* H-34-66 📄
+
+## Notes
+
+(1): C-Liners could be ordered both in Passenger or Freight variants (CPA vs CFA), the main differences being the truck used on the rear bolster and the gearing. Of course, in reality, both of these variants might not have been ordered and only one of them may have ever existed, even though a railroad could've bought a passenger/freight variant.
