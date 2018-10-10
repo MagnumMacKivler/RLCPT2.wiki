@@ -24,7 +24,7 @@ Cab Units
 * P-12-42
 
 C-Liners (1)
-* CFA-16-4 | CPA-16-4 🍁 | CPA-16-5 🍁
+* CFA-16-4 | CPFA-16-4 📄 (2) | CPA-16-4 🍁 | CPA-16-5 🍁
 * CFA-20-4 | CPA-20-5
 * CFA-24-4 📄 | CPA-24-5
 
@@ -40,3 +40,5 @@ Road Switchers
 ## Notes
 
 (1): C-Liners could be ordered both in Passenger or Freight variants (CPA vs CFA), the main differences being the truck used on the rear bolster and the gearing. Of course, in reality, both of these variants might not have been ordered and only one of them may have ever existed, even though a railroad could've bought a passenger/freight variant. C-Liners could also be ordered in CFB/CPB variants, AKA B units, although for the purposes of PT configurations this doesn't matter much.
+
+(2): Unknown if it had this designation, or if it was the same unit as the CPA-16-4 that CLC manufactured. However, it is known that FM offered a combined passenger/freight unit in the 1600 horsepower range.
