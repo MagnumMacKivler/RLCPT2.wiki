@@ -12,7 +12,7 @@ Horsepower | 1600
 Truck Type | AAR Type B
 Axles | 4
 Traction Motors | 4
-Minimum Weight | 230000 lbs ⚠
+Minimum Weight | 220000 lbs ⚠
 Maximum Weight | 260000 lbs ⚠
 Model Base Speed | 65 MPH
 
