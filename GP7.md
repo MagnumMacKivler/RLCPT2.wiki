@@ -42,7 +42,10 @@ Head-End Power (HEP) | No
 HEP Power Consumption | N/A
 HEP Standby/Run Mode | N/A
 Load Ramp Speed | 2 Amps/Tick
-
+TM Overload Protection | No
+Starter Mode | Manual Primer, Manual Start
+Air Brake Schedule | 6-BL
+Compressor CFM | 254
 ---
 
 Notes:
