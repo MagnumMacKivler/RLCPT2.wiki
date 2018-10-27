@@ -60,7 +60,7 @@ Special Duty / Standard Duty (SD) Series
 * SD38-2
 * [SD40-2/SD40-2F](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40-2)
 * SD45-2
-* SD50/SD50F
+* [SD50/SD50F](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD50)
 * SD60/SD60F
 * SD60M/SD60I
 * SD60MAC
