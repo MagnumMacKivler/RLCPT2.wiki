@@ -44,6 +44,7 @@ HEP Standby/Run Mode | N/A
 Load Ramp Speed | 10 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start
+Air Brake Schedule | 6-SL
 Compressor CFM | 247.5
 
 ---
