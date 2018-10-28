@@ -25,8 +25,8 @@ Max Continuous TM Current | 1020 Amps ⚠
 Traction Motor Type | DC
 Factor of Adhesion | 25%
 Transition Mode | Automatic with Selector
-Transition Groups | 2, 1
-Transition Shunts | 1, 1
+Transition Groups | 2, 1 ⚠
+Transition Shunts | 1, 1 ⚠
 Generator Transition | No
 Traction Control | APR
 Dynamic Braking (DB) Mode (if used) | Mechanical Blowers
