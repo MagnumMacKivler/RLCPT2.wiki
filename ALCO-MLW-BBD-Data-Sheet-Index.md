@@ -76,7 +76,8 @@ Century Series
 * C630M
 * C636
 * C636F/C636P 📄
-* C643-H (DH643)
+* C643-H (DH643) 📄
+* C650-H (DH650)
 * C855
 
 M Series (M-Liners)
