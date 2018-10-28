@@ -2,7 +2,7 @@
 
 _Image Copyright Chuck Zeiler_
 
-The RSD-5, introduced in 1952, was ALCO's attempt at correcting the issues associated with its previous 6-motor road switcher, the [RSD-4](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-4). The RSD-5 was equipped with a better generator, which allowed the engine to develop 1600 Horsepower, making it equal to the earlier 4-motor [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-3)RS-3. The RSD-5 did somewhat better than its predecessor, selling more than 200 units. A total of three locomotives remain in preservation today.
+The RSD-5, introduced in 1952, was ALCO's attempt at correcting the issues associated with its previous 6-motor road switcher, the [RSD-4](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-4). The RSD-5 was equipped with a better generator, which allowed the engine to develop 1600 Horsepower, making it equal to the earlier 4-motor [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-3). The RSD-5 did somewhat better than its predecessor, selling more than 200 units. A total of three locomotives remain in preservation today.
 
 ## PT-Specific Information 
 
