@@ -44,8 +44,8 @@ HEP Standby/Run Mode | N/A
 Load Ramp Speed | 2 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Manual Primer, Manual Start
-Air Brake Schedule | 6-BL
-Compressor CFM | 235
+Air Brake Schedule | 6-BL (US) or 6SL (CAN) or 24RL (Both)
+Compressor CFM | 178 (WXE @ 800 RPM) or 225 (WXO) or 356 (WXG)
 ---
 
 Notes:
