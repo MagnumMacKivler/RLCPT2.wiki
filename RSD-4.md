@@ -1,5 +1,8 @@
-The RSD-4, introduced in 1950,
+![Kennecott Copper](https://www.american-rails.com/images/NWRYMSM201KEN.jpg)
 
+_Image Copyright Marty Bernard_
+
+The RSD-4, introduced in 1950, was ALCO's first 6-motor road switcher offering since the RSD-1. It was subject to electrical system issues early on, leading ALCO to ship the model with only 1500 Horsepower as opposed to the 1600 Horsepower sported by the earlier RS-3. Very few RSD-4s were sold as ALCO quickly focused on developing the very similar RSD-5 locomotive, solving the RSD-4's issues in the process.
 
 ## PT-Specific Information 
 
@@ -42,7 +45,8 @@ HEP Standby/Run Mode | N/A
 Load Ramp Speed | 10 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start
-Compressor CFM | 247.5
+Air Brake Schedule | 6-SL
+Compressor CFM | 225 (3CDC @ 1000 RPM) ⚠
 
 ---
 
@@ -50,6 +54,6 @@ Compressor CFM | 247.5
 
 ⚠: Not Verified or Educated Guess
 
-(1): Later units were built with G or even H blocks.
+(1): Later units may have been built with G or even H blocks.
 
 (2): "Automatic with Selector" was optional on early units, and standard on later units.
