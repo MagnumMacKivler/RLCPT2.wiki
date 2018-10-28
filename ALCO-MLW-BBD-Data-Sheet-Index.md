@@ -50,7 +50,7 @@ Road Switcher (RS) Series
 * RSC-3
 * [RSD-4](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-4)
 * [RSD-5](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-5)
-* RSD-7
+* [RSD-7](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-7)
 * RS-10
 * RS-11/RS-18/RS-36
 * RSD-12
