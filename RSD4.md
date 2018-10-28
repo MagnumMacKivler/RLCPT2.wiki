@@ -10,7 +10,7 @@ General Info | -
 -|-
 Prime Mover | ALCO 12-244D (1)
 Horsepower | 1500
-Truck Type | Alco "Trimount" C
+Truck Type | ALCO "Trimount" C
 Axles | 6
 Traction Motors | 6
 Minimum Weight | 220000 lbs ⚠
