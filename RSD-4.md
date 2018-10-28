@@ -2,7 +2,7 @@
 
 _Image Copyright Marty Bernard_
 
-The RSD-4, introduced in 1950, was ALCO's first 6-motor road switcher offering since the RSD-1. It was subject to electrical system issues early on, leading ALCO to ship the model with only 1500 Horsepower as opposed to the 1600 Horsepower sported by the earlier RS-3. Very few RSD-4s were sold as ALCO quickly focused on developing the very similar RSD-5 locomotive, solving the RSD-4's issues in the process.
+The RSD-4, introduced in 1950, was ALCO's first 6-motor road switcher offering since the RSD-1. It was subject to electrical system issues early on, leading ALCO to ship the model with only 1500 Horsepower as opposed to the 1600 Horsepower sported by the earlier [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-3). Very few RSD-4s were sold as ALCO quickly focused on developing the very similar [RSD-5](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-5) locomotive, solving the RSD-4's issues in the process.
 
 ## PT-Specific Information 
 
