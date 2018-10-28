@@ -21,7 +21,7 @@ Model Base Speed | 65 MPH
 
 Electrical System | -
 -|-
-Generator Max Current | 3000 Amps
+Generator Max Current | 4500 Amps
 Max Traction Motor (TM) Current | 1500 Amps
 Max Continuous TM Current | 1100 Amps
 Traction Motor Type | DC
