@@ -83,7 +83,7 @@ Cowl Units
 * F40PH-2
 * F59PH/F59PHI
 
-Branch Line
+Branchline (BL) Series
 * BL2
 * BL20-2
 
