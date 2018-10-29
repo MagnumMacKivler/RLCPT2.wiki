@@ -32,7 +32,7 @@ Transition Shunts | 1, 1
 Generator Transition | No
 Traction Control | APR
 Dynamic Braking (DB) Mode (if used) | Mechanical Blowers
-DB Max Rated Current | 640 Amps (2⚠)
+DB Max Rated Current | 640 Amps
 Blended Braking | No
 
 ---
@@ -55,5 +55,3 @@ Compressor CFM | 225 (3CDC @ 1000 RPM) ⚠
 ⚠: Not Verified or Educated Guess
 
 (1): Later units may have been built with G or even H blocks.
-
-(2⚠): Later units may have had a higher capacity dynamics with a rating of 800 amps.
