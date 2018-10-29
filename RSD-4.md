@@ -23,7 +23,7 @@ Electrical System | -
 -|-
 Generator Max Current | 3000 Amps
 Max Traction Motor (TM) Current | 1500 Amps
-Max Continuous TM Current | 1100 Amps
+Max Continuous TM Current | 1090 Amps
 Traction Motor Type | DC
 Factor of Adhesion | 25%
 Transition Mode | Manual with Selector (2)
@@ -32,7 +32,7 @@ Transition Shunts | 1, 1, 0.5
 Generator Transition | No
 Traction Control | APR
 Dynamic Braking (DB) Mode (if used) | Mechanical Blowers
-DB Max Rated Current | 650 Amps
+DB Max Rated Current | 640 Amps
 Blended Braking | No
 
 ---
