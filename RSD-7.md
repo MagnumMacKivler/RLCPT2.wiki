@@ -12,7 +12,7 @@ Truck Type | Alco Trimount C
 Axles | 6
 Traction Motors | 6
 Minimum Weight | 325,000 lbs
-Maximum Weight | 390,000 lbs
+Maximum Weight | 390,000 lbs (2)
 Model Base Speed | 65 MPH
 
 ---
@@ -53,3 +53,6 @@ Compressor CFM | 225 (3CDC @ 1000 RPM) ⚠
 ⚠: Not Verified or Educated Guess
 
 (1): The first two RSD-7s were powered by 16-244G engines at 2250 horsepower, and shorter by several feet.
+
+(2): This is Alco's given weight, ATSF's ordered units (602-611) were rated at 398,000 lbs, so the limit in 
+     practice might have been higher.
