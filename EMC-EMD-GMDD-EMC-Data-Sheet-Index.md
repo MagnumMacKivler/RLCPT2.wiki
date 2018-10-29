@@ -83,8 +83,12 @@ Cowl Units
 * F40PH-2
 * F59PH/F59PHI
 
-Miscellaneous
+Branch Line
 * BL2
+* BL20-2
+
+D-D (DD) Series
 * DD35/DD35A
+* DD40A
 * DDA40X
 
