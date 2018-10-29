@@ -91,12 +91,12 @@ M Series (M-Liners)
 * M640
 * DL-640M 📄
 
-LRC Series
+Light, Rapid, Comfortable (LRC)
 * LRC-1
 * LRC-2
 * LRC-3
 
-HRC Series
+HRC Line
 * HR-406 📄
 * [HR-412](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR-412)
 * HR-416 📄
