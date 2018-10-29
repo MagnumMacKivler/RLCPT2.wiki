@@ -11,8 +11,8 @@ Horsepower | 2400 (1)
 Truck Type | Alco Trimount C
 Axles | 6
 Traction Motors | 6
-Minimum Weight | 325000 lbs
-Maximum Weight | 390000 lbs
+Minimum Weight | 325,000 lbs
+Maximum Weight | 390,000 lbs
 Model Base Speed | 65 MPH
 
 ---
