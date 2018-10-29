@@ -98,7 +98,7 @@ LRC Series
 
 HRC Series
 * HR-406 📄
-* HR-412
+* [HR-412](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR-412)
 * HR-416 📄
 * [HR-616](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR-616)
 * HR-618 📄
