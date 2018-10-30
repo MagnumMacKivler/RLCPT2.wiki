@@ -44,7 +44,7 @@ Load Ramp Speed | 10 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start
 Air Brake Schedule | 24-RL
-Compressor CFM | 225 (3CDC @ 1000 RPM) ⚠
+Compressor CFM | 306 (3CDB @ 1000 RPM)
 
 ---
 
