@@ -9,6 +9,6 @@ Ph1b: These still have air starts (three airtanks), but have dropped the boxy ho
 
 ![Phase 1b M636](https://i.imgur.com/cKhrUZc.png)
 
-Ph1c: The majority of M-Liners were built like this, they have an electric start (two airtanks) and the more streamlined exhaust
+Ph1c: The majority of M-Liners were built like this, they have an electric start (two airtanks) and the more streamlined exhaust housing.
 
 ![Phase 1c M636](https://i.imgur.com/Swtiu2A.png)
