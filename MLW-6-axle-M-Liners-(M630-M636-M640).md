@@ -1,4 +1,4 @@
-Though the M-Liners were produced in small quantities, however, there were two phases.
+Though the M-Liners were produced in small quantities, however, there were a few phases.
 
 Ph1a: These units were the first built, and look very much like a C636 sans air intake. They have an air start 
 (three airtanks) and an exhaust with a boxy housing.
