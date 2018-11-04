@@ -1,6 +1,6 @@
 ![Donnie's Girl](https://i.imgur.com/5z6Kyik.jpg)
 
-The RS-3, introduced in 1950, was Alco's first real road switcher after pioneering the class in the mid-40's with the RS-1. Powered by Alco's infamous 244 engine, the locomotive was plagued by mechanical failures from the start; Despite the engine's shortcomings, when maintained properly the RS-3 was a notoriously good puller and was heavily sought after by engineers. Having a significant production run of 1418 units (Alco's largest ever), you'd be mistaken to think they're a common sight, currently as it stands there are only six original RS-3s in revenue service.
+The RS-3, introduced in 1950, was Alco's first real road switcher after pioneering the class in the mid-40's with the RS-1. Powered by Alco's infamous 244 engine, the locomotive was plagued by mechanical failures from the start; Despite the engine's shortcomings, when maintained properly the RS-3 was a notoriously good puller and was heavily sought after by engineers. Having a significant production run of 1418 units (Alco's largest ever), you'd be mistaken to think they're a common sight, currently there are only six original RS-3s in North America in revenue service.
 
 
 ## PT-Specific Information 
