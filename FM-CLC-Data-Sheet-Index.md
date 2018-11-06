@@ -10,9 +10,12 @@ Fairbanks Morse, at least in the engine manufacturing form, is still around toda
 
 🛠 Denotes a notable rebuild.
 
-🍁 Denotes an engine only ever built by the Canadian Locomotive Company.
+🍁 Denotes a locomotive only ever built by the Canadian Locomotive Company.
+
+⚙️ Denotes a locomotive powered by FM prime movers but not built by FM. (e.g St. Louis Car Company)
 
 Switchers
+* RDG 97 ⚙️
 * H-10-44
 * [H-12-44](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-12-44)
 * H-12-44TS
@@ -20,7 +23,7 @@ Switchers
 
 Cab Units
 * Erie-Built
-* OP800
+* OP800 ⚙️
 * P-12-42
 
 C-Liners (1)
