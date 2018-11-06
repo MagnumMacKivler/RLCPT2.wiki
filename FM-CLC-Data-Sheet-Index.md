@@ -22,8 +22,8 @@ Switchers
 * H-12-46 🍁
 
 Cab Units
-* Erie-Built
 * OP800 ⚙️
+* Erie-Built
 * P-12-42
 
 C-Liners (1)
