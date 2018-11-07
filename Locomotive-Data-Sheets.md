@@ -6,7 +6,7 @@ Modeling a diesel-electric locomotive accurately is no simple task. The amount o
 
 [American Locomotive Company (ALCO) / Montreal Locomotive Works (MLW) / Bombardier Transportation (BBD)](https://github.com/MagnumMacKivler/RLCPT2/wiki/ALCO-MLW-BBD-Data-Sheet-Index)
 
-General Electric Transportation (GE)
+[General Electric Transportation (GE)](https://github.com/MagnumMacKivler/RLCPT2/wiki/General-Electric-Data-Sheets)
 
 [Fairbanks-Morse (FM) / Canadian Locomotive Company (CLC)](https://github.com/MagnumMacKivler/RLCPT2/wiki/FM-CLC-Data-Sheet-Index)
 
