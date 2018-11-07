@@ -1,7 +1,7 @@
 **Data Sheets**
 * [EMD & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/EMC-EMD-GMDD-EMC-Data-Sheet-Index)
 * [ALCO & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/ALCO-MLW-BBD-Data-Sheet-Index)
-* General Electric
+* [General Electric](https://github.com/MagnumMacKivler/RLCPT2/wiki/General-Electric-Data-Sheets)
 * Baldwin & Derivatives
 * [FM & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/FM-CLC-Data-Sheet-Index)
 * [MK & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/MK-MPI-Data-Sheet-Index)
