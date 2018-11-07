@@ -1,12 +1,17 @@
+![Turbocharger Explosion](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/GElectric_transportation_logo.svg/2000px-GElectric_transportation_logo.svg.png)
+
+📄 Denotes a "paper" engine: something that was designed and catalogued, but never built.
+
 Industrial Locomotives
 * 44 Tonner
 * 45 Tonner
 * And Etc
 
 Passenger Cowl Units
+* U30CG
 * P30CH
 * P40DC
-* P32ACDM
+* P32AC-DM
 * P42DC
 * And Etc
 
@@ -15,7 +20,7 @@ Universal Series (U-Boats)
 * U25C
 * U50
 * U28B
-* U28C
+* U28C/U28CG
 * U30B
 * U30C
 * U33B
@@ -28,7 +33,7 @@ Universal Series (U-Boats)
 * U34CH
 
 Dash 7 Series
-* B18-7
+* B18-7 📄
 * B23-7/BQ23-7
 * B30-7
 * C30-7
@@ -38,3 +43,25 @@ Dash 7 Series
 * C30-7A
 
 Dash 8 Series
+* Dash 8-39B (B39-8)
+* Dash 8-39C (C39-8)
+* Dash 8-32B/Dash 8-32BWH (B32-8/P32-8WH)
+* Dash 8-32B (C32-8)
+* Dash 8-40B/Dash 8-40BW (B40-8/B40-8W)
+* Dash 8-40C/Dash 8-40CW/Dash 8-40CM (C40-8/C40-8W/C40-8M)
+* Dash 8-44C📄/Dash 8-44CW (C44-8📄/C44-8W)
+
+Dash 9 Series/AC Series
+* Dash 9-40B (B40-9) 📄
+* Dash 9-40C/Dash 9-40CW (C40-9/C40-9W)
+* Dash 9-44C/Dash 9-44CW (C44-9📄/C44-9W)
+* AC4400CW
+* AC6000CW
+
+Evolution Series (Gevo)
+* ES40DC
+* ES44DC
+* ES44AC
+* ES44C4
+* ET44AC
+* ET44C4
