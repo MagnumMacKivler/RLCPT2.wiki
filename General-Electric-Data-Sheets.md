@@ -51,6 +51,7 @@ Dash 7 Series
 * C30-7A
 
 Dash 8 Series
+* Dash 8-23B
 * Dash 8-32B/Dash 8-32BWH (B32-8/P32-8WH)
 * Dash 8-32C (C32-8)
 * Dash 8-39B (B39-8)
