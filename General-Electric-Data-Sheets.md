@@ -15,11 +15,17 @@ Passenger Cowl Units
 * P42DC
 
 Universal Series (U-Boats)
+* U18B
+* U18C
+* U23B
+* U23C
 * U25B
 * U25C
 * U50
+* U50C
 * U28B
 * U28C/U28CG
+* U56 📄
 * U30B
 * U30C
 * U33B
@@ -34,6 +40,9 @@ Universal Series (U-Boats)
 Dash 7 Series
 * B18-7 📄
 * B23-7/BQ23-7
+* C23-7
+* B28-7 📄
+* C28-7 📄
 * B30-7
 * C30-7
 * B36-7
@@ -42,10 +51,10 @@ Dash 7 Series
 * C30-7A
 
 Dash 8 Series
+* Dash 8-32B/Dash 8-32BWH (B32-8/P32-8WH)
+* Dash 8-32C (C32-8)
 * Dash 8-39B (B39-8)
 * Dash 8-39C (C39-8)
-* Dash 8-32B/Dash 8-32BWH (B32-8/P32-8WH)
-* Dash 8-32B (C32-8)
 * Dash 8-40B/Dash 8-40BW (B40-8/B40-8W)
 * Dash 8-40C/Dash 8-40CW/Dash 8-40CM (C40-8/C40-8W/C40-8M)
 * Dash 8-44C📄/Dash 8-44CW (C44-8📄/C44-8W)
