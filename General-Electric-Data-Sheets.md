@@ -13,7 +13,6 @@ Passenger Cowl Units
 * P40DC
 * P32AC-DM
 * P42DC
-* And Etc
 
 Universal Series (U-Boats)
 * U25B
