@@ -34,7 +34,7 @@ Carbody Units (Passenger)
 * FPA-4
 
 Carbody Units (Freight)
-* DL-202 (Black Maria)
+* Black Maria (DL-200 to DL-203)
 * FA-1
 * FA-2
 * FA-3 📄
@@ -52,7 +52,7 @@ Road Switcher (RS) Series
 * [RSD-5](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-5)
 * [RSD-7](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-7)
 * RS-10
-* RS-11/RS-36
+* RS-11
 * RSD-12
 * RSC-13
 * RSD-15
@@ -63,7 +63,7 @@ Road Switcher (RS) Series
 * RS-27
 * RS-32
 * RSD-33 📄
-* RSD-35 (DL-535E)
+* RS-36
 
 Century Series
 * C415
@@ -75,11 +75,10 @@ Century Series
 * C624 📄
 * C628
 * C630
-* C630M
 * C636
 * C636F/C636P 📄
-* C643-H (DH643) 📄
-* C650-H (DH650)
+* C643-H (DH643) 
+* C650-H (DH650) 📄
 * C855
 
 M Series (M-Liners)
@@ -96,9 +95,12 @@ Light, Rapid, Comfortable (LRC)
 * LRC-2
 * LRC-3
 
-HRC Line
+HRC Line (High Revenue Capacity)
 * HR406 📄
 * [HR412](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR412)
 * HR416 📄
 * [HR616](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR616)
 * HR618 📄
+
+Exports
+* RSD-35 (DL-535E)
