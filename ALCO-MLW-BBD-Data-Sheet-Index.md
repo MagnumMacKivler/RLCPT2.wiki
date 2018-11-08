@@ -29,7 +29,6 @@ Carbody Units (Passenger)
 * PA-1
 * PA-2
 * PA-3 📄
-* PA-4 🛠
 * FPA-2
 * FPA-4
 
