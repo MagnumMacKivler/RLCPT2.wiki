@@ -4,8 +4,6 @@
 
 🛠 Denotes a notable rebuild.
 
-*[TE 56-4A](https://github.com/MagnumMacKivler/RLCPT2/wiki/TE-56-4A) 🛠
-
-*[TE 56-6A](https://github.com/MagnumMacKivler/RLCPT2/wiki/TE-56-6A) 📄]
-
+* [TE 56-4A](https://github.com/MagnumMacKivler/RLCPT2/wiki/TE-56-4A) 🛠
+* [TE 56-6A](https://github.com/MagnumMacKivler/RLCPT2/wiki/TE-56-6A) 📄]
 * PA-4 🛠
