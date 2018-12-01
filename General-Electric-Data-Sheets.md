@@ -30,9 +30,6 @@ Universal Series (U-Boats)
 * U30C
 * U33B
 * U33C
-* U23B
-* U23C
-* U50C
 * U36B
 * U36C
 * U34CH
