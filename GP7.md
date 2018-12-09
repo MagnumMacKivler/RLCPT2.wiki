@@ -46,6 +46,7 @@ TM Overload Protection | No
 Starter Mode | Manual Primer, Manual Start
 Air Brake Schedule | 6-BL (US) or 6SL (CAN) or 24RL (Both)
 Compressor CFM | 178 (WXE @ 800 RPM) or 225 (WXO) or 356 (WXG)
+Main Reservoir Volume | 35 Cubic Feet ⚠
 ---
 
 Notes:
