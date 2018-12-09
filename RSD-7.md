@@ -45,7 +45,7 @@ TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start
 Air Brake Schedule | 24-RL
 Compressor CFM | 306 (3CDB @ 1000 RPM)
-
+Main Reservoir Volume | 35 Cubic Feet ⚠
 ---
 
 ### Notes
