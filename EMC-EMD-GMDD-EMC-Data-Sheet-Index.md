@@ -42,8 +42,10 @@ General Purpose (GP) Series
 * GP30
 * GP35
 * [GP38](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38)
+* [GP39/GP39DC](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP39)
 * GP40
 * GP38-2
+* GP39-2
 * GP40-2
 * GP50
 * GP60
@@ -55,9 +57,12 @@ Special Duty / Standard Duty (SD) Series
 * SD24
 * SD35/SDP35
 * SD38
+* SD39
+* SDL39
 * SD40/SDP40
 * SD45/SDP45
 * SD38-2
+* SD39-2
 * [SD40-2/SD40-2F](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40-2)
 * SD45-2
 * [SD50/SD50F](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD50)
