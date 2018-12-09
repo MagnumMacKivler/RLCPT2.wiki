@@ -88,7 +88,7 @@ M Series (M-Liners)
 * M636
 * M640
 
-Light, Rapid, Comfortable (LRC)
+Light, Rapid, Comfortable/Léger, Rapide, et Confortable (LRC)
 * LRC-1
 * LRC-2
 * LRC-3
