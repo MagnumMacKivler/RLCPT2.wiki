@@ -2,6 +2,10 @@
 
 <Write a description of EMD's megahistory here>
 
+📄 Denotes a "paper" engine: something that was designed and catalogued, but never built.
+
+🛠 Denotes a notable rebuild.
+
 ## Locomotives by type
 
 Switchers
@@ -47,6 +51,7 @@ General Purpose (GP) Series
 * GP38-2
 * GP39-2
 * GP40-2
+* GP15-1 🛠
 * GP50
 * GP60
 
@@ -90,10 +95,10 @@ Cowl Units
 
 Branchline (BL) Series
 * BL2
-* BL20-2
+* BL20-2 🛠
 
 D-D (DD) Series
 * DD35/DD35A
-* DD40A
+* DD40A 📄
 * DDA40X
 
