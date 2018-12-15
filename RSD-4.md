@@ -45,7 +45,7 @@ HEP Standby/Run Mode | N/A
 Load Ramp Speed | 10 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start
-Air Brake Schedule | 6-SL
+Air Brake Schedule | 6-SL (3)
 Compressor CFM | 225 (3CDC @ 1000 RPM) ⚠
 Main Reservoir Volume | 35 Cubic Feet ⚠
 ---
@@ -57,3 +57,5 @@ Main Reservoir Volume | 35 Cubic Feet ⚠
 (1): Later units may have been built with G or even H blocks.
 
 (2): "Automatic with Selector" was optional on early units, and standard on later units.
+
+(3): 24-RL was optional.
