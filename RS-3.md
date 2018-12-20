@@ -22,7 +22,7 @@ Electrical System | -
 -|-
 Generator Max Current | 3000 Amps
 Max Traction Motor (TM) Current | 1500 Amps
-Max Continuous TM Current | 1090 Amps
+Max Continuous TM Current | 1085 Amps
 Traction Motor Type | DC
 Factor of Adhesion | 25%
 Transition Mode | Manual with Selector (2)
