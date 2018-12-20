@@ -43,7 +43,7 @@ HEP Standby/Run Mode | N/A
 Load Ramp Speed | 10 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start
-Air Brake Schedule | 6-SL (3)
+Air Brake Schedule | 24-RL
 Compressor CFM | 306 (3CDB @ 1000 RPM)
 Main Reservoir Volume | 35 Cubic Feet ⚠
 ---
@@ -56,5 +56,3 @@ Main Reservoir Volume | 35 Cubic Feet ⚠
 
 (2): This is Alco's given weight, ATSF's ordered units (602-611) were rated at 398,000 lbs, so the limit in 
      practice might have been higher.
-
-(3): 24-RL was optional.
