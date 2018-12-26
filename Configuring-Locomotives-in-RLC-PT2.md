@@ -103,7 +103,7 @@ This is simply the locomotive's power rating in British Horsepower. If metric is
 
 `Weight = 368000`
 
-This is the locomotive' weight in pounds. Pounds = kilograms x 2.205. Make sure to enter this correctly, because RLC PT2's scale weight system will actually weight the locomotive according to this weight! This corresponds to the "Weight" entry in the data sheet.
+This is the locomotive' weight in pounds. Pounds = kilograms x 2.205. Make sure to enter this correctly, because RLC PT2's scale weight system will actually weight the locomotive according to this weight! For a 4-axle locomotive, 260,000 lb is considered light while 290,000 lb is considered heavy. 6-axle locomotives can be as light as 360,000 lb and can go up to 420,000 lb (modern locomotives can be ballasted to nearly 450,000 lb!). This corresponds to the "Weight" entry in the data sheet.
 
 `Adhesion = 0.25`
 
