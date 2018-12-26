@@ -57,7 +57,7 @@ BlendedBraking = 0 #Modern Passenger Thing, turns on dynamic brakes when air bra
 DB_Throttle = 0 #Throttle percentage to run the engine at for mechanical blowers. Use 0 for automatic adjustment (mechanical), electrical, or N/A.
 LimitCurrent = 1 #Auto-Limit dynamic braking current to maximum value?
 
-#Misc:
+#Extras:
 
 TractionMode = 2 #Traction Control Type:
 #0 - No Traction Control (Early)
@@ -66,7 +66,7 @@ TractionMode = 2 #Traction Control Type:
 #3 - Electronic Traction Control (Modern)
 DPM = 0 #Dual Prime Movers. Set to 1 if your locomotive has two engines (Like a DDA40X, E unit, or GE 45 Tonner).
 HEP = 0 #Head-End Power. Set to 1 if your locomotive is equipped with integrated HEP (like an F40PH or P42DC).
-HEP_Subtract = 200 #The Amount of Horsepower to subtract when in HEP mode. GE locomotives use 200, EMD locomotives usually use 700.
+HEP_Subtract = 0 #The Amount of Horsepower to subtract when in HEP mode. GE locomotives use 200, EMD locomotives usually use 700.
 HEPTYPE = 0 #0 for 4-8 HEP (Traditional), 1 for 2-4 HEP (For Modern, High-Horsepower Passenger Units like the GE Genesis series).
 StarterMode = 0
 #0 - Manual Primer, Manual Start
@@ -189,3 +189,57 @@ This determines how much the engine revs to when dynamic braking is being used, 
 `LimitCurrent = 1`
 
 This gives you the option to automatically limit dynamic brake current to safe levels, meaning you can never accidentally overload the dynamic brakes.
+
+### Extras (aka "Bonus Features")
+
+Don't let the name fool you, these can be important.
+
+`TractionMode = 2`
+
+This defines the level of traction control the locomotive has, which helps stop wheelslip. 0 is for really old locomotives which don't have any form of traction control. 1 is for older locomotives which will reduce power automatically, slowly reigning in wheelslip. 2 is for mid-series locomotives which added automatic sand application to the mix, and 3 for newer locomotives with electronic traction control. This corresponds to the "Traction Control" entry in the data sheet.
+
+`DPM = 0`
+
+This determines whether or not a locomotive has two prime movers. Unless you start both engines, you'll only have half the amount of tractive effort! Only specific locomotives had two prime movers (some examples include the EMD E series, the GE 44-tonner, the ALCO C-855). This is represented by the "Prime Mover" entry in the data sheet (look for the "Dual").
+
+`HEP = 0`
+
+This determines whether or not a locomotive has shaft/driven (aka "integrated") HEP (Head-End Power). While any locomotive can have a separate or independent HEP generator (or a steam generator, depending on time period) provided they are for passenger service and have space in the carbody, shaft-driven HEP uses the traction generator as well as a separate HEP generator connected to the crankshaft to power the engine, and thus controls how the engine revs in order to keep the power flowing. This corresponds to the "Head End Power (HEP)" entry in the data sheet.
+
+`HEP_Subtract = 0`
+
+This represents how much horsepower the shaft-driven HEP generator consumes. You don't get something for nothing! This corresponds to the "HEP Power Consumption" entry in the data sheet.
+
+`HEPTYPE = 0`
+
+This determines how exactly the engine spools up when using shaft-driven HEP. Lower-power locomotives use mode 0, whereby the engine is required to be in Run 8 in order to power the coaches and move the locomotive, and Run 4 is used for long periods of idling. Higher-power locomotives, such as the GE P42DC, use Run 2 for idling and Run 4 for power, increasing engine speed as necessary. This corresponds to the "HEP Standby/Run Mode" entry in the data sheet.
+
+`StarterMode = 0`
+
+This determines how the locomotive starter sequence is to be operated. Mode 0 requires you to hold the primer AND the starter until each is ready (Mostly EMD). Mode 1 requires you to hold the starter, but the primer is replaced by a simple fuel pump switch which can be a toggled button that stays on (Everyone but EMD). Mode 2 is for a full automatic start, so you just press the Start button once and sit back and watch it go (Modern locomotives or retrofits). This corresponds to the "Starter Mode" entry in the data sheet.
+
+`OverloadProtection = 0`
+
+Ths determines whether or not a locomotive has automatic traction motor overload protection, which cuts back power automatically when thermal limits are exceeded. This still allows you to use the short time zone, but prevents you from frying your motors. This corresponds to the "TM Overload Protection" entry in the data sheet.
+
+### Misc
+
+`ClaspBrakes = 0`
+
+This determines whether or not a locomotive has clasp brakes. Clasp brakes give you more locomotive braking effort at the cost of being more expensive to maintain. Make sure to use the correct truck bodygroups!
+
+`HeadlightRGB = vec(255,255,200)`
+
+This is the color that RLC PT2 will use for the headlights if dimmable headlights are used.
+
+`Compressor_CFM = 255.1`
+
+This is the air compressor output rating, in Standard Cubic Feet Per Minute (SCFM, or CFM at atmospheric pressure and 70°F). It depends on the engine speed and the compressor type. This corresponds to the "Compressor CFM" entry in the data sheet.
+
+`MainResVolume = 35`
+
+The volume of the main reservoirs in cubic feet. Most locomotives have 35 ft³ of capacity. This corresponds to the "Main Reservoir Volume" entry in the data sheet.
+
+### And that's it!
+
+There's a lot to keep track of, but you should get more familiar with what the variables do as time goes on and you get experience making configs!
