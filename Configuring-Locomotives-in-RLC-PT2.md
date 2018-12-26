@@ -161,7 +161,7 @@ The Unit Type represents what the thing you're trying to make is, on a very gene
 
 `TransitionShunts = array(1,  1,  0.5    )`
 
-Transition is an enormous subject that is explained in further detail here. As a simplified explanation, TransitionGroups represents how many traction motors are in series with each other in each transition notch, and TransitionShunts represents what fraction of the current goes through the field windings of the traction motors.
+Transition is an enormous subject that is [explained in further detail here.](https://github.com/MagnumMacKivler/RLCPT2/wiki/Transition) As a simplified explanation, TransitionGroups represents how many traction motors are in series with each other in each transition notch, and TransitionShunts represents what fraction of the current goes through the field windings of the traction motors.
 
 When filling out the TransitionGroups array, 1 always means "Parallel." 2 means two motors in series (2 groups of 2 for a 4-motor locomotive, 3 groups of 2 for a 6-motor locomotive), which is what most manuals call "Series-Parallel." 3 means three motors in series, which only applies to 6-motor locomotives, and is also referred to as "Series-Parallel" (though thankfully, the manuals also usually clarify they mean 2 groups of 3 motors). 4 means all four motors in series (I've never seen a 6-motor locomotive with this transition setup) and is thus called "Series".
 
