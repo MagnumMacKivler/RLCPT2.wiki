@@ -84,3 +84,87 @@ MainResVolume = 35 #Main air reservoir volume in cubic feet.
 #End of Config
 ```
 Most lines in the config correspond to a line in the locomotive's Data Sheet page... However, some don't! We'll break down, line by line, what each one means and does.
+
+### The Name
+`@name ptgamma/locos/generic/emd_sd40`
+
+`LocomotiveType = "EMD SD40"`
+
+These two lines represent the name, I.E. what kind of locomotive the config represents. You are encouraged to put custom configs in their own separate folder. Let's say for example your railroad is called "G-Rail." You may find it helpful to make a folder inside the locos/ folder called "g_rail" and change the name to `@name ptgamma/locos/g_rail/emd_sd40`.
+
+Note: **you have to make the folder manually before you can save files into it!** Saving the file without making the folder will say it saved correctly when in reality, it didn't.
+
+The LocomotiveType line represents what is shown on the PT2 chip when it loads the config.
+
+### The Basic Stats
+`Horsepower = 3000`
+
+This is simply the locomotive's power rating in British Horsepower. If metric is more your cup of tea, Horsepower = kiloWatts / 0.746. This corresponds to the "Horsepower" entry in the data sheet.
+
+`Weight = 368000`
+
+This is the locomotive' weight in pounds. Pounds = kilograms x 2.205. Make sure to enter this correctly, because RLC PT2's scale weight system will actually weight the locomotive according to this weight! This corresponds to the "Weight" entry in the data sheet.
+
+`Adhesion = 0.25`
+
+This is the factor of adhesion. It's a unitless fraction, and it represents how much of a locomotive's weight it can use for keeping the wheels gripping the rails. Values are typically given in percentages, so you'll have to convert to decimal (25% -> 0.25). Factor of adhesion depends on the truck type, and is _almost_ always lower than advertized; the lowest you can usually get is 25% for old trucks. Trucks that advertise themselves as "High Traction" or "High Adhesion" usually get into the 27% range, radial/self-steering trucks can go to about 30%, and if you throw electronic traction control and AC motors into the mix, adhesion can get up to a staggering 50%! This corresponds to the "Factor of Adhesion" entry in the data sheet.
+
+`Axles = 6`
+
+This is the number of physical axles the locomotive rides on, unpowered plus powered. This corresponds to the "Axles" entry in the data sheet.
+
+`Motors = 6`
+
+This is the number of _powered_ axles the locomotive rides on, which is _usually_ also the number of traction motors (GG1s nonwithstanding). This corresponds to the "Traction Motors" entry in the data sheet.
+
+`MotorType = 0`
+
+This determines whether a locomotive has AC (1) or DC (0) traction motors. AC motors have better performance and can't overheat, but they require large and expensive inverters to control (not a problem in Gmod). This corresponds to the "Traction Motor Type" entry in the data sheet.
+
+`MaxGenCurrent = 6000`
+
+`MaxLoad = 1500`
+
+Note: "Load" is synonymous with "Current."
+
+These two are important, but must be explained together. Every locomotive has a generator (DC Generator or Alternator) that provides current for the traction motors. At a dead stop, the generator is supposed to put out at least enough current to completely fill the load meter ("maxing out" the traction motors). However, depending on what the first transition notch is, the current may be distributed in different ways.
+
+MaxLoad is the largest number on the load meter (ammeter), measured in Amperes/Amps. If the locomotive starts in series-parallel, the MaxGenCurrent should be at least 2x the MaxLoad because the current is being evenly split two ways. If the locomotive starts in parallel, the MacGenCurrent should be at least Traction Motor Count x MaxLoad because the current is being evenly split between all the traction motors. If a locomotive starts in series, use the equation for series-parallel so you don't underpower the locomotive in the intermediate transition stages.
+
+These values correspond to the "Generator Max Current" and "Max Traction Motor (TM) Current" entries on the data sheet.
+
+`MaxContLoad = 1050`
+
+This is the maximum _continuous_ traction motor current, also in Amps. While you can put a higher current through a motor (which is sometimes necessary for starting trains), you can only do that for a finite period of time before the motors begin to overheat, melt, and explode. The max continuous load represents the highest ammeter reading you can hold indefinitely. This corresponds to the "Max Continuous TM Current" entry in the data sheet.
+
+`BaseSpeed = 65`
+
+`TopSpeed = 65`
+
+BaseSpeed is the "default" speed that you can get a locomotive geared for, in miles per hour. MPH = Km/h x 0.62.
+
+65 was the standard for a long time, however even as far back as the 1960s, locomotives with higher base speeds began to appear. This corresponds to the "Model Base Speed" value in the data sheet.
+
+TopSpeed is the "geared" speed of a locomotive, also in miles per hour. Locomotives with higher gearing (TopSpeed > BaseSpeed) can attain higher speeds at the cost of some of their pulling power; locomotives with lower gearing (TopSpeed < BaseSpeed) can lug more easily, but can't go as fast. This value is up to the railroad, as builders offered many different gear ratios for many different speeds. As a rule of thumb, freight locomotives usually had top speeds equal to their base speeds.
+
+`#include "ptgamma/engines/EMD_V16_645E3_FuelSaver"`
+
+This defines another config file that specifies which engine (sound set) the locomotive has. This corresponds to the "Prime Mover" entry on the data sheet, however there are sometimes options. For example, the 645E3 has a number of sound sets that correspond to different low idle/fuel saver setups.
+
+`UnitType = 0`
+
+The Unit Type represents what the thing you're trying to make is, on a very general level. All actual locomotives (has an engine and traction motors) use 0, while all slugs (traction motors but no engine) use 1. 2 is reserved for "snails" (engine but no traction motors) and 3 is used for cab cars, shoving platforms, or anything that has no engine OR traction motors.
+
+### Transition
+
+`TransitionGroups = array(2,  1,  1      )`
+
+`TransitionShunts = array(1,  1,  0.5    )`
+
+Transition is an enormous subject that is explained in further detail here. As a simplified explanation, TransitionGroups represents how many traction motors are in series with each other in each transition notch, and TransitionShunts represents what fraction of the current goes through the field windings of the traction motors.
+
+When filling out the TransitionGroups array, 1 always means "Parallel." 2 means two motors in series (2 groups of 2 for a 4-motor locomotive, 3 groups of 2 for a 6-motor locomotive), which is what most manuals call "Series-Parallel." 3 means three motors in series, which only applies to 6-motor locomotives, and is also referred to as "Series-Parallel" (though thankfully, the manuals also usually clarify they mean 2 groups of 3 motors). 4 means all four motors in series (I've never seen a 6-motor locomotive with this transition setup) and is thus called "Series".
+
+The purpose of TransitionShunts is to "bridge the gap" between TransitionGroups changes. The only time TransitionShunts should be anything other than 1 is when you don't rearrange the motors, but you still want another transition step. This can be a continuous value (an advantage) but increases circuit complexity in real life and wastes energy (disadvantages). 1 means full field strength, 0 means no field strength (pointless because it stops the motors from working and probably divides by zero).
+Sometimes, manuals will give field shunting as a percentage (for example 23% field shunting). To convert that into RLC PT speak, convert it to a decimal (23% -> 0.23) and subtract it from 1 (1 - 0.23 = 0.77). These values correspond to the "Transition Groups" and "Transition Shunts" entries in the data sheet.
+
