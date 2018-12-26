@@ -2,6 +2,7 @@
 And you've figured out that instead of storing all the information in the base chip, RLC PT2 references a locomotive config file and gets the information from there. Unless a bone-stock SD40 is everything you will ever want to model, you're probably thinking, "Can we please get more configs?" We could put more config files in there, but we think it'll be better for everyone if we taught the individual users how to _make their own._ This will come in handy if you want to make a new locomotive before we get the chance to add a wiki page for it, or if you want to make a fictional locomotive.
 
 ### We'll start by examining the default RLC PT2 config.
+[And its associated data sheet!](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40)
 
 ```
 @name ptgamma/locos/generic/emd_sd40
