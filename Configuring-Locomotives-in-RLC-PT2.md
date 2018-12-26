@@ -168,3 +168,24 @@ When filling out the TransitionGroups array, 1 always means "Parallel." 2 means 
 The purpose of TransitionShunts is to "bridge the gap" between TransitionGroups changes. The only time TransitionShunts should be anything other than 1 is when you don't rearrange the motors, but you still want another transition step. This can be a continuous value (an advantage) but increases circuit complexity in real life and wastes energy (disadvantages). 1 means full field strength, 0 means no field strength (pointless because it stops the motors from working and probably divides by zero).
 Sometimes, manuals will give field shunting as a percentage (for example 23% field shunting). To convert that into RLC PT speak, convert it to a decimal (23% -> 0.23) and subtract it from 1 (1 - 0.23 = 0.77). These values correspond to the "Transition Groups" and "Transition Shunts" entries in the data sheet.
 
+### Dynamic Brakes
+
+`DynamicsMode = 1`
+
+This defines whether or not a locomotive has dynamic brakes, and how the traction motors are cooled. 0 means no dynamic brakes, 1 means it has dynamic brakes and cools the traction motors via shaft-driven fans, and 2 means it has dynamic brakes but the fans are electrically-driven. The electric vs. mechanical fan drive affects how the engine spools up or down depending on dynamic braking effort (if it does at all). This corresponds to the "Dynamic Braking (DB) Mode (if used)" entry in the data sheet.
+
+`MaxDynLoad = 700`
+
+This is how much load you can put through the dynamic brake grids (in Amps) before they overheat and [explode and send the fan flying fifty feet into the air, arcing and zapping like every light fixture in Half-Life.](https://youtu.be/mCk21G2LR-M?t=15) This corresponds to the "DB Max Rated Current" entry in the data sheet.
+
+`BlendedBraking = 0`
+
+This determines whether or not a locomotive is equipped with blended braking. With blended braking, the engineer sets the air brakes, and the locomotive tries to accomplish as much of the required braking effort as it can using the dynamic brakes. It's a feature just about exclusive to passenger engines from the 1970s onward. This corresponds to the "Blended Braking" entry in the data sheet.
+
+`DB_Throttle = 0`
+
+This determines how much the engine revs to when dynamic braking is being used, on the RLC PT2 throttle scale from 0-100. If 0, it adjusts automatically. As far as we know, Fairbanks Morse locomotives were the only ones to use this feature, and used 75 percent throttle. All other builders used automatic, so set it to 0. This corresponds to the "Dynamic Braking (DB) Mode (if used)" entry in the data sheet (If no throttle value is given, use 0).
+
+`LimitCurrent = 1`
+
+This gives you the option to automatically limit dynamic brake current to safe levels, meaning you can never accidentally overload the dynamic brakes.
