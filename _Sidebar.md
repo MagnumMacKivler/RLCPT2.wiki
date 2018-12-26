@@ -7,4 +7,7 @@
 * [MK & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/MK-MPI-Data-Sheet-Index)
 * Brookville
 
+**Quick Resources**
+* [Configuring RLC PT2 Locomotives](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2)
+
 
