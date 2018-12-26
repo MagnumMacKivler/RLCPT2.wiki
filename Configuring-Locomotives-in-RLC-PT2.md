@@ -177,7 +177,7 @@ This defines whether or not a locomotive has dynamic brakes, and how the tractio
 
 `MaxDynLoad = 700`
 
-This is how much load you can put through the dynamic brake grids (in Amps) before they overheat [and explode, sending the fan flying fifty feet into the air, arcing and zapping like every light fixture in Half-Life.](https://youtu.be/mCk21G2LR-M?t=15) This corresponds to the "DB Max Rated Current" entry in the data sheet.
+This is how much load you can put through the dynamic brake grids (in Amps) before they [overheat and explode, sending the fan flying fifty feet into the air, arcing and zapping like every light fixture in Half-Life.](https://youtu.be/mCk21G2LR-M?t=15) This corresponds to the "DB Max Rated Current" entry in the data sheet.
 
 `BlendedBraking = 0`
 
