@@ -80,7 +80,7 @@ Century Series
 * C650-H (DH650) 📄
 * C855
 
-M Series (M-Liners)
+Modular Series (M-Liners)
 * M420
 * M424
 * M430 📄
