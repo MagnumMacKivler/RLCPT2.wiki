@@ -69,6 +69,7 @@ Century Series
 * [C420](https://github.com/MagnumMacKivler/RLCPT2/wiki/C420)
 * C424
 * C425
+* C428 📄
 * C430
 * C620 📄
 * C624 📄
@@ -84,9 +85,9 @@ Modular Series (M-Liners)
 * M420
 * M424
 * M430 📄
-* M630
-* M636
-* M640
+* [M630](https://github.com/MagnumMacKivler/RLCPT2/wiki/M630)
+* [M636](https://github.com/MagnumMacKivler/RLCPT2/wiki/M636)
+* [M640](https://github.com/MagnumMacKivler/RLCPT2/wiki/M640)
 
 Light, Rapid, Comfortable/Léger, Rapide, et Confortable (LRC)
 * LRC-1
