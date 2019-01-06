@@ -3,12 +3,12 @@ And you've figured out that instead of storing all the information in the base c
 
 ### Table of Contents:
 * [Example Config (SD40)](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2#well-start-by-examining-the-default-rlc-pt2-config)
-* [The Name](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2/_edit#the-name)
-* [Basic Stats](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2/_edit#the-basic-stats)
-* [Transition](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2/_edit#transition)
-* [Dynamic Brakes](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2/_edit#dynamic-brakes)
-* [Extras/Bonus Features](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2/_edit#extras-aka-bonus-features)
-* [Misc.](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2/_edit#extras-aka-bonus-features)
+* [The Name](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2#the-name)
+* [Basic Stats](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2#the-basic-stats)
+* [Transition](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2#transition)
+* [Dynamic Brakes](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2#dynamic-brakes)
+* [Extras/Bonus Features](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2#extras-aka-bonus-features)
+* [Misc.](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2#extras-aka-bonus-features)
 
 ### We'll start by examining the default RLC PT2 config.
 [And its associated data sheet!](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40)
