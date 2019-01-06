@@ -1,5 +1,14 @@
-### So you've just downloaded RLC PT2
+## So you've just downloaded RLC PT2
 And you've figured out that instead of storing all the information in the base chip, RLC PT2 references a locomotive config file and gets the information from there. Unless a bone-stock SD40 is everything you will ever want to model, you're probably thinking, "Can we please get more configs?" We could put more config files in there, but we think it'll be better for everyone if we taught the individual users how to _make their own._ This will come in handy if you want to make a new locomotive before we get the chance to add a wiki page for it, or if you want to make a fictional locomotive.
+
+### Table of Contents:
+* [Example Config (SD40)](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2#well-start-by-examining-the-default-rlc-pt2-config)
+* [The Name](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2/_edit#the-name)
+* [Basic Stats](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2/_edit#the-basic-stats)
+* [Transition](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2/_edit#transition)
+* [Dynamic Brakes](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2/_edit#dynamic-brakes)
+* [Extras/Bonus Features](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2/_edit#extras-aka-bonus-features)
+* [Misc.](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2/_edit#extras-aka-bonus-features)
 
 ### We'll start by examining the default RLC PT2 config.
 [And its associated data sheet!](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40)
