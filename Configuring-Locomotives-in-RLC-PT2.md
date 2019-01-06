@@ -164,10 +164,30 @@ The Unit Type represents what the thing you're trying to make is, on a very gene
 
 Transition is an enormous subject that is [explained in further detail here.](https://github.com/MagnumMacKivler/RLCPT2/wiki/Transition) As a simplified explanation, TransitionGroups represents how many traction motors are in series with each other in each transition notch, and TransitionShunts represents what fraction of the current goes through the field windings of the traction motors.
 
-When filling out the TransitionGroups array, 1 always means "Parallel." 2 means two motors in series (2 groups of 2 for a 4-motor locomotive, 3 groups of 2 for a 6-motor locomotive), which is what most manuals call "Series-Parallel." 3 means three motors in series, which only applies to 6-motor locomotives, and is also referred to as "Series-Parallel" (though thankfully, the manuals also usually clarify they mean 2 groups of 3 motors). 4 means all four motors in series (I've never seen a 6-motor locomotive with this transition setup) and is thus called "Series".
+When filling out the TransitionGroups array:
+
+* 1 always means "Parallel."
+
+* 2 means two motors in series (2 groups of 2 for a 4-motor locomotive, 3 groups of 2 for a 6-motor locomotive), which is what most manuals call "Series-Parallel."
+
+* 3 means three motors in series, which only applies to 6-motor locomotives, and is also referred to as "Series-Parallel" (though thankfully, the manuals also usually clarify they mean 2 groups of 3 motors).
+
+* 4 means all four motors in series (I've never seen a 6-motor locomotive with this transition setup) and is thus called "Series".
 
 The purpose of TransitionShunts is to "bridge the gap" between TransitionGroups changes. The only time TransitionShunts should be anything other than 1 is when you don't rearrange the motors, but you still want another transition step. This can be a continuous value (an advantage) but increases circuit complexity in real life and wastes energy (disadvantages). 1 means full field strength, 0 means no field strength (pointless because it stops the motors from working and probably divides by zero).
 Sometimes, manuals will give field shunting as a percentage (for example 23% field shunting). To convert that into RLC PT speak, convert it to a decimal (23% -> 0.23) and subtract it from 1 (1 - 0.23 = 0.77). These values correspond to the "Transition Groups" and "Transition Shunts" entries in the data sheet.
+
+So, let's take, as an example, the [SD45's transition setup](http://www.rr-fallenflags.org/manual/sd45s6d.pdf), and see how we'd convert that into PT2-ese.
+
+According to the SD45 doc, the SD45 has six transition steps in Series-Parallel (3 groups of 2 motors) and four more in parallel, making a total of ten transition steps. By following the instructions above, we'd get this for the TransitionGroups array:
+
+`TransitionGroups = array(2, 2, 2, 2, 2, 2, 1, 1, 1, 1)`
+
+This particular manual very helpfully provides the % field shunting for each transition step. We then calculate the TransitionShunts based on the instructions above (For example 28% field shunting -> 1 - 0.28 = 0.72):
+
+`TransitionShunts = array(1, 0.72, 0.56, 0.46, 0.39, 0.34, 1, 0.72, 0.56, 0.46)`
+
+Note that the transition shunt goes back to 1 (full strength) when the grouping shifts from series-parallel to parallel.
 
 ### Dynamic Brakes
 
