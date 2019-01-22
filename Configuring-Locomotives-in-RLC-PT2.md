@@ -19,7 +19,7 @@ And you've figured out that instead of storing all the information in the base c
 @outputs 
 @persist 
 @trigger 
-CFG_Version = "2.0.57"
+CFG_Version = "2.0.62"
 #This file defines what locomotive your RLC PT2 chip will simulate. It is recommended that you save one file for each locomotive you have!
 #NOTE: YOU HAVE TO MANUALLY MAKE A NEW FOLDER BEFORE YOU CAN START SAVING E2S INTO IT!!!
 
@@ -51,8 +51,8 @@ UnitType = 0
 
 #Transition
 #                       1st 2nd 3rd 4th
-TransitionGroups = array(2,  1,  1      ) #The number of motors in series for each transition notch. Note that this number must divide into the number of motors evenly!
-TransitionShunts = array(1,  1,  0.5    ) #The ratio of current going through the field windings for each transition notch, as a fraction of the total load current.
+TransitionGroups = array(2,  1         ) #The number of motors in series for each transition notch. Note that this number must divide into the number of motors evenly!
+TransitionShunts = array(1,  1      ) #The ratio of current going through the field windings for each transition notch, as a fraction of the total load current.
 GeneratorTransition = 0 #If a locomotive has Generator Transition, set this to 1.
 LoadRampSpeed = 2 #How fast the engine loads when increasing power. 2 is sluggish, 10 is quick.
 
@@ -62,12 +62,12 @@ DynamicsMode = 1
 #0 - No Dynamic Brakes
 #1 - Dynamic Brakes with Mechanically-Driven Traction Motor Blowers
 #2 - Dynamic Brakes with Electrically-Driven Traction Motor Blowers
-MaxDynLoad = 700 #Maximum Dynamic Braking load current.
+MaxDynLoad = 700 #Maximum (peak) Dynamic Braking load current - If current limited, should be the same as continuous rating.
+MaxContDynLoad = 700 #Maximum Continuous Dynamic Braking load current.
 BlendedBraking = 0 #Modern Passenger Thing, turns on dynamic brakes when air brake application is made.
 DB_Throttle = 0 #Throttle percentage to run the engine at for mechanical blowers. Use 0 for automatic adjustment (mechanical), electrical, or N/A.
-LimitCurrent = 1 #Auto-Limit dynamic braking current to maximum value?
 
-#Extras:
+#Bonus Features:
 
 TractionMode = 2 #Traction Control Type:
 #0 - No Traction Control (Early)
@@ -76,7 +76,7 @@ TractionMode = 2 #Traction Control Type:
 #3 - Electronic Traction Control (Modern)
 DPM = 0 #Dual Prime Movers. Set to 1 if your locomotive has two engines (Like a DDA40X, E unit, or GE 45 Tonner).
 HEP = 0 #Head-End Power. Set to 1 if your locomotive is equipped with integrated HEP (like an F40PH or P42DC).
-HEP_Subtract = 0 #The Amount of Horsepower to subtract when in HEP mode. GE locomotives use 200, EMD locomotives usually use 700.
+HEP_Subtract = 200 #The Amount of Horsepower to subtract when in HEP mode. GE locomotives use 200, EMD locomotives usually use 700.
 HEPTYPE = 0 #0 for 4-8 HEP (Traditional), 1 for 2-4 HEP (For Modern, High-Horsepower Passenger Units like the GE Genesis series).
 StarterMode = 0
 #0 - Manual Primer, Manual Start
@@ -88,10 +88,11 @@ OverloadProtection = 0 #If 1, the locomotive will reduce power if thermal limits
 
 ClaspBrakes = 0 #Set to 1 if you have trucks fitted with Double Clasp or Triple Clasp brake cylinders.
 HeadlightRGB = vec(255,255,200) #What color do you want your MU Headlights to be, if used.
-Compressor_CFM = 255.1 #Flow rate of the air compressor when operating at rated speed, in Standard Cubic Feet per Minute
+Compressor_CFM = 220 #Flow rate of the air compressor when operating at rated speed, in Standard Cubic Feet per Minute
 MainResVolume = 35 #Main air reservoir volume in cubic feet.
 
 #End of Config
+
 ```
 Most lines in the config correspond to a line in the locomotive's Data Sheet page... However, some don't! We'll break down, line by line, what each one means and does.
 
@@ -206,6 +207,10 @@ This defines whether or not a locomotive has dynamic brakes, and how the tractio
 
 `MaxDynLoad = 700`
 
+This is how much load you can put through the dynamic brake grids, in Amps. For locomotives without automatic current limiting, this can exceed the Maximum Continuous rating (see below), which can cause overheating issues.
+
+`MaxContDynLoad = 700`
+
 This is how much load you can put through the dynamic brake grids (in Amps) before they [overheat and explode, sending the fan flying fifty feet into the air, arcing and zapping like every light fixture in Half-Life.](https://youtu.be/mCk21G2LR-M?t=15) This corresponds to the "DB Max Rated Current" entry in the data sheet.
 
 `BlendedBraking = 0`
@@ -215,10 +220,6 @@ This determines whether or not a locomotive is equipped with blended braking. Wi
 `DB_Throttle = 0`
 
 This determines how much the engine revs to when dynamic braking is being used, on the RLC PT2 throttle scale from 0-100. If 0, it adjusts automatically. As far as we know, Fairbanks Morse locomotives were the only ones to use this feature, and used 75 percent throttle. All other builders used automatic, so set it to 0. This corresponds to the "Dynamic Braking (DB) Mode (if used)" entry in the data sheet (If no throttle value is given, use 0).
-
-`LimitCurrent = 1`
-
-This gives you the option to automatically limit dynamic brake current to safe levels, meaning you can never accidentally overload the dynamic brakes.
 
 ### Extras (aka "Bonus Features")
 
