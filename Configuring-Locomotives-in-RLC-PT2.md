@@ -88,7 +88,7 @@ OverloadProtection = 0 #If 1, the locomotive will reduce power if thermal limits
 
 ClaspBrakes = 0 #Set to 1 if you have trucks fitted with Double Clasp or Triple Clasp brake cylinders.
 HeadlightRGB = vec(255,255,200) #What color do you want your MU Headlights to be, if used.
-Compressor_CFM = 220 #Flow rate of the air compressor when operating at rated speed, in Standard Cubic Feet per Minute
+Compressor_CFM = 255.1 #Flow rate of the air compressor when operating at rated speed, in Standard Cubic Feet per Minute
 MainResVolume = 35 #Main air reservoir volume in cubic feet.
 
 #End of Config
