@@ -19,7 +19,7 @@ And you've figured out that instead of storing all the information in the base c
 @outputs 
 @persist 
 @trigger 
-CFG_Version = "2.0.62"
+CFG_Version = "2.0.63"
 #This file defines what locomotive your RLC PT2 chip will simulate. It is recommended that you save one file for each locomotive you have!
 #NOTE: YOU HAVE TO MANUALLY MAKE A NEW FOLDER BEFORE YOU CAN START SAVING E2S INTO IT!!!
 
