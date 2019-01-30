@@ -16,6 +16,7 @@ Traction Motors | 6
 Minimum Weight | 280,000 lbs
 Maximum Weight | 360,000 lbs
 Model Base Speed | 65 MPH
+Top Speed | 65, 75, or 80
 
 ---
 
@@ -31,9 +32,9 @@ Transition Groups | 2, 1
 Transition Shunts | 1, 1
 Generator Transition | No
 Traction Control | APR
-Dynamic Braking (DB) Mode (if used) | Mechanical Blowers
-DB Max Current | 800 Amps ⚠
-DB Max Continuous Current | 640 Amps
+Dynamic Braking (DB) Mode (if used) | Electrical Blowers (3)
+DB Max Current | 720 Amps ⚠ (4)
+DB Max Continuous Current | 640 Amps (4)
 Blended Braking | No
 
 ---
@@ -47,7 +48,7 @@ Load Ramp Speed | 10 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start
 Air Brake Schedule | 6-SL (2)
-Compressor CFM | 225 (3CDC @ 1000 RPM) ⚠
+Compressor CFM | 225 (3CDC @ 1000 RPM)
 Main Reservoir Volume | 35 Cubic Feet ⚠
 ---
 
@@ -58,3 +59,7 @@ Main Reservoir Volume | 35 Cubic Feet ⚠
 (1): Later units may have been built with G or even H blocks.
 
 (2): 24-RL was optional.
+
+(3): Later units had Mechanical Blowers @ 50%
+
+(4): Later units had a max continuous of 800 Amps and a max of 900 Amps.
