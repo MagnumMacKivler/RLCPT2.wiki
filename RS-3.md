@@ -15,6 +15,7 @@ Traction Motors | 4
 Minimum Weight | 220,000 lbs
 Maximum Weight | 260,000 lbs
 Model Base Speed | 65 MPH
+Top Speed | 65, 75, or 80
 
 ---
 
@@ -30,9 +31,9 @@ Transition Groups | 2, 2, 1, 1
 Transition Shunts | 1, 0.75, 1, 0.75
 Generator Transition | No
 Traction Control | APR
-Dynamic Braking (DB) Mode (if used) | Mechanical Blowers
-DB Max Current | 800 Amps ⚠
-DB Max Continuous Current | 640 Amps
+Dynamic Braking (DB) Mode (if used) | Electrical Blowers (4)
+DB Max Current | 720 Amps ⚠ (5)
+DB Max Continuous Current | 640 Amps (5)
 Blended Braking | No
 
 ---
@@ -59,3 +60,7 @@ Main Reservoir Volume | 35 Cubic Feet ⚠
 (2): "Automatic with Selector" was optional on early units, and standard on later units.
 
 (3): 24-RL was optional.
+
+(4): Later units had Mechanical Blowers @ 50%
+
+(5): Later units had a max continuous of 800 Amps and a max of 900 Amps.
