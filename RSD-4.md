@@ -31,8 +31,8 @@ Transition Groups | 3, 2, 2
 Transition Shunts | 1, 1, 0.5
 Generator Transition | No
 Traction Control | APR
-Dynamic Braking (DB) Mode (if used) | Mechanical Blowers
-DB Max Current | 800 Amps ⚠
+Dynamic Braking (DB) Mode (if used) | Electrical Blowers
+DB Max Current | 720 Amps ⚠
 DB Max Continuous Current | 640 Amps
 Blended Braking | No
 
@@ -47,7 +47,7 @@ Load Ramp Speed | 10 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start
 Air Brake Schedule | 6-SL (3)
-Compressor CFM | 225 (3CDC @ 1000 RPM) ⚠
+Compressor CFM | 225 (3CDC @ 1000 RPM)
 Main Reservoir Volume | 35 Cubic Feet ⚠
 ---
 
