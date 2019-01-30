@@ -14,6 +14,7 @@ Traction Motors | 6
 Minimum Weight | 325,000 lbs
 Maximum Weight | 390,000 lbs (2)
 Model Base Speed | 65 MPH
+Top Speed | 65, 75, or 80
 
 ---
 
@@ -29,9 +30,9 @@ Transition Groups | 2, 2, 1, 1
 Transition Shunts | 1, 0.75, 1, 0.75
 Generator Transition | No
 Traction Control | APR
-Dynamic Braking (DB) Mode (if used) | Mechanical Blowers
-DB Max Current | 800 Amps ⚠
-DB Max Continuous Current | 600 Amps
+Dynamic Braking (DB) Mode (if used) | Mechanical Blowers @ 50%
+DB Max Current | 900 Amps
+DB Max Continuous Current | 800 Amps
 Blended Braking | No
 
 ---
