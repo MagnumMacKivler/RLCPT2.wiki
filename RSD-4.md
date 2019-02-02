@@ -33,7 +33,7 @@ Transition Shunts | 1, 1, 0.5
 Generator Transition | No
 Traction Control | APR
 Dynamic Braking (DB) Mode (if used) | Electrical Blowers
-DB Max Current | 720 Amps ⚠
+DB Max Current | 1500 Amps
 DB Max Continuous Current | 640 Amps
 Blended Braking | No
 
