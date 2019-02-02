@@ -20,8 +20,8 @@ Top Speed | 65, 75, or 80
 
 Electrical System | -
 -|-
-Generator Max Current | 5400 Amps
-Max Traction Motor (TM) Current | 1800 Amps
+Generator Max Current | 5400 Amps (3)
+Max Traction Motor (TM) Current | 1800 Amps (3)
 Max Continuous TM Current | 1085 Amps
 Traction Motor Type | DC
 Factor of Adhesion | 25%
@@ -31,7 +31,7 @@ Transition Shunts | 1, 0.75, 1, 0.75
 Generator Transition | No
 Traction Control | APR
 Dynamic Braking (DB) Mode (if used) | Mechanical Blowers @ 50%
-DB Max Current | 900 Amps ⚠
+DB Max Current | 1800 Amps (3)
 DB Max Continuous Current | 830 Amps
 Blended Braking | No
 
@@ -58,3 +58,5 @@ Main Reservoir Volume | 35 Cubic Feet ⚠
 
 (2): This is Alco's given weight, ATSF's ordered units (602-611) were rated at 398,000 lbs, so the limit in 
      practice might have been higher.
+
+(3): Early units had a Max TM Current and DB Max Current of 1500 Amps, and a Gen Max Current of 4500 Amps.
