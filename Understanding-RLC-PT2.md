@@ -18,6 +18,8 @@ Air Brakes
 
 Dynamic Brakes
 
+[Air Compressor Options](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options)
+
 ## RLC Platinum
 
 [Configuring RLC PT2 Locomotives](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2)
