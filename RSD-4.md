@@ -48,7 +48,7 @@ Load Ramp Speed | 10 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start
 Air Brake Schedule | 6-SL (3)
-Compressor CFM | 225 (3CDC @ 1000 RPM)
+Compressor CFM | 225 ([3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 1000 RPM)
 Main Reservoir Volume | 35 Cubic Feet ⚠
 ---
 
