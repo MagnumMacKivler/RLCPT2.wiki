@@ -19,7 +19,7 @@ Top Speed | 65, or 75
 
 Electrical System | -
 -|-
-Generator Max Current | 2400 Amps (1)
+Generator Max Current | 2400 Amps (2)
 Max Traction Motor (TM) Current | 1200 Amps (2)
 Max Continuous TM Current | 900 Amps (2)
 Traction Motor Type | DC
