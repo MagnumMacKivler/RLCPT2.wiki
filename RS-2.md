@@ -1,5 +1,3 @@
-![Donnie's Girl](https://i.imgur.com/5z6Kyik.jpg)
-
 air turbo [a]
 
 
