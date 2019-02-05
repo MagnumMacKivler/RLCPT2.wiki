@@ -1,0 +1,62 @@
+![Donnie's Girl](https://i.imgur.com/5z6Kyik.jpg)
+
+air turbo [a]
+
+
+## PT-Specific Information 
+
+General Info | -
+-|-
+Prime Mover | ALCO 12-244 (1)
+Horsepower | 1500
+Truck Type | AAR Type B
+Axles | 4
+Traction Motors | 4
+Minimum Weight | 220,000 lbs
+Maximum Weight | 260,000 lbs
+Model Base Speed | 65 MPH
+Top Speed | 65, or 75
+
+---
+
+Electrical System | -
+-|-
+Generator Max Current | 2400 Amps
+Max Traction Motor (TM) Current | 1200 Amps (2)
+Max Continuous TM Current | 900 Amps (2)
+Traction Motor Type | DC
+Factor of Adhesion | 25%
+Transition Mode | Manual with Selector
+Transition Groups | 2, 2, 1, 1
+Transition Shunts | 1, 0.75, 1, 0.75
+Generator Transition | No
+Traction Control | APR
+Dynamic Braking (DB) Mode (if used) | N/A
+DB Max Current | N/A
+DB Max Continuous Current | N/A
+Blended Braking | No
+
+---
+
+Miscellaneous | -
+-|-
+Head-End Power (HEP) | No 
+HEP Power Consumption | N/A
+HEP Standby/Run Mode | N/A
+Load Ramp Speed | 10 Amps/Tick
+TM Overload Protection | No
+Starter Mode | Latched Primer, Manual Start
+Air Brake Schedule | 6-SL (3)
+Compressor CFM | 225 (Wabco [3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 1000 RPM)
+Main Reservoir Volume | 35 Cubic Feet ⚠
+---
+
+### Notes
+
+⚠: Not Verified or Educated Guess
+
+(1): Later units were built with A or B blocks.
+
+(2): Units with later GE 752s have a Max TM Current of 1500 Amps, a Max Continuous Current of 900 or 1085 Amps, and a Generator Max Current of 3000.
+
+(3): 24-RL was optional.
