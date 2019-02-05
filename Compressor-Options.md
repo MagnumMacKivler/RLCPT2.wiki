@@ -18,3 +18,14 @@ The go-to compressor if you didn't want a Gardner Denver product, they were ofte
 Equation:
 SCFM = RPM*0.225
 
+## Gardner Denver WBO
+Description: garbage
+
+Equation: 0.000125(RPM)^2+0.17(RPM)
+
+## Gardner Denver WBG
+Description: junk
+
+Equation: 0.000125(RPM)^2+0.332(RPM)
+
+
