@@ -82,7 +82,7 @@ Century Series
 * C855
 
 Modular Series (M-Liners)
-* M420
+* [M420](https://github.com/MagnumMacKivler/RLCPT2/wiki/M420)
 * M424
 * M430 📄
 * [M630](https://github.com/MagnumMacKivler/RLCPT2/wiki/M630)
