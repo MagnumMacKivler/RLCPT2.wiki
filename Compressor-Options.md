@@ -21,11 +21,11 @@ SCFM = RPM*0.225
 ## Gardner Denver WBO
 Description: garbage
 
-Equation: 0.000125(RPM)^2+0.17(RPM)
+Equation: SCFM = 0.000125(RPM)^2+0.17(RPM)
 
 ## Gardner Denver WBG
 Description: junk
 
-Equation: 0.000125(RPM)^2+0.332(RPM)
+Equation: SCFM = 0.000125(RPM)^2+0.332(RPM)
 
 
