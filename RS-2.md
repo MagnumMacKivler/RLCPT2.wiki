@@ -6,7 +6,7 @@ air turbo [a]
 General Info | -
 -|-
 Prime Mover | ALCO 12-244 (1)
-Horsepower | 1500
+Horsepower | 1500 (2)
 Truck Type | AAR Type B
 Axles | 4
 Traction Motors | 4
@@ -19,9 +19,9 @@ Top Speed | 65, or 75
 
 Electrical System | -
 -|-
-Generator Max Current | 2400 Amps (2)
-Max Traction Motor (TM) Current | 1200 Amps (2)
-Max Continuous TM Current | 900 Amps (2)
+Generator Max Current | 2400 Amps (3)
+Max Traction Motor (TM) Current | 1200 Amps (3)
+Max Continuous TM Current | 900 Amps (3)
 Traction Motor Type | DC
 Factor of Adhesion | 25%
 Transition Mode | Manual with Selector
@@ -44,7 +44,7 @@ HEP Standby/Run Mode | N/A
 Load Ramp Speed | 10 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start
-Air Brake Schedule | 6-SL (3)
+Air Brake Schedule | 6-SL (4)
 Compressor CFM | 225 (Wabco [3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 1000 RPM)
 Main Reservoir Volume | 35 Cubic Feet ⚠
 ---
@@ -53,8 +53,10 @@ Main Reservoir Volume | 35 Cubic Feet ⚠
 
 ⚠: Not Verified or Educated Guess
 
-(1): Later units were built with A or B blocks.
+(1): Later units were built with A, B, or C blocks.
 
-(2): Units with later GE 752s have a Max TM Current of 1500 Amps, a Max Continuous Current of 900 or 1085 Amps, and a Generator Max Current of 3000.
+(2): Very late units built with 12-244C engines have a horsepower rating of 1600.
 
-(3): 24-RL was optional.
+(3): Units with later GE 752s have a Max TM Current of 1500 Amps, a Max Continuous Current of 900 or 1085 Amps, and a Generator Max Current of 3000.
+
+(4): 24-RL was optional.
