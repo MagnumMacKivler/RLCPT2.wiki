@@ -63,4 +63,4 @@ Main Reservoir Volume | 35 Cubic Feet ⚠
 
 (4): Later units had Mechanical Blowers @ 50%
 
-(5): Later units had a max continuous of 800 Amps and a max of 900 Amps.
+(5): Later units had a max continuous of 800 Amps.
