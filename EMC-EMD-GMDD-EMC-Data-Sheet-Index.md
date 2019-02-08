@@ -62,7 +62,7 @@ Special Duty / Standard Duty (SD) Series
 * SD9
 * SD18
 * SD24
-* SD35/SDP35
+* [SD35/SDP35](
 * SD38/SDP38
 * SD39/SDP39
 * SDL39
