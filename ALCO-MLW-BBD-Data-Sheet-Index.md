@@ -4,6 +4,7 @@
 
 🛠 Denotes a notable rebuild.
 
+##Domestic
 
 Switchers
 * HH-300
@@ -71,12 +72,12 @@ Century Series
 * C425
 * C428 📄
 * C430
+* C433-H (DH433) 📄
 * C620 📄
 * C624 📄
 * C628
 * C630
-* C636
-* C636F/C636P 📄
+* C636/C636F📄/C636P📄
 * C643-H (DH643) 
 * C650-H (DH650) 📄
 * C855
@@ -101,5 +102,25 @@ HRC Line (High Revenue Capacity)
 * [HR616](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR616)
 * HR618 📄
 
-Exports
-* RSD-35 (DL-535E)
+##Export (work in progess)
+
+B/C Line
+* DL-500-S (C-22)
+* DL-500-C (C-20)
+* DL-531 (C-11)
+* DL-532 (B-11
+* DL-534 (C-11)
+* DL-535 (C-14)
+* DL-536 (B-14)
+* DL-541 (C-20)
+* DL-543 (C-22)
+* DL-560 (C-26)
+
+Modular Export Series (MX-Liners)
+* MX412 📄
+* MX415 📄
+* MX612 📄
+* MX615
+* MX620/MX624/MX626/MX627
+* MX636
+* MX640
