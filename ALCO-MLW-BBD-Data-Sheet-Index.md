@@ -4,7 +4,7 @@
 
 🛠 Denotes a notable rebuild.
 
-##Domestic
+## Domestic
 
 Switchers
 * HH-300
@@ -102,7 +102,7 @@ HRC Line (High Revenue Capacity)
 * [HR616](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR616)
 * HR618 📄
 
-##Export (work in progess)
+## Export (work in progess)
 
 B/C Line
 * DL-500-S (C-22)
