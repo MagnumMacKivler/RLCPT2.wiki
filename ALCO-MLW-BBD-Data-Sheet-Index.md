@@ -68,9 +68,7 @@ Road Switcher (RS) Series
 Century Series
 * C415
 * [C420](https://github.com/MagnumMacKivler/RLCPT2/wiki/C420)
-* C424
-* C425
-* C428 📄
+* C424/C425/C428📄
 * C430
 * C433-H (DH433) 📄
 * C620 📄
@@ -80,15 +78,12 @@ Century Series
 * C636/C636F📄/C636P📄
 * C643-H (DH643) 
 * C650-H (DH650) 📄
-* C855
+* C855/C860
 
 Modular Series (M-Liners)
-* [M420](https://github.com/MagnumMacKivler/RLCPT2/wiki/M420)
-* M424
+* [M420](https://github.com/MagnumMacKivler/RLCPT2/wiki/M420)/M424/M427
 * M430 📄
-* [M630](https://github.com/MagnumMacKivler/RLCPT2/wiki/M630)
-* [M636](https://github.com/MagnumMacKivler/RLCPT2/wiki/M636)
-* [M640](https://github.com/MagnumMacKivler/RLCPT2/wiki/M640)
+* [M630](https://github.com/MagnumMacKivler/RLCPT2/wiki/M630)/[M636](https://github.com/MagnumMacKivler/RLCPT2/wiki/M636)/[M640](https://github.com/MagnumMacKivler/RLCPT2/wiki/M640)
 
 Light, Rapid, Comfortable/Léger, Rapide, et Confortable (LRC)
 * LRC-1
