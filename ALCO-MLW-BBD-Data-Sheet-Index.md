@@ -41,41 +41,31 @@ Carbody Units (Freight)
 * FA-4 📄
 
 Road Switcher (RS) Series
-* RS-1
-* RSC-1
+* RS-1/RSC-1
 * RSD-1
-* RS-2
-* RSC-2
-* [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-3)
-* RSC-3
-* [RSD-4](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-4)
-* [RSD-5](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-5)
-* [RSD-7](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-7)
-* RS-10
-* RS-11
-* RSD-12
+* RS-2/RSC-2
+* [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-3)/RSC-3
+* [RSD-4](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-4)/[RSD-5](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-5)
+* [RSD-7](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-7)/RSD-15/RSD-17
+* RS-10/RS-11/RS-18/RS-32/RS-36
+* RSD-12/RSD-33 📄
 * RSC-13
-* RSD-15
-* RSD-17
 * RS-18
 * RS-23
 * RSC-24
 * RS-27
-* RS-32
-* RSD-33 📄
-* RS-36
 
 Century Series
 * C415
 * [C420](https://github.com/MagnumMacKivler/RLCPT2/wiki/C420)
-* C424/C425/C428📄
+* C424/C425/C428 📄
 * C430
 * C433-H (DH433) 📄
 * C620 📄
 * C624 📄
 * C628
 * C630
-* C636/C636F📄/C636P📄
+* C636/C636F 📄/C636P 📄
 * C643-H (DH643) 
 * C650-H (DH650) 📄
 * C855/C860
@@ -94,8 +84,7 @@ HRC Line (High Revenue Capacity)
 * HR406 📄
 * [HR412](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR412)
 * HR416 📄
-* [HR616](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR616)
-* HR618 📄
+* [HR616](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR616)/HR618 📄
 
 ## Export (work in progess)
 
