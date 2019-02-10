@@ -62,6 +62,7 @@ Special Duty / Standard Duty (SD) Series
 * SD9
 * SD18
 * SD24
+* SD28
 * [SD35/SDP35](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD35)
 * SD38/SDP38
 * SD39/SDP39
