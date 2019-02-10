@@ -5,7 +5,8 @@
 Industrial Locomotives
 * 44 Tonner
 * 45 Tonner
-* And Etc
+* 70 Tonner
+* (Other Locmotives to be added later)
 
 Passenger Cowl Units
 * U30CG
