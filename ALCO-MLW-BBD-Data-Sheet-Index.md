@@ -19,10 +19,11 @@ Switchers
 * S-11/S-12/S-13
 
 Carbody Units (Passenger)
-* DL-103/105/107/109
-* PA-1
-* PA-2
-* PA-3 📄
+* DL-103
+* DL-105
+* DL-107
+* DL-109
+* PA-1/PA-2/PA-3 📄
 
 Carbody Units (Freight)
 * Black Maria (DL-200 to DL-203)
