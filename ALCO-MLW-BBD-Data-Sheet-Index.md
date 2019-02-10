@@ -12,33 +12,24 @@ Switchers
 * HH-660
 * HH-900
 * HH-1000
-* S-1
-* S-2
-* S-3
-* S-4
-* S-5
-* S-6
-* T-6
-* S-7
-* S-10
-* S-11
-* S-12
-* S-13
+* S-1/S-2/S-3/S-4/S-7/S-10
+* SSB-1 📄/SSB-2 📄
+* S-5/S-6
+* SSB-8
+* S-11/S-12/S-13
 
 Carbody Units (Passenger)
 * DL-103/105/107/109
 * PA-1
 * PA-2
 * PA-3 📄
-* FPA-2
-* FPA-4
 
 Carbody Units (Freight)
 * Black Maria (DL-200 to DL-203)
 * FA-1
-* FA-2
+* FA-2/FPA-2
 * FA-3 📄
-* FA-4 📄
+* FA-4 📄/FPA-4
 
 Road Switcher (RS) Series
 * RS-1/RSC-1
@@ -48,11 +39,11 @@ Road Switcher (RS) Series
 * [RSD-4](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-4)/[RSD-5](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-5)
 * [RSD-7](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-7)/RSD-15/RSD-17
 * RS-10/RS-11/RS-18/RS-32/RS-36
-* RSD-12/RSD-33 📄
-* RSC-13
+* RSD-12/RSD-33 📄/RSD-38 📄
+* RS-13 📄/RSC-13
 * RS-18
-* RS-23
-* RSC-24
+* RS-23/RSC-23 📄
+* RS-24 📄/RSC-24
 * RS-27
 
 Century Series
