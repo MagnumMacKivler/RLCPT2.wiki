@@ -63,6 +63,8 @@ Century Series
 * C855/C860
 
 Modular Series (M-Liners)
+* M420TR Type 1
+* M420TR Type 2
 * [M420](https://github.com/MagnumMacKivler/RLCPT2/wiki/M420)/M424/M427
 * M430 📄
 * [M630](https://github.com/MagnumMacKivler/RLCPT2/wiki/M630)/[M636](https://github.com/MagnumMacKivler/RLCPT2/wiki/M636)/[M640](https://github.com/MagnumMacKivler/RLCPT2/wiki/M640)
