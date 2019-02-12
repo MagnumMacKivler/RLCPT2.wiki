@@ -17,36 +17,18 @@ Passenger Cowl Units
 
 Universal Series (U-Boats)
 * U18B
-* U18C
-* U23B
-* U23C
-* U25B
-* U25C
-* U50
+* U18C 📄
+* U23B/U30B/U33B/U36B
+* U23C/[U30C](https://github.com/MagnumMacKivler/RLCPT2/wiki/U30C)/U33C/U36C/U34CH
+* U25B/U28B
+* U25C/U28C
+* U50/U56 📄
 * U50C
-* U28B
-* U28C/U28CG
-* U56 📄
-* U30B
-* [U30C](https://github.com/MagnumMacKivler/RLCPT2/wiki/U30C)
-* U33B
-* U33C
-* U36B
-* U36C
-* U34CH
 
 Dash 7 Series
 * B18-7 📄
-* B23-7/BQ23-7
-* C23-7
-* B28-7 📄
-* C28-7 📄
-* B30-7
-* C30-7
-* B36-7
-* C36-7
-* B30-7A
-* C30-7A
+* B23-7/B28-7 📄/B30-7/B30-7A/B36-7
+* C23-7/C28-7 📄/C30-7/C30-7A/C36-7 
 
 Dash 8 Series
 * Dash 8-23B
