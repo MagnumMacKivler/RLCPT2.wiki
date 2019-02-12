@@ -28,7 +28,7 @@ Universal Series (U-Boats)
 * U28C/U28CG
 * U56 📄
 * U30B
-* U30C
+* [U30C](https://github.com/MagnumMacKivler/RLCPT2/wiki/U30C)
 * U33B
 * U33C
 * U36B
