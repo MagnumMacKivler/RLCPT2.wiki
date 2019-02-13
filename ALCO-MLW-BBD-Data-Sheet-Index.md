@@ -75,7 +75,7 @@ HRC Line (High Revenue Capacity)
 * HR406 📄
 * [HR412](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR412)
 * HR416 📄
-* [HR616](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR616)/HR618 📄
+* [HR616](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR616)/[HR618](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR618) 📄
 
 ## Export (work in progess)
 
