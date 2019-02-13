@@ -53,8 +53,8 @@ Century Series
 * [C424](https://github.com/MagnumMacKivler/RLCPT2/wiki/C424)/[C425](https://github.com/MagnumMacKivler/RLCPT2/wiki/C425)/[C428](https://github.com/MagnumMacKivler/RLCPT2/wiki/C428) 📄
 * [C430](https://github.com/MagnumMacKivler/RLCPT2/wiki/C430)
 * C433-H (DH433) 📄
-* C624 📄
 * [C620](https://github.com/MagnumMacKivler/RLCPT2/wiki/C620) 📄/[C628](https://github.com/MagnumMacKivler/RLCPT2/wiki/C628)/[C630](https://github.com/MagnumMacKivler/RLCPT2/wiki/C630)/[C636](https://github.com/MagnumMacKivler/RLCPT2/wiki/C636)
+* [C624](https://github.com/MagnumMacKivler/RLCPT2/wiki/C624) 📄
 * C643-H (DH643)/C650-H (DH650) 📄
 * [C855](https://github.com/MagnumMacKivler/RLCPT2/wiki/C855)/[C860](https://github.com/MagnumMacKivler/RLCPT2/wiki/C860)
 
