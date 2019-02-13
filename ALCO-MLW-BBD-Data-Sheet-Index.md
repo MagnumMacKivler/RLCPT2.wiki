@@ -48,14 +48,13 @@ Road Switcher (RS) Series
 * RS-27
 
 Century Series
-* C415
+* [C415](https://github.com/MagnumMacKivler/RLCPT2/wiki/C415)
 * [C420](https://github.com/MagnumMacKivler/RLCPT2/wiki/C420)
-* C424/C425/C428 📄
-* C430
+* [C424](https://github.com/MagnumMacKivler/RLCPT2/wiki/C424)/[C425](https://github.com/MagnumMacKivler/RLCPT2/wiki/C425)/[C428](https://github.com/MagnumMacKivler/RLCPT2/wiki/C428) 📄
+* [C430](https://github.com/MagnumMacKivler/RLCPT2/wiki/C430)
 * C433-H (DH433) 📄
-* C620 📄
 * C624 📄
-* C628/C630/C636
+* C620 📄/C628/[C630](https://github.com/MagnumMacKivler/RLCPT2/wiki/C630)/C636
 * C643-H (DH643)/C650-H (DH650) 📄
 * C855/C860
 
