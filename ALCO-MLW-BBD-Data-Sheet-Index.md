@@ -55,11 +55,8 @@ Century Series
 * C433-H (DH433) 📄
 * C620 📄
 * C624 📄
-* C628
-* C630
-* C636/C636F 📄/C636P 📄
-* C643-H (DH643) 
-* C650-H (DH650) 📄
+* C628/C630/C636
+* C643-H (DH643)/C650-H (DH650) 📄
 * C855/C860
 
 Modular Series (M-Liners)
