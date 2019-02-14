@@ -12,3 +12,5 @@
 
 ## Homebrew Locomotives
 * MK5000C
+* MK5000AC 📄
+* MK6000AC 📄
