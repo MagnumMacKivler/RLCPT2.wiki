@@ -8,7 +8,7 @@
 * [TE 56-4A](https://github.com/MagnumMacKivler/RLCPT2/wiki/TE-56-4A) 🛠
 * [TE 56-6A](https://github.com/MagnumMacKivler/RLCPT2/wiki/TE-56-6A) 📄
 * PA-4 🛠
-* C420M/C424M/C425M
+* [C420M](https://github.com/MagnumMacKivler/RLCPT2/wiki/HornellCentury)/[C424M](https://github.com/MagnumMacKivler/RLCPT2/wiki/HornellCentury)/[C425M](https://github.com/MagnumMacKivler/RLCPT2/wiki/HornellCentury)
 
 ## Homebrew Locomotives
 * MK5000C
