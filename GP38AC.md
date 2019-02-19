@@ -12,6 +12,7 @@ Traction Motors | 4
 Minimum Weight | 244800 lbs
 Maximum Weight | 280000 lbs
 Model Base Speed | 65 MPH
+Top Speed | 65, 71, 77, 83, 90, 96 MPH
 
 ---
 
