@@ -59,6 +59,6 @@ Main Reservoir Volume | 35.9 Cubic Feet
 (1): The first two RSD-7s were powered by 16-244G engines at 2250 horsepower, and shorter by several feet.
 
 (2): This is Alco's given weight, ATSF's ordered units (602-611) were rated at 398,000 lbs, so the limit in 
-     practice might have been higher.
+     practice may have been higher.
 
 (3): Early units had a Max TM Current and DB Max Current of 1500 Amps, and a Gen Max Current of 4500 Amps.
