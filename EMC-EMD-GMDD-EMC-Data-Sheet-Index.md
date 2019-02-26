@@ -39,7 +39,7 @@ General Purpose (GP) Series
 * [GP38](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38)/[GP38AC](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38AC)/[GP39](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP39)/[GP40](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP40)
 * [GP38P](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38)/[GP39P](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP39)/[GP40P](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP40)
 * [GP38-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38-2)/[GP39-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP39-2)/GP40-2
-* [GP38-2P](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38-2)/[GP39-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP39-2P)/GP40-2P
+* [GP38-2P](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38-2)/[GP39-2P](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP39-2P)/GP40-2P
 * GP15-1 🛠
 * GP50
 * GP60/GP70 📄
