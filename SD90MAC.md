@@ -4,10 +4,9 @@ The SD90MAC-H was EMD's solution to the horsepower race of the 1990s. With press
 
 The SD90MAC-H II was an improvement upon the H series, and featured a newly styled carbody with more angular geometry. The 265H engine was improved, but was not enough however for a long 6000 HP single-engined locomotive with a large train to afford. (Two 6000 HP locomotives on a train will loose half of their horsepower if an engine goes out compared to three 4000 HP locomotives on the same train losing a third.) Thus, only Union Pacific and Canadian Pacific bought true 265H equipped locomotives, and most were retired within 15 years of their build dates. Out of both the H and H II, only 400 units were produced. 
 
-![SD90MAC-H II](http://www.cprdieselroster.com/Roster%20Archive/CP%209300/CP%209302-1.j)
+![SD90MAC-H II](http://www.cprdieselroster.com/Roster%20Archive/CP%209300/CP%209302-1.jpg)
 
 _A Canadian Pacific SD90MAC-H II sits at Port Coquitlam, B.C. This unit was built in 1999 and would be retired a mere 9 years later; it was then cut up in 2010. Photo credit to Mark Forseille and www.cprdieselroster.com__
-
 ## PT-Specific Information
 
 General Info | -
