@@ -6,7 +6,7 @@ The SD90MAC-H II was an improvement upon the H series, and featured a newly styl
 
 ![SD90MAC-H II](http://www.cprdieselroster.com/Roster%20Archive/CP%209300/CP%209302-1.jpg)
 
-_A Canadian Pacific SD90MAC-H II sits at Port Coquitlam, B.C. This unit was built in 1999 and would be retired a mere 9 years later; it was then cut up in 2010. Photo credit to Mark Forseille and www.cprdieselroster.com__
+_A Canadian Pacific SD90MAC-H II sits at Port Coquitlam, B.C. This unit was built in 1999 and would be retired a mere 9 years later; it was then cut up in 2010. Photo credit to Mark Forseille and www.cprdieselroster.com_
 ## PT-Specific Information
 
 General Info | -
