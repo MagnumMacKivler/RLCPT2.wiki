@@ -1,4 +1,9 @@
-SD9043MACs is an [SD90MAC](
+![SD9043MAC](https://c2.staticflickr.com/4/3944/15409412519_2a0eb596c4_b.jpg)
+__A Union Pacific SD9043MAC taking a break. This locomotive is now NS SD70ACU 7274__
+
+The SD9043MAC is an [SD90MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD90MAC) which has the standard 4,300 horsepower EMD 710 engine. They are very similar to their 6000 HP cousins, and are sometimes called "convertibles" for their planned (but never implemented) conversion to the 265H engine once teething problems were solved. 
+
+Most "SD90MAC" line locomotives were the SD9043MAC variant, and outlasted their true 90MAC cousins. Union Pacific and Canadian Pacific were buyers for eventual 265H conversion, along with a small batch from the CIT Financing group that would lease theirs to UP.
 
 ## PT-Specific Information
 
