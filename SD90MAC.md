@@ -7,28 +7,28 @@ Horsepower | 6000
 Truck Type | EMD HTC-R II
 Axles | 6
 Traction Motors | 6
-Minimum Weight | 420,000
-Maximum Weight |
+Minimum Weight | 400,000 lbs ⚠
+Maximum Weight | 440,000 lbs ⚠
 Model Base Speed | 75 MPH
-Top Speed | 80 MPH
+Top Speed | 75 or 80 MPH
  
 ---
  
 Electrical System | -
 -|-
-Generator Max Current | 
-Max Traction Motor (TM) Current | 755
-Max Continuous TM Current | 755
+Generator Max Current | 4530 Amps
+Max Traction Motor (TM) Current | 755 Amps
+Max Continuous TM Current | 755 Amps
 Traction Motor Type | AC
-Factor of Adhesion | 
-Transition Mode | Automatic 
-Transition Groups | 
-Transition Shunts | 
-Generator Transition | 
-Traction Control | 
+Factor of Adhesion | 35%
+Transition Mode | Automatic, no Selector
+Transition Groups | 1
+Transition Shunts | 1
+Generator Transition | No
+Traction Control | ETC
 Dynamic Braking (DB) Mode (if used) | 
-DB Max Current | 
-DB Max Continuous Current | 
+DB Max Current | 755 Amps ⚠
+DB Max Continuous Current | 755 Amps ⚠
 Blended Braking | No
  
 ---
@@ -38,12 +38,12 @@ Miscellaneous | -
 Head-End Power (HEP) | No
 HEP Power Consumption | N/A
 HEP Standby/Run Mode | N/A
-Load Ramp Speed | 2 Amps/Tick
+Load Ramp Speed | 1 Amps/Tick
 TM Overload Protection | No
-Starter Mode | 
+Starter Mode | Fully Automatic Start
 Air Brake Schedule | 26L
-Compressor CFM | 
-Main Reservoir Volume | 
+Compressor CFM | 295 (Gardner Denver [WBO](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 1000 RPM)
+Main Reservoir Volume | 33.8 Cubic Feet ⚠
 ---
 ###Notes:
 
