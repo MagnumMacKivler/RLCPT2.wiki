@@ -26,7 +26,7 @@ Transition Groups | 1
 Transition Shunts | 1
 Generator Transition | No
 Traction Control | ETC
-Dynamic Braking (DB) Mode (if used) | 
+Dynamic Braking (DB) Mode (if used) | Electrical Blowers
 DB Max Current | 755 Amps ⚠
 DB Max Continuous Current | 755 Amps ⚠
 Blended Braking | No
@@ -39,7 +39,7 @@ Head-End Power (HEP) | No
 HEP Power Consumption | N/A
 HEP Standby/Run Mode | N/A
 Load Ramp Speed | 1 Amps/Tick
-TM Overload Protection | No
+TM Overload Protection | N/A
 Starter Mode | Fully Automatic Start
 Air Brake Schedule | 26L
 Compressor CFM | 295 (Gardner Denver [WBO](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 1000 RPM)
