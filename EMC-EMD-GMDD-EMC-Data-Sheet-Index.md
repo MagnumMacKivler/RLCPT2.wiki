@@ -8,7 +8,7 @@
 
 ## Locomotives by type
 
-Switchers
+Switchers (Incomplete)
 * NW2/TR2
 * SW7
 * SW8
@@ -22,78 +22,53 @@ Switchers
 * MP15AC
 
 Carbody Units (Passenger)
-* E3
-* E4
-* E5
-* E6
-* E7
-* E8
-* E9
+* EA
+* E1/E2
+* E3/E4/E5/E6
+* E7/E8/E9
 * FL9
 
 Carbody Units (Freight)
-* FT
-* F2
-* F3
-* F7
-* F9
-* F18 📄
-* F20 📄
+* FT/F2/F3/F7/F9
+* F18 📄/F20 📄
 
 General Purpose (GP) Series
-* [GP7](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP7)
-* GP9
-* GP18
-* GP20
-* GP28
+* [GP7](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP7)/GP9/GP18/GP20
 * [GP30](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP30)
-* [GP35](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP35)
-* [GP38/GP38P](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38)/[GP38AC](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38AC)
-* [GP39/GP39P](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP39)
-* [GP40/GP40P](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP40)
-* [GP38-2/GP38P-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38-2)
-* [GP39-2/GP39P-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP39-2)
-* GP40-2/GP40P-2
+* GP28/[GP35](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP35)
+* [GP38](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38)/[GP38AC](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38AC)/[GP39](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP39)/[GP40](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP40)
+* [GP38P](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38)/[GP39P](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP39)/[GP40P](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP40)
+* [GP38-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38-2)/[GP39-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP39-2)/GP40-2
+* [GP38-2P](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38-2)/[GP39-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP39-2P)/GP40-2P
 * GP15-1 🛠
 * GP50
-* GP60
+* GP60/GP70 📄
 
 Special Duty / Standard Duty (SD) Series
-* SD7
-* SD9
-* SD18
-* SD24
-* SD28
-* [SD35/SDP35](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD35)
-* SD38/SDP38
-* SD39/SDP39
+* SD7/SD9/SD18/SD24
+* SD28/SDP28/[SD35/SDP35](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD35)
+* SD38/SD39/[SD40](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40)/[SD45](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD45)
+* SDP38/SDP39/[SDP40](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40)
 * SDL39
-* [SD40/SDP40](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40)
-* [SD45/SDP45](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD45)
-* [SD38-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD38-2)
-* SD39-2 📄
-* [SD40-2/SD40-2F](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40-2)
-* SD45-2
-* [SD50/SD50F](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD50)
-* SD60/SD60F
+* SDP45
+* [SD38-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD38-2)/SD39-2 📄/[SD40-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40-2)/SD45-2 
+* [SD50](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD50)/SD60
 * SD60M/SD60I
 * SD60MAC
 * SD70
 * SD70M/SD70I
 * SD70MAC
-* SD80MAC
-* SD90MAC-H
-* SD9043-MAC
-* SD70M-2
-* SD70ACe
-* SD70ACe-T4
+* SD80MAC/SD90MAC-H/SD9043-MAC
+* SD70M-2/SD70ACe/SD70ACe-T4
 
-Cowl Units
-* FP45
-* F45
+Cowl Units  (Incomplete)
 * SDP40F
-* F40PH
 * F40C
+* F45
+* FP45
+* F40PH
+* SD40-2F
+* SD50F/SD60F
 * F40PH-2
 * F59PH/F59PHI
 
@@ -101,8 +76,9 @@ Branchline (BL) Series
 * BL2
 * BL20-2 🛠
 
-D-D (DD) Series
+DD ([D-D](https://en.wikipedia.org/wiki/AAR_wheel_arrangement#D-D)) Series
 * DD35/DD35A
 * DD40A 📄
 * DDA40X
+* DDM45
 
