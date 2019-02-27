@@ -4,7 +4,7 @@ General Info | -
 -|-
 Prime Mover | GE 7FDL16
 Horsepower | 4000 (1)
-Truck Type | 
+Truck Type | GE Fexicoil B
 Axles | 4
 Traction Motors | 4
 Minimum Weight | 260,000 lbs ⚠
