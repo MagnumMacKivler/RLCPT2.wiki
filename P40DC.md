@@ -3,7 +3,7 @@
 General Info | -
 -|-
 Prime Mover | GE 7FDL16
-Horsepower | 4000 (1)
+Horsepower | 4000
 Truck Type | GE-Krumpp High Speed Bolsterless Truck
 Axles | 4
 Traction Motors | 4
