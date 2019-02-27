@@ -7,8 +7,8 @@ Horsepower | 4000 (1)
 Truck Type | 
 Axles | 4
 Traction Motors | 4
-Minimum Weight | 268,240
-Maximum Weight | 
+Minimum Weight | 260,000 lbs ⚠
+Maximum Weight | 280,000 lbs ⚠
 Model Base Speed | 79 MPH ⚠
 Top Speed | 103 MPH
  
@@ -16,37 +16,36 @@ Top Speed | 103 MPH
  
 Electrical System | -
 -|-
-Generator Max Current | 3200 (Alternator Current in notch 8)
-Max Traction Motor (TM) Current | 
-Max Continuous TM Current | 
+Generator Max Current | 3200 Amps
+Max Traction Motor (TM) Current | 1800 Amps
+Max Continuous TM Current | 1370 Amps ⚠
 Traction Motor Type | DC
-Factor of Adhesion |
+Factor of Adhesion | 29%
 Transition Mode | Automatic, no Selector
-Transition Groups |
-Transition Shunts |
-Generator Transition |
-Traction Control |
+Transition Groups | 1
+Transition Shunts | 1
+Generator Transition | No
+Traction Control | ETC
 Dynamic Braking (DB) Mode (if used) | Electrical Blowers
-DB Max Current |
-DB Max Continuous Current |
+DB Max Current | 920 Amps ⚠
+DB Max Continuous Current | 920 Amps ⚠
 Blended Braking | Yes
  
 ---
  
 Miscellaneous | -
 -|-
-Head-End Power (HEP) |
-HEP Power Consumption |
-HEP Standby/Run Mode |
-Load Ramp Speed | 10 amps/tick
-TM Overload Protection |
-Starter Mode |
-Air Brake Schedule | 26L
-Compressor CFM | 237 (Wabtec 3CDC @ 1053 RPM)
-Main Reservoir Volume |
+Head-End Power (HEP) | Yes 
+HEP Power Consumption | 1475 HP
+HEP Standby/Run Mode | N4, N8 ⚠
+Load Ramp Speed | 2 Amps/Tick
+TM Overload Protection | Yes ⚠
+Starter Mode | Manual Primer, Manual Start ⚠
+Air Brake Schedule | 26-L
+Compressor CFM | 237 (Wabtec [3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 1053 RPM)
+Main Reservoir Volume | 35 Cubic Feet ⚠
+
 ---
 ###Notes:
-
-(1) HEP reduces engine horsepower down to 2525. Please edit page further to see if this is a factor. 
 
 ⚠: Not verified or educated guess
