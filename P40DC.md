@@ -1,6 +1,6 @@
 ![Genesis](https://i.imgur.com/DNB5fys.jpg)
 
-_Amtrak P40DC 801 poses alone in Salisbury, N.C. This P40 would be featured in the famous children's entertainment video "There Goes a Train." Photo credit to Sid Vaught__
+_Amtrak P40DC 801 poses alone in Salisbury, N.C. This P40 would be featured in the famous children's entertainment video "There Goes a Train." Photo credit to Sid Vaught_
 
 ## PT-Specific Information
 
