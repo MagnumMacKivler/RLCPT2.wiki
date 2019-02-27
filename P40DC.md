@@ -4,7 +4,7 @@ General Info | -
 -|-
 Prime Mover | GE 7FDL16
 Horsepower | 4000
-Truck Type | GE-Krumpp High Speed Bolsterless Truck
+Truck Type | Krupp-MaK High Speed Bolsterless Truck
 Axles | 4
 Traction Motors | 4
 Minimum Weight | 260,000 lbs ⚠
