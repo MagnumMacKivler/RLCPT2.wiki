@@ -11,7 +11,7 @@ Industrial Locomotives
 Passenger Cowl Units
 * U30CG
 * P30CH
-* P40DC
+* [P40DC](https://github.com/MagnumMacKivler/RLCPT2/wiki/P40DC)
 * P32AC-DM
 * P42DC
 
