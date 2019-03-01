@@ -1,4 +1,4 @@
-## PT-Specific Information (Check mark means correct. Do not publish page until all info is correct)
+## PT-Specific Information (Check mark means corrected/completed. Do not publish page until all info is included and as correct as possible)
  
 General Info | -
 -|-
