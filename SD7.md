@@ -7,7 +7,7 @@ Horsepower | 3000 HP
 Truck Type | EMD "Flexicoil" C
 Axles | 6
 Traction Motors | 6
-Minimum Weight | 300,500 lbs
+Minimum Weight | 300,000 lbs
 Maximum Weight | 360,000 lbs
 Model Base Speed | 65 MPH
 Top Speed | 55, 65, 71, 77, 83, or 89 MPH
