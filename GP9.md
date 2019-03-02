@@ -1,4 +1,4 @@
-## PT-Specific Information (Check mark means corrected/completed. Do not publish page until all info is included and as correct as possible)
+## PT-Specific Information
  
 General Info | -
 -|-
@@ -9,8 +9,8 @@ General Info | -
 ✓Traction Motors | 4
 ✓Minimum Weight | 244000 lbs.
 ✓Maximum Weight | 260000 lbs. ⚠
-✓Model Base Speed | 55 MPH
-✓Top Speed | 55,65,71,77,83,89 MPH
+✓Model Base Speed | 65 MPH
+✓Top Speed | 55, 65, 71, 77, 83, or 89 MPH
 ---
 
 Electrical System | -
