@@ -33,9 +33,9 @@ Carbody Units (Freight)
 * F18 📄/F20 📄
 
 General Purpose (GP) Series
-* [GP7](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP7)/GP9/[GP18](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP18)/[GP20](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP20)
+* [GP7](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP7)/[GP9](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP9)/[GP18](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP18)/[GP20](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP20)
 * [GP30](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP30)
-* GP28/[GP35](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP35)
+* [GP28](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP28)/[GP35](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP35)
 * [GP38](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38)/[GP38AC](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38AC)/[GP39](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP39)/[GP40](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP40)
 * [GP38P](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38)/[GP39P](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP39)/[GP40P](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP40)
 * [GP38-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38-2)/[GP39-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP39-2)/[GP40-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP40-2)
