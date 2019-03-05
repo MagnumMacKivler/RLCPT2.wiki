@@ -1,4 +1,4 @@
-![sd7](https://i.imgur.com/hTUKRdbg.jpg)
+![sd7](https://i.imgur.com/SjDNLsD.jpg)
 
 _A CB&Q SD7, still with classic "SD7" indication plates on its battery box, sits at Clyde, Illinois on March 7, 1965. Photo credit to Chuck Zeiler_
 
