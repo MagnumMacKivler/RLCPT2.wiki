@@ -1,8 +1,16 @@
+![sd7](https://i.imgur.com/hTUKRdbg.jpg)
+
+_A CB&Q SD7, still with classic "SD7" indication plates on its battery box, sits at Clyde, Illinois on March 7, 1965. Photo credit to Chuck Zeiler_
+
+The SD7 was the first 6 axle EMD road switcher offered, and gained the new "Special Duty" signature name for decades to come. The SD7 took the same 567 engine block of the proven F7 and E7 units, and put it together into a new six axle designed hood unit that would be easier to see for road crews to use in either direction. 
+
+The EMD SD7 was made from May of 1951 to November of 1953 to be replaced by the 1750 HP [SD9](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD9). 188 units were made, with primary purchasers being Southern Pacific and Chicago, Burlington, and Quincy respectively. 
+
 ## PT-Specific Information
 
 General Info | -
 -|-
-Prime Mover | EMD 16-567B
+Prime Mover | EMD 16-567B (1)
 Horsepower | 1500 HP
 Truck Type | EMD "Flexicoil" C
 Axles | 6
@@ -46,5 +54,7 @@ Compressor CFM | 356
 Main Reservoir Volume | 35 Cubic Feet ⚠
 ---
 ###Notes:
+
+(1) Later SD7 engines used the EMD 567C block, however they too produced 1500 horsepower. 
 
 ⚠: Not verified or educated guess
