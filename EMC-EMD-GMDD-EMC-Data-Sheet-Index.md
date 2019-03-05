@@ -20,6 +20,7 @@ Switchers (Incomplete)
 * SW1001
 * MP15DC
 * MP15AC
+* MP15T
 
 Carbody Units (Passenger)
 * EA
