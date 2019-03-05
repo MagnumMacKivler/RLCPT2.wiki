@@ -3,7 +3,7 @@
 General Info | -
 -|-
 Prime Mover | EMD 16-567B
-Horsepower | 3000 HP
+Horsepower | 1500 HP
 Truck Type | EMD "Flexicoil" C
 Axles | 6
 Traction Motors | 6
