@@ -1,3 +1,11 @@
+![I swear if y'all remove this photo, you are dead to me](http://www.railpictures.net/images/d2/9/6/3/1963.1410614392.jpg)
+
+_A Southern Pacific SD9 in the failed SPSF merger "Kodachrome" paint scheme in Ogden, Utah. Photo credit to James Belmont_
+
+The SD9 was a later variant of the [SD7](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD7) with a modified 567 block to increase it by 250 horsepower. The SD9, like the SD7, features a non-turbocharged V-16 567 engine block, and Flexicoil C trucks. 
+
+These two units helped to shape the new Special Duty series to be a dependable backbone for main line freight power for decades to come; however, the SD9 was the much better seller of the two, and sold 515 units worldwide (including 44 to Korea, Chile, and Venezuela.) Much like the SD7s buyers, Southern Pacific (150) and Chicago, Burlington and Quincy (80) were again both the two major purchasers of the SD9 unit respectively. 
+
 ## PT-Specific Information
 
 General Info | -
