@@ -51,8 +51,8 @@ Load Ramp Speed | 2 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Manual Primer, Manual Start
 Air Brake Schedule | 24RL or 6BL
-Compressor CFM | 371 (WBG @ 835 RPM)
-Main Reservoir Volume | 35 Cubic Feet ⚠
+Compressor CFM | 229.1 CFM ([WBO](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 835 RPM)
+Main Reservoir Volume | 28.9 Cubic Feet ⚠
 ---
 ###Notes:
 
