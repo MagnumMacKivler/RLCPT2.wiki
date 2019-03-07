@@ -23,7 +23,7 @@ Electrical System | -
 -|-
 Generator Max Current | 3000 Amps
 Max Traction Motor (TM) Current | 1500 Amps
-Max Continuous TM Current | 1085 Amps
+Max Continuous TM Current | 825 Amps
 Traction Motor Type | DC
 Factor of Adhesion | 25%
 Transition Mode | Automatic with Selector
@@ -45,7 +45,7 @@ HEP Standby/Run Mode | N/A
 Load Ramp Speed | 2 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Manual Primer, Manual Start
-Air Brake Schedule | 24-RL
+Air Brake Schedule | 24-RL (2)
 Compressor CFM | 178 (Gardner Denver [WXE](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 800 RPM)
 Main Reservoir Volume | 17.8 Cubic Feet ⚠
 ---
