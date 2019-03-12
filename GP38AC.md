@@ -1,6 +1,6 @@
 ![works?](https://scontent-lga3-1.xx.fbcdn.net/v/t1.0-9/47289690_2391864054174986_3441461061247565824_o.jpg?_nc_cat=105&_nc_ht=scontent-lga3-1.xx&oh=73948f89817a5ee285e9c0f45e1299c8&oe=5D161D58)
 
-_EMD GP38-AC, LV 310 in Buffalo, December 24, 1971, Michael Tedesco photo_
+_EMD GP38AC, LV 310 in Buffalo, December 24, 1971, Michael Tedesco photo_
 
 The GP38AC was a modified [GP38](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38) locomotive equipped with an AR10 AC alternator, instead of the typical D32 DC generator. After successful results, later "Dash 2" (such as the [GP38-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38-2)) locomotives and beyond were equipped from then on with AR10 alternators. The Dash 2 line (the 4 axle units at least) also took the hood styling from the GP38AC, with redesigned blower ducting and slight carbody changes. 
 
