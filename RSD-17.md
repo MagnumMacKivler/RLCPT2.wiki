@@ -2,7 +2,7 @@
 
 _Image Copyright Wil Hata_
 
-The RSD-17 was the MLW counterpart to the [RSD-15](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-15), unlike other MLW locomotives such as the [RS-18](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-18), the only major difference between the two were MLW's signature notchless hoods.
+The RSD-17 was the MLW counterpart to the [RSD-15](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-15), however, unlike other MLW locomotives such as the [RS-18](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-18), the only major difference between the two were MLW's signature notchless hoods.
 
 ## PT-Specific Information 
 
