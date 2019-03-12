@@ -29,7 +29,7 @@ Carbody Units (Freight)
 * Black Maria (DL-200 to DL-203)
 * FA-1
 * FA-2/FPA-2
-* FA-3 📄
+* FA-3 📄/FPA-3 📄
 * FA-4 📄/FPA-4
 
 Road Switcher (RS) Series
