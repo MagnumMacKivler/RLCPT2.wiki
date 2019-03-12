@@ -2,7 +2,7 @@
 
 _Image Copyright Wil Hata_
 
-The RSD-15 was the 251 powered replacement for the [RSD-7](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-7), being more of an upgrade to the model rather than a replacement with the only major difference being the engine. Having been proved as a solid locomotive, many found second lives, one of Alco's only six-axle designs to do so; As a result of it's decently sized production quantity and many finding new homes, a handful remain in preservation.
+The RSD-15 was the 251 powered replacement for the [RSD-7](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-7), being more of an upgrade to the model rather than a replacement with the only major difference being the engine. Having been proved as a solid locomotive, many found second lives, one of Alco's only six-axle designs to do so; As a result, many found homes at museums.
 
 ## PT-Specific Information 
 
