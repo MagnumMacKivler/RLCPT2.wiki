@@ -1,6 +1,6 @@
-![Take that, FM!](https://i.imgur.com/65tqgem.png)
+![Slightly MLW](https://i.imgur.com/FZoaBDh.png)
 
-_Image Copyright Wil Hata_
+_Image Copyright Don Jaworski_
 
 The RSD-17 was the MLW counterpart to the [RSD-15](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-15), however, unlike other MLW locomotives such as the [RS-18](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-18), the only major difference between the two were MLW's signature notchless hoods.
 
