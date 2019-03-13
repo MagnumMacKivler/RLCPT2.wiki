@@ -15,7 +15,7 @@ Switchers (Incomplete)
 * SW9
 * SW1200
 * SW900
-* SW1500
+* [SW1500](https://github.com/MagnumMacKivler/RLCPT2/wiki/SW1500)
 * SW1000
 * SW1001
 * MP15DC
