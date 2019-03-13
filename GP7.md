@@ -31,8 +31,8 @@ Transition Groups | 2, 1
 Transition Shunts | 1, 1
 Generator Transition | No
 Traction Control | APR
-Dynamic Braking (DB) Mode (if used) | Mechanical Blowers @ 50%
-DB Max Current | 600 Amps
+Dynamic Braking (DB) Mode (if used) | Mechanical Blowers @ 37.5%
+DB Max Current | 1500 Amps
 DB Max Continuous Current | 600 Amps
 Blended Braking | No
 ---
@@ -47,7 +47,7 @@ TM Overload Protection | No
 Starter Mode | Manual Primer, Manual Start
 Air Brake Schedule | 24-RL (2)
 Compressor CFM | 178 (Gardner Denver [WXE](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 800 RPM)
-Main Reservoir Volume | 17.8 Cubic Feet ⚠
+Main Reservoir Volume | 42.9 Cubic Feet (3)
 ---
 
 Notes:
@@ -56,3 +56,5 @@ Notes:
 (1): GP7s were also built on AAR Type As and EMD Fexicoil B trucks.
 
 (2): Units could also come with 6-BL (US) or 6SL (CAN) brake schedules.
+
+(3): If built with "torpedo tubes" the Main Res Volume would be 35.6 cubic feet.
