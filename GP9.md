@@ -51,6 +51,7 @@ Main Reservoir Volume | 42.9 Cubic Feet (3)
 ---
 
 Notes:
+
 ⚠: Not Verified or Educated Guess
 
 (1): GP7s were also built on AAR Type As and EMD Fexicoil B trucks.
