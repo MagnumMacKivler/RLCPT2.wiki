@@ -1,3 +1,6 @@
+![CV GP9](https://i.imgur.com/I12eYpA.jpg)
+_Central Vermont Railway GP9 4555 flying white metal flags at Valparaiso, Indiana on October 22, 1966, Chuck Zeiler photo_
+
 The GP9 was EMD's second model in the iconic "General Purpose" series, succeeding the [GP7](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP7) in 1954. Like its [Carbody Unit](https://github.com/MagnumMacKivler/RLCPT2/wiki/F9) and [6-motor](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD9) counterparts, the GP9's improved 567C prime mover developed an additional 250 Horsepower over the GP7. The GP9 performed exceptionally well in the North American market, selling over 4,000 units to a myriad of railroads. The GP9 was succeeded by the [GP18](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP18) and [GP20](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP20) in 1959.
 
 ## PT-Specific Information 
