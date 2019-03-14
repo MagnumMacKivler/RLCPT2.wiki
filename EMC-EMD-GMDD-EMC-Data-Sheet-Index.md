@@ -52,7 +52,7 @@ Special Duty / Standard Duty (SD) Series
 * SDP38/[SDP39](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD39)/[SDP40](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40)
 * [SDL39](https://github.com/MagnumMacKivler/RLCPT2/wiki/SDL39)
 * SDP45
-* [SD38-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD38-2)/SD39-2 📄/[SD40-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40-2)/SD45-2 
+* [SD38-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD38-2)/[SD39-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD39-2) 📄/[SD40-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40-2)/SD45-2 
 * [SD50](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD50)/SD60
 * SD60M/SD60I
 * SD60MAC
