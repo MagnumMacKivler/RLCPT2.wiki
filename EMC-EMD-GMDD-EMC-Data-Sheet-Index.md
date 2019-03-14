@@ -48,8 +48,8 @@ General Purpose (GP) Series
 Special Duty / Standard Duty (SD) Series
 * [SD7](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD7)/[SD9](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD9)/[SD18](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD18)/[SD24](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD24)
 * [SD28](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD28)/[SDP28](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD28)/[SD35/SDP35](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD35)
-* SD38/[SD39](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD39)/[SD40](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40)/[SD45](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD45)
-* SDP38/[SDP39](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD39)/[SDP40](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40)
+* [SD38](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD38)/[SD39](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD39)/[SD40](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40)/[SD45](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD45)
+* [SDP38](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD38)/[SDP39](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD39)/[SDP40](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40)
 * [SDL39](https://github.com/MagnumMacKivler/RLCPT2/wiki/SDL39)
 * SDP45
 * [SD38-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD38-2)/[SD39-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD39-2) 📄/[SD40-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40-2)/SD45-2 
