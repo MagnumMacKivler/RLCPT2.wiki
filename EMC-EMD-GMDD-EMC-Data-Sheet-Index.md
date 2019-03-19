@@ -83,6 +83,10 @@ DD ([D-D](https://en.wikipedia.org/wiki/AAR_wheel_arrangement#D-D)) Series
 * DDA40X
 * DDM45
 
-Export Series (Incomplete)
-* [G12](https://github.com/MagnumMacKivler/RLCPT2/wiki/G12)
-
+Export and Narrow Gauge Series (Incomplete)
+* [G12](https://github.com/MagnumMacKivler/RLCPT2/wiki/G12)/[DA](https://github.com/MagnumMacKivler/RLCPT2/wiki/G12)/[DAA](https://github.com/MagnumMacKivler/RLCPT2/wiki/G12)/[DAR](https://github.com/MagnumMacKivler/RLCPT2/wiki/G12)
+* G8/DBR/DB
+* G22AR/DC/DCP
+* GL22MC/DF/DFB/DFM
+* GT22MC/DFT
+* G22C/DQ/QR
