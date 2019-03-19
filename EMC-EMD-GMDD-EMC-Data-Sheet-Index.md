@@ -83,3 +83,6 @@ DD ([D-D](https://en.wikipedia.org/wiki/AAR_wheel_arrangement#D-D)) Series
 * DDA40X
 * DDM45
 
+Export Series (Incomplete)
+* [G12](https://github.com/MagnumMacKivler/RLCPT2/wiki/G12)
+
