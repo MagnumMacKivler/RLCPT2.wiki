@@ -85,7 +85,7 @@ DD ([D-D](https://en.wikipedia.org/wiki/AAR_wheel_arrangement#D-D)) Series
 
 Export and Narrow Gauge Series (Incomplete)
 * [G12](https://github.com/MagnumMacKivler/RLCPT2/wiki/G12)/[DA](https://github.com/MagnumMacKivler/RLCPT2/wiki/G12#new-zealand-railways-da-class)/[DAA](https://github.com/MagnumMacKivler/RLCPT2/wiki/G12#daa-rebuilds)/[DAR](https://github.com/MagnumMacKivler/RLCPT2/wiki/G12#dar-rebuilds-withdrawn)
-* G8/DBR/DB
+* [G8](https://github.com/MagnumMacKivler/RLCPT2/wiki/G8)/[DBR](https://github.com/MagnumMacKivler/RLCPT2/wiki/G8#dbr-rebuilds)/[DB](https://github.com/MagnumMacKivler/RLCPT2/wiki/G8)
 * [G22AR](https://github.com/MagnumMacKivler/RLCPT2/wiki/G22AR)/[DC](https://github.com/MagnumMacKivler/RLCPT2/wiki/G22AR)/[DCP](https://github.com/MagnumMacKivler/RLCPT2/wiki/G22AR#dcp-rebuilds)
 * [GL22MC](https://github.com/MagnumMacKivler/RLCPT2/wiki/GL22MC)/[DF](https://github.com/MagnumMacKivler/RLCPT2/wiki/GL22MC)/[DFB](https://github.com/MagnumMacKivler/RLCPT2/wiki/GL22MC#dfb-sub-class)/[DFM](https://github.com/MagnumMacKivler/RLCPT2/wiki/GL22MC#dfm-sub-class)
 * [GT22MC](https://github.com/MagnumMacKivler/RLCPT2/wiki/GT22MC)/[DFT](https://github.com/MagnumMacKivler/RLCPT2/wiki/GT22MC)
