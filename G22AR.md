@@ -8,7 +8,7 @@ Between 1978 and 1983, 85 of the later-build [DAs](https://github.com/MagnumMacK
 
 The class continues to be a major workhorse, operating either as single units or in multiple with other DC units or locomotives from the DFT, DX or DL classes.
 
-The class were used on KiwiRail Scenic's South Island Coastal Pacific, and was also used on the North Islands Northern Explorer until being replaced by a DFB, DFT, DXB or occasionally a DXC unit and on the TranzAlpine until being replaced by two DXC units. A unit is also occasionally employed to haul the Capital Connection service.
+The class were used on KiwiRail Scenic's South Island Coastal Pacific, and was also used on the North Islands Northern Explorer until being replaced by a [DFB](https://github.com/MagnumMacKivler/RLCPT2/wiki/GL22MC), [DFT](https://github.com/MagnumMacKivler/RLCPT2/wiki/GT22MC), DXB or occasionally a DXC unit and on the TranzAlpine until being replaced by two DXC units. A unit is also occasionally employed to haul the Capital Connection service.
 
 ## Rebuilds
 
