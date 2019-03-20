@@ -89,4 +89,3 @@ Export and Narrow Gauge Series (Incomplete)
 * [G22AR](https://github.com/MagnumMacKivler/RLCPT2/wiki/G22AR)/[DC](https://github.com/MagnumMacKivler/RLCPT2/wiki/G22AR)/[DCP](https://github.com/MagnumMacKivler/RLCPT2/wiki/G22AR#dcp-rebuilds)
 * [GL22MC](https://github.com/MagnumMacKivler/RLCPT2/wiki/GL22MC)/[DF](https://github.com/MagnumMacKivler/RLCPT2/wiki/GL22MC)/[DFB](https://github.com/MagnumMacKivler/RLCPT2/wiki/GL22MC#dfb-sub-class)/[DFM](https://github.com/MagnumMacKivler/RLCPT2/wiki/GL22MC#dfm-sub-class)
 * [GT22MC](https://github.com/MagnumMacKivler/RLCPT2/wiki/GT22MC)/[DFT](https://github.com/MagnumMacKivler/RLCPT2/wiki/GT22MC)
-* G22C/DQ/QR
