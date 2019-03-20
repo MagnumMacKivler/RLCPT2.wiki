@@ -63,7 +63,7 @@ Load Ramp Speed | 2 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Manual Primer, Manual Start
 Air Brake Schedule | 26L
-Compressor CFM | 254 (WBO @ 900 RPM) ⚠
+Compressor CFM | 254 (WBO @ 900 RPM)
 Main Reservoir Volume | 30.5 Cubic Feet ⚠
 ---
 
