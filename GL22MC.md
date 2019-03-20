@@ -10,7 +10,10 @@ The New Zealand Railways DF Units were powered by an EMD 12-645 engine, the same
 ## Sub-Classes
 
 ## DFB Sub-Class
-In the early 2000s a number of DFTs were fitted with the Maxitrax wheelslip control and received an internal sub-classification of DFM. This was used in the Amicus computer system only, and the classification was initially not applied to the locomotives themselves which remained identified as DFT. Although Maxitrax has since been removed from these locomotives some of the units that were classed as DFM have had the designation applied to them when repainted into the KiwiRail livery. Between 2006-07, Toll Rail installed the Brightstar engine management system into 12 DFT class locomotives, with these locomotives then officially reclassified as DFB. In June 2016, KiwiRail re-introduced the programme for a number of units.
+Between 2006-07, Toll Rail installed the Brightstar engine management system into twelve DFT class locomotives, with these locomotives then officially reclassified as DFB. In June 2016, KiwiRail re-introduced the programme for a number of units.
+
+## DFM Sub-Class
+In the early 2000s a number of DFTs were fitted with the Maxitrax wheelslip control and received an internal sub-classification of DFM. This was used in the Amicus computer system only, and the classification was initially not applied to the locomotives themselves which remained identified as DFT. Although Maxitrax has since been removed from these locomotives some of the units that were classed as DFM have had the designation applied to them when repainted into the KiwiRail livery.
 
 ### Some Original DF Units were Rebuilt into the class known as the [DFT](https://github.com/MagnumMacKivler/RLCPT2/wiki/GT22MC) *(T for Turbocharged)*
 
