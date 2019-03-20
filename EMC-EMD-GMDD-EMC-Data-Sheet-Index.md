@@ -84,7 +84,7 @@ DD ([D-D](https://en.wikipedia.org/wiki/AAR_wheel_arrangement#D-D)) Series
 * DDM45
 
 Export and Narrow Gauge Series (Incomplete)
-* [G12](https://github.com/MagnumMacKivler/RLCPT2/wiki/G12)/[DA](https://github.com/MagnumMacKivler/RLCPT2/wiki/G12)/[DAA](https://github.com/MagnumMacKivler/RLCPT2/wiki/G12)/[DAR](https://github.com/MagnumMacKivler/RLCPT2/wiki/G12)
+* [G12](https://github.com/MagnumMacKivler/RLCPT2/wiki/G12)/[DA](https://github.com/MagnumMacKivler/RLCPT2/wiki/G12#new-zealand-railways-da-class)/[DAA](https://github.com/MagnumMacKivler/RLCPT2/wiki/G12#daa-rebuilds)/[DAR](https://github.com/MagnumMacKivler/RLCPT2/wiki/G12#dar-rebuilds-withdrawn)
 * G8/DBR/DB
 * G22AR/DC/DCP
 * GL22MC/DF/DFB/DFM
