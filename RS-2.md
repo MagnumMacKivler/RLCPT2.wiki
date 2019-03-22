@@ -10,8 +10,8 @@ Horsepower | 1500 (2)
 Truck Type | AAR Type B
 Axles | 4
 Traction Motors | 4
-Minimum Weight | 220,000 lbs
-Maximum Weight | 260,000 lbs
+Minimum Weight | 230,000 lbs
+Maximum Weight | 254,000 lbs
 Model Base Speed | 65 MPH
 Top Speed | 65, or 75
 
@@ -44,7 +44,7 @@ HEP Standby/Run Mode | N/A
 Load Ramp Speed | 10 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start
-Air Brake Schedule | 6-SL (4)
+Air Brake Schedule | 6-DS
 Compressor CFM | 225 (Wabco [3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 1000 RPM)
 Main Reservoir Volume | 36.8 Cubic Feet
 ---
@@ -57,6 +57,4 @@ Main Reservoir Volume | 36.8 Cubic Feet
 
 (2): Very late units built with 12-244C engines have a horsepower rating of 1600.
 
-(3): Units with later GE 752s have a Max TM Current of 1500 Amps, a Max Continuous Current of 900 or 1085 Amps, and a Generator Max Current of 3000.
-
-(4): 24-RL was optional.
+(3): Units built after June 1947 are equipped with GE 752s and would have a Max TM Current of 1500 Amps, a Max Continuous Current of 900 or 1085 Amps, and a Generator Max Current of 3000.
