@@ -11,7 +11,7 @@ Truck Type | AAR Type B
 Axles | 4
 Traction Motors | 4
 Minimum Weight | 230,000 lbs
-Maximum Weight | 254,000 lbs
+Maximum Weight | 254,000 lbs ⚠
 Model Base Speed | 65 MPH
 Top Speed | 65, or 75
 
@@ -21,7 +21,7 @@ Electrical System | -
 -|-
 Generator Max Current | 2400 Amps (3)
 Max Traction Motor (TM) Current | 1200 Amps (3)
-Max Continuous TM Current | 900 Amps (3)
+Max Continuous TM Current | 800 Amps (3)
 Traction Motor Type | DC
 Factor of Adhesion | 25%
 Transition Mode | Manual with Selector
