@@ -53,7 +53,7 @@ Main Reservoir Volume | 36.8 Cubic Feet
 
 ⚠: Not Verified or Educated Guess
 
-(1): Later units were built with A, B, or C blocks.
+(1): Later units were built with A, B, or C blocks. Many units were also rebuilt with D, G, and H blocks.
 
 (2): Very late units built with 12-244C engines have a horsepower rating of 1600.
 
