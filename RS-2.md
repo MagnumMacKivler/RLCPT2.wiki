@@ -1,4 +1,4 @@
-air turbo [a]
+The RS-2 was the successor to the RS-1 and the predecessor of the RS-3, often being overshadowed and forgotten because of the latter. Designed as a high horsepower replacement of the RS-1 and as a road switcher counterpart to the FA-1, it's only short coming compared to it's full width stablemate was the inability to equip dynamic brakes. A overall solid design, many were rebuilt in the 50s with much improved 244 engines, increasing their lives exponentially. Unfortunately, even though a rugged and durable design, many were scrapped in the late 90s and early 2000s, leaving only 7 remaining in the current day.
 
 
 ## PT-Specific Information 
