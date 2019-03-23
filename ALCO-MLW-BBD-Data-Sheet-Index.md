@@ -35,8 +35,7 @@ Carbody Units (Freight)
 Road Switcher (RS) Series
 * RS-1/RSC-1
 * RSD-1
-* [RS-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-3
-2)/RSC-2
+* [RS-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-2)/RSC-2
 * [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-3)/RSC-3
 * [RSD-4](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-4)/[RSD-5](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-5)
 * [RSD-7](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-7)/[RSD-15](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-15)/[RSD-17](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-17)
