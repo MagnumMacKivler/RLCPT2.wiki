@@ -12,7 +12,7 @@ General Info | -
 -|-
 Prime Mover | ALCO 12-244 (1)
 Horsepower | 1500 (2)
-Truck Type | Alco A1A Early (3)
+Truck Type | Alco A1A Early (3)(4)
 Axles | 6 (3)
 Traction Motors | 4
 Minimum Weight | 236,000 lbs ⚠
@@ -24,9 +24,9 @@ Top Speed | 65, or 75
 
 Electrical System | -
 -|-
-Generator Max Current | 2400 Amps (4)
-Max Traction Motor (TM) Current | 1200 Amps (4)
-Max Continuous TM Current | 800 Amps (4)
+Generator Max Current | 2400 Amps (5)
+Max Traction Motor (TM) Current | 1200 Amps (5)
+Max Continuous TM Current | 800 Amps (5)
 Traction Motor Type | DC
 Factor of Adhesion | 25%
 Transition Mode | Manual with Selector
@@ -64,4 +64,6 @@ Main Reservoir Volume | 36.8 Cubic Feet
 
 (3): Often RSC locomotives had their idlers removed or trucks replaced with AAR Type B's, making the axle count four.
 
-(4): Units built after June 1947 are equipped with GE 752s and would have a Max TM Current of 1500 Amps, a Max Continuous Current of 900 or 1085 Amps, and a Generator Max Current of 3000.
+(4): Later RSC-2s used the Alco A1A Late.
+
+(5): Units built after June 1947 are equipped with GE 752s and would have a Max TM Current of 1500 Amps, a Max Continuous Current of 900 or 1085 Amps, and a Generator Max Current of 3000.
