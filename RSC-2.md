@@ -3,7 +3,7 @@
 _Image Copyright Chris Tokarcik_
 
 
-The RSC-2 was the successor to the [RSC-1](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-1) and the predecessor of the [RSC-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-3). Designed as a high horsepower replacement of the [RSC-1](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-1) and as a lighter axle loading version of the RS-2. Like it's four axle counterpart, many were rebuilt in the 50s with much improved 244 engines, increasing their lives exponentially. Often being retrucked by AAR Type B's, many lasted into preservation, leaving five around in original condition.
+The RSC-2 was the successor to the [RSC-1](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-1) and the predecessor of the [RSC-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-3). Designed as a high horsepower replacement of the [RSC-1](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-1) and as a lighter axle loading version of the [RS-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-2). Like it's four axle counterpart, many were rebuilt in the 50s with much improved 244 engines, increasing their lives exponentially. Often being retrucked by AAR Type B's, many lasted into preservation, leaving five around in original condition.
 
 
 ## PT-Specific Information 
@@ -12,8 +12,8 @@ General Info | -
 -|-
 Prime Mover | ALCO 12-244 (1)
 Horsepower | 1500 (2)
-Truck Type | Alco A1A Early
-Axles | 6
+Truck Type | Alco A1A Early (3)
+Axles | 6 (3)
 Traction Motors | 4
 Minimum Weight | 236,000 lbs ⚠
 Maximum Weight | 260,000 lbs ⚠
@@ -24,9 +24,9 @@ Top Speed | 65, or 75
 
 Electrical System | -
 -|-
-Generator Max Current | 2400 Amps (3)
-Max Traction Motor (TM) Current | 1200 Amps (3)
-Max Continuous TM Current | 800 Amps (3)
+Generator Max Current | 2400 Amps (4)
+Max Traction Motor (TM) Current | 1200 Amps (4)
+Max Continuous TM Current | 800 Amps (4)
 Traction Motor Type | DC
 Factor of Adhesion | 25%
 Transition Mode | Manual with Selector
@@ -62,4 +62,6 @@ Main Reservoir Volume | 36.8 Cubic Feet
 
 (2): Very late units built with 12-244C engines have a horsepower rating of 1600.
 
-(3): Units built after June 1947 are equipped with GE 752s and would have a Max TM Current of 1500 Amps, a Max Continuous Current of 900 or 1085 Amps, and a Generator Max Current of 3000.
+(3): Often RSC locomotives had their idlers removed or trucks replaced with AAR Type B's, making the axle count four.
+
+(4): Units built after June 1947 are equipped with GE 752s and would have a Max TM Current of 1500 Amps, a Max Continuous Current of 900 or 1085 Amps, and a Generator Max Current of 3000.
