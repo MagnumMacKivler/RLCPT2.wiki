@@ -1,6 +1,6 @@
 ![Donnie's Girl](https://i.imgur.com/5z6Kyik.jpg)
 
-The RSC-3, introduced in 1950 alongside the RS-3, as the successor of the [RSC-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-2). Powered by the now infamous 244 engine, the RS-3 was rather finicky, though to call it unreliable isn't justified; with the proper maintenance and care the RS-3 was a notoriously good puller and was heavily sought after by engineers. Having a significant production run of 1418 units (Alco's largest ever), you'd be mistaken to think they're a common sight, currently there are only six original North American RS-3s in revenue service.
+The RSC-3, introduced in 1950 alongside the [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-2), as the successor of the [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-2). Powered by the now infamous 244 engine, the RSC-3 was plagued by the same reputation as it's stablemates. Produced in very small numbers for the domestic market, they aren't a very common sight; with four remaining, one remains in North America in operation condition.
 
 
 ## PT-Specific Information 
@@ -9,11 +9,11 @@ General Info | -
 -|-
 Prime Mover | ALCO 12-244D (1)
 Horsepower | 1600
-Truck Type | AAR Type B
-Axles | 4
+Truck Type | Alco A1A Late
+Axles | 6
 Traction Motors | 4
-Minimum Weight | 240,000 lbs
-Maximum Weight | 254,000 lbs
+Minimum Weight | 240,000 lbs ⚠
+Maximum Weight | 254,000 lbs ⚠
 Model Base Speed | 65 MPH
 Top Speed | 65, 75, or 80
 
