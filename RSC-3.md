@@ -1,4 +1,7 @@
-![Donnie's Girl](https://i.imgur.com/5z6Kyik.jpg)
+![oops all my traction](https://i.imgur.com/t0QrzHQ.jpg)
+
+_Image Copyright flickr user Dn5824_
+
 
 The RSC-3, introduced in 1950 alongside the [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-3), as the successor of the [RSC-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-2). With the demand for lighter axle loadings in the United States almost gone, not many were built for the domestic market, with most going to Australia and Pakistan. As a result of being built mostly for the export market, many remain in service today.
 
