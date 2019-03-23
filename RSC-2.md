@@ -1,6 +1,6 @@
-![aeiou](https://i.imgur.com/fgTJqzi.png)
+![aeiou but lacking traction](https://i.imgur.com/6de8C6X.png)
 
-_Image Copyright Chris Tokarcik_
+_Image Copyright flickr user The Alco Safaris_
 
 
 The RSC-2 was the successor to the [RSC-1](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-1) and the predecessor of the [RSC-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-3). Designed as a high horsepower replacement of the [RSC-1](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-1) and as a lighter axle loading version of the [RS-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-2). Like it's four axle counterpart, many were rebuilt in the 50s with much improved 244 engines, increasing their lives exponentially. Often being retrucked by AAR Type B's, many lasted into preservation, leaving five around in original condition.
