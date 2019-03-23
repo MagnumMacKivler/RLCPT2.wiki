@@ -1,6 +1,6 @@
 ![Donnie's Girl](https://i.imgur.com/5z6Kyik.jpg)
 
-The RSC-3, introduced in 1950 alongside the [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-3), as the successor of the [RSC-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-2). With the demand for lighter axle loadings in the United States, not many were built for the domestic market. With the low production count, it's no surprise only four remain.
+The RSC-3, introduced in 1950 alongside the [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-3), as the successor of the [RSC-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-2). With the demand for lighter axle loadings in the United States, not many were built for the domestic market, and as a result only four remain.
 
 
 ## PT-Specific Information 
