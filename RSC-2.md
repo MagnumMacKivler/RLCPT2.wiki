@@ -3,7 +3,7 @@
 _Image Copyright Chris Tokarcik_
 
 
-The RS-2 was the successor to the [RS-1](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-1) and the predecessor of the [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-3), often being overshadowed and forgotten because of the latter. Designed as a high horsepower replacement of the [RS-1](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-1) and as a road switcher counterpart to the [FA-1](https://github.com/MagnumMacKivler/RLCPT2/wiki/FA-1), it's only short coming compared to it's full width stablemate was the inability to equip dynamic brakes. A overall solid design, many were rebuilt in the 50s with much improved 244 engines, increasing their lives exponentially. Unfortunately, even though a rugged and durable design, many were scrapped in the late 1990s and 2000s, leaving only seven remaining in the current day.
+The RSC-2 was the successor to the [RSC-1](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-1) and the predecessor of the [RSC-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-3). Designed as a high horsepower replacement of the [RSC-1](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-1) and as a lighter axle loading version of the RS-2. Like it's four axle counterpart, many were rebuilt in the 50s with much improved 244 engines, increasing their lives exponentially. Often being retrucked by AAR Type B's, many lasted into preservation, leaving five around in original condition.
 
 
 ## PT-Specific Information 
