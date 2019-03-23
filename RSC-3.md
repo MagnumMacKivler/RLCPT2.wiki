@@ -1,6 +1,6 @@
 ![Donnie's Girl](https://i.imgur.com/5z6Kyik.jpg)
 
-The RSC-3, introduced in 1950 alongside the [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-2), as the successor of the [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-2). Powered by the now infamous 244 engine, the RSC-3 was plagued by the same reputation as it's stablemates. Produced in very small numbers for the domestic market, they aren't a very common sight; with four remaining, one remains in North America in operation condition.
+The RSC-3, introduced in 1950 alongside the [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-3), as the successor of the [RSC-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-2). Powered by the now infamous 244 engine, the RSC-3 was plagued by the same reputation as it's stablemates. Produced in very small numbers for the domestic market, they aren't a very common sight; with four remaining, one remains in North America in operation condition.
 
 
 ## PT-Specific Information 
