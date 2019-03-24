@@ -17,8 +17,8 @@ Axles | 4
 Traction Motors | 4
 Minimum Weight | 230,000 lbs
 Maximum Weight | 254,000 lbs ⚠
-Model Base Speed | 65 MPH
-Top Speed | 65, or 75
+Model Base Speed | 60 MPH
+Top Speed | 60
 
 ---
 
@@ -30,10 +30,10 @@ Max Continuous TM Current | 840 Amps
 Traction Motor Type | DC
 Factor of Adhesion | 25%
 Transition Mode | Automatic with Selector Limiter
-Transition Groups | 2, 1, 1
+Transition Groups | 4, 2, 2
 Transition Shunts | 1, 1, 0.75
 Generator Transition | No
-Traction Control | APR
+Traction Control | None
 Dynamic Braking (DB) Mode (if used) | N/A
 DB Max Current | N/A
 DB Max Continuous Current | N/A
@@ -49,7 +49,7 @@ HEP Standby/Run Mode | N/A
 Load Ramp Speed | 10 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start
-Air Brake Schedule | 14-EL
+Air Brake Schedule | 14-EL (2)
 Compressor CFM | 228 (Wabco [3CD](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 740 RPM)
 Main Reservoir Volume | 36.8 Cubic Feet ⚠
 ---
@@ -57,3 +57,5 @@ Main Reservoir Volume | 36.8 Cubic Feet ⚠
 ### Notes
 
 ⚠: Not Verified or Educated Guess
+
+(2): 24-RL was optional on later production.
