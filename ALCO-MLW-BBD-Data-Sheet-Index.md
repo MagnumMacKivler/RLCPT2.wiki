@@ -12,9 +12,11 @@ Switchers
 * HH-660
 * HH-900
 * HH-1000
-* S-1/S-2/S-3/S-4/S-7/S-10
-* SSB-1 📄/SSB-2 📄
-* S-5/S-6
+* S-1/S-3/S-7
+* SSB-1 📄
+* S-2/S-4/S-10
+* SSB-2 📄
+* S-5/S-6/T-6
 * SSB-8
 * S-11/S-12/S-13
 
@@ -29,7 +31,6 @@ Carbody Units (Freight)
 * Black Maria (DL-200 to DL-203)
 * FA-1
 * FA-2/FPA-2
-* FA-3 📄/FPA-3 📄
 * FA-4 📄/FPA-4
 
 Road Switcher (RS) Series
