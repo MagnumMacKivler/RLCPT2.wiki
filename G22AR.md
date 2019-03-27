@@ -75,10 +75,10 @@ Main Reservoir Volume | 30.5 Cubic Feet ⚠
 
 **DC Micro:** In May 1988, trials were carried out using GE's BrightStar control system on DC 4588 and DC 4939, which were unsuccessful. In November 1988, DC 4588 was fitted with the Canadian ZTR wheel slip system. The system substantially enhanced traction on the bogies, maximising traction potential. DC 4628 followed in December 1988 and was also a success. Over the next 10 years, 64 DC locomotives had ZTR fitted.
 
-**Locolog and Tranzlog**
+**Locolog and Tranzlog:**
 Locolog was an event recorder system similar to a black box on aircraft. It was trialed successfully in 1986 on DC 4070 and DC 4778 before being fitted to all other main-line locomotives. It has since been supplanted by the locally produced Tranzlog system, with both systems having provided significant material to assist in accident investigations.
 
-**Fire suppression**
+**Fire suppression:**
 In 2014, six of the class were fitted with fire suppression to run passenger services through the 8.8 Kilometre Rimutaka Tunnel on the Wairarapa Line due to a change in requirements resulting from the Commission of Inquiry in the Pike River Mine disaster. This was removed from these locomotives in mid-2015 and reinstalled into the DFB class locomotives which took over the haulage of these services. However, fire suppression has been refitted to several members of the class in order to provide locomotives for passenger charter services and for back-up for The Great Journeys of New Zealand long-distance passenger services.
 
 ## Cab concerns
