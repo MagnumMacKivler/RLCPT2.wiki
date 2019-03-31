@@ -22,7 +22,6 @@ Universal Series (U-Boats)
 * U23C/[U30C](https://github.com/MagnumMacKivler/RLCPT2/wiki/U30C)/U33C/U36C/U34CH
 * U25B/U28B
 * U25C/U28C
-* U26C/DX/DXB/DXC/DXH/DXR
 * U50/U56 📄
 * U50C
 
@@ -55,3 +54,6 @@ Evolution Series (Gevo)
 * ES44C4
 * ET44AC
 * ET44C4
+
+Export Universal Series
+* U26C/DX/DXB/DXC/DXH/DXR
