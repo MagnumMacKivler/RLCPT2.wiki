@@ -16,7 +16,7 @@ Truck Type | AAR Type B
 Axles | 4
 Traction Motors | 4
 Minimum Weight | 230,000 lbs
-Maximum Weight | 254,000 lbs ⚠
+Maximum Weight | 244,000 lbs ⚠
 Model Base Speed | 65 MPH
 Top Speed | 65, or 75
 
