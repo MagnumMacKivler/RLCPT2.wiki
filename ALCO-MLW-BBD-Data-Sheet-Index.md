@@ -45,7 +45,7 @@ Road Switcher (RS) Series
 * RS-13 📄/RSC-13
 * RS-18 / RSC-14 🛠
 * RS-23/RSC-23 📄
-* RS-24 📄/RSC-24
+* RS-24 🛠📄/RSC-24 🛠
 * RS-27
 
 Century Series
