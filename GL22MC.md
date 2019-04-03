@@ -64,6 +64,7 @@ HEP Power Consumption | N/A
 HEP Standby/Run Mode | N/A
 Load Ramp Speed | 2 Amps/Tick
 TM Overload Protection | No
+TM Overload Protection (DFB Class) | Yes
 Starter Mode | Manual Primer, Manual Start
 Air Brake Schedule | 26L
 Compressor CFM | 254 (WBO @ 900 RPM)
