@@ -65,3 +65,17 @@ III- Locomotive Operation
 IV- Chat Commands
 
 ## What's New
+
+[(Table of Contents)](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#table-of-contents)
+
+## Installation Instructions
+
+[(Table of Contents)](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#table-of-contents)
+
+## Locomotive Operation
+
+[(Table of Contents)](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#table-of-contents)
+
+## Chat Commands
+
+[(Table of Contents)](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#table-of-contents)
