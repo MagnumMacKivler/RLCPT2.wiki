@@ -14,9 +14,9 @@ Welcome to Magnum's RLC Platinum 2.0, now released for public use! RLC Pt 2.0 is
 
 ## Table of Contents
 
-I- What's New
+[I- What's New](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#whats-new)
 
-II- Installation Instructions
+[II- Installation Instructions](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#installation-instructions)
 
     A- Where to Get It
 
@@ -42,7 +42,7 @@ II- Installation Instructions
 
     L- Updating RLC Pt 2.0
 
-III- Locomotive Operation
+[III- Locomotive Operation](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#locomotive-operation)
 
     A- Startup & Shutdown
 
@@ -62,7 +62,7 @@ III- Locomotive Operation
 
     I- Changing Operating Ends
 
-IV- Chat Commands
+[IV- Chat Commands](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#chat-commands)
 
 ## What's New
 
