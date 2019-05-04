@@ -172,13 +172,13 @@ Planned (Future) Features:
 
 [(Table of Contents)](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#table-of-contents)
 
-**A: Where to Get It (Probably Required):**
+### A: Where to Get It (Probably Required):
 
 1- Visit https://github.com/MagnumMacKivler/RLCPT2 and install RLC PT 2 to your Expression 2 folder by following the instructions on the site. Updated versions of RLC PT2 can be found here! Visit the RLC PT2 Wiki at https://github.com/MagnumMacKivler/RLCPT2/wiki (or click the Wiki link from the GitHub page) for helpful info on PT setup, locomotives, or general information about locomotives!
 
 Of course, because you are in fact looking at a manual hosted on the wiki, you're already there!
 
-**B: Basic Setup (Required):**
+### B: Basic Setup (Required):
 
 1- Select or Make an RLC PT2 Locomotive Config file. These can be found in "ptgamma/locos/". There's a lot to configure, so take your time and read through everything! 
 
@@ -205,6 +205,23 @@ Continue setup as follows:
 * Wire RLC's "BrakeCutIn" to the third TOGGLED button (Henceforth referred to as the "Brake Cut-In Switch") (For B units, you can skip this substep).
 * Wire RLC's "GenField" to the fourth TOGGLED button (Henceforth referred to as the "Gen Field Switch") (For B units, you can skip this substep).
 * You may find it convenient to label these buttons using the Wire Namer Tool.
+
+5- Spawn a Wire Pod Controller and link it to the Engineer's Seat (For B units, you can skip this step). Wire RLC's "Pod[ENTITY]" to the Pod Controller's "Entity[ENTITY]" output. _DO NOT WIRE IT TO "CREATE ENTITY"!_ You will probably also want to wire the Pod Controller's "Allow Buttons" and "Crosshair" inputs to a Constant Value of 1. All of Magnum's control stand/reader E2s have a "CONSTANT" output for this. In a pinc, you can wire "Allow Buttons" and "Crosshair" back to the Pod Controller "Active" too, but beware of visual bugs.
+
+6- Spawn a Wire Advanced Entity Marker (Adv Ent Marker) and link it to the Locomotive's trucks/bogies (Right Click the Marker, then Shift+Right Click the two trucks). Wire RLC's "Trucks[ARRAY]" to the Adv Ent Marker's "Entities[ARRAY]" output.
+
+6a- If your locomotive has span bolsters, spawn another Adv Ent Marker and link it to the Locomotive's span bolsters. Wire RLC's "SpanBolsters[ARRAY]" to this!
+
+7- Spawn an RLC PT2 Control Reader (ptgamma/RLC PT2 Control Reader.txt) or a modernized control stand (ptgamma/cstands_bg/cstand_aar.txt for example) in an accessible area.
+
+Which one do you use?
+Use the Modernized Control Stand if you're using one of the new Control Stand models. That chip contains the control reader within it. Use the Control Reader if you're using any other control stand, like the older (RLC PT1) control stands... or none at all! If you're using an older (RLC PT1) control stand, you should use "ptgamma/extras/Legacy_Control_Stand.txt" to make it work.
+
+Wire the Control Reader/Stand's "Pod[ENTITY]" input to the Pod Controller's "Entity[ENTITY]" output (For B units, you can skip this substep). Wire the Control Reader/Stand's "MU_Master" input to RLC's "MU_Master" output (For B units, you can skip this substep). Wire RLC's "CtlTable[TABLE]" input to the Control Reader/Stand's "CtlTable[TABLE]" output.
+
+8- Refresh the RLC Chip (you can do this easily by taking out the E2 tool and pressing Reload on it)!
+
+### C: Multiple Unit (MU) Setup:
 
 ## Locomotive Operation
 
