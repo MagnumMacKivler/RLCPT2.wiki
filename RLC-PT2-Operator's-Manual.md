@@ -223,6 +223,71 @@ Wire the Control Reader/Stand's "Pod[ENTITY]" input to the Pod Controller's "Ent
 
 ### C: Multiple Unit (MU) Setup:
 
+1- Spawn two Wire Sockets (Wire Plug Tool) and attach them to each end of the locomotive. _DO NOT PARENT THEM!_ The Sockets must be welded. Make sure that the "Use Array Inputs/Outputs Instead" tickbox is TICKED.
+As a standard convention, Locomotives should use the HL2 Lab Plug/Socket models to ensure compatibility.
+
+2- Wire the Sockets. Wire RLC's "FrontPlugIn[ARRAY]" and "RearPlugIn[ARRAY] to the corresponding Sockets. Wire the Sockets' "In[ARRAY]" inputs to RLC's corresponding outputs ("FrontPlugOut[ARRAY]" and "RearPlugOut[ARRAY]"
+
+3- Fabricate a Jumper Cable. Spawn two Wire Plugs on the ground about 192 units (about 3 PHX Blocks) apart. Rope the ends together with a NON-RIGID rope. Wire each Plug's "If[ARRAY]" to the other Plug's "Out[ARRAY]". Save this jumper cable as a separate dupe. Do not include it with the locomotive.
+
+### D: MU Headlights Setup (Requires MU Setup)
+
+1- Simply allow RLC to insert itself between the lights and whatever controls them in the I/O chain as follows: Wire RLC's "Lights_Front" and "Lights_Rear" to whatever controls each individual headlight (For example, the headlight button). Wire the Front and Rear Headlights' "On" to RLC's "Lights_Forward" and "Lights_Backward," respectively. If using Wire Lights instead of Wire Lamps, wire their "RGB[VECTOR]" to RLC's "Lights_Fwd_RGB" and "Lights_Back_RGB", respectively.
+
+### E: Dual Prime Mover (DPM) Setup:
+
+1- Simply repeat Basic Setup Step 4 using a separate set of 4 buttons (you do not need a second GenField or BrakeCutIn Button). RLC's Wire inputs for the 2nd Prime Mover are "Prime2", "Start2", "Isolation2", and "EngineRun2".
+
+### F: Head-End Power (HEP) Setup:
+
+1- Spawn two NON-TOGGLED Wire Buttons somewhere accessible. Wire RLC's "HEP_Up" to one of the Wire Buttons. Wire RLC's "HEP_Dn" to the other Wire Button. Wire the Control Reader/Stand's "HEP_Notch" input to RLC's "HEP_Notch" output.
+
+### G: Slug Compatibility (Requires MU Setup):
+
+1- Spawn two Wire Sockets and attach them to each end of the Locomotive. Again, weld them instead of parenting them, and be sure to have "Use Array Inputs/Outputs Instead" ticked.
+
+2- Wire the Sockets. Wire RLC's "FrontCurrentIn[ARRAY]" and "FrontCurrentOut[ARRAY]" to the corresponding Sockets. Wire the Sockets' "In[ARRAY]" inputs to RLC's corresponding outputs ("FrontCurrentOut[ARRAY]" and "RearCurrentOut[ARRAY]"). The Current Sockets can be connected via a separate standard MU Jumper Cable.
+
+### H: Remote Control Compatability:
+
+1- Spawn a TOGGLED Wire Button somewhere accessible. Wire the Control Reader/Stand's "RemoteControl" input to this Button (Henceforth referred to as the "Remote Control Switch"). Wire the Control Reader/Stand's "Active" input to the Pod Controller's "Active" Output. Wire RLC's "RemoteMode" input to the Control Reader/Stand's "RemoteMode" output. You can now control the locomotive using the Wire Remote Controller SWEP, provided the Remote Control Switch is on.
+
+### I: Buttonless Starting
+
+You don't actually need to have a full set of buttons for starting and shutting down the locomotive, since the AutoStart and Shutdown commands exist. This is useful if you find you have problems with people (including you) accidentally pressing the starter buttons at inopportune times. You can make a locomotive without:
+
+* The Starter Switch
+* The Primer Switch
+
+However you will still need all of the other buttons for Isolation, Engine Run, Gen Field, etc. If you have the "Latched Primer" or "automatic Start" on your locomotive, you MUST wire RLC's "Prime1" (And "Prime2" if applicable) back to RLC's "PrimerSet1" (and "PrimerSet2" if applicable) outputs.
+
+### J: Dual Control Stand Setup
+
+The Dual Control Stand Mux (Multiplexer) E2 ("ptgamma/extras/Dual_Control_Stand_Mux.txt") is a convenient way of sourcing two separate control setups for dual-control stand or dual-cab locomotives. Simply set up two completely independent control stands with separate Engine Run, Gen Field, and Brake Cut-In Switches. The Mux E2 has two sets of inputs and one set of outputs. Wire all the RLC PT2 inputs you'd normally connect to the control stand, to the Mux instead. Wire the Control Reader/Stand's "UsingRearSeat" input to the Mux's "UsingRearSeat" output. Lastly, wire the Mux's inputs to the corresponding outputs on the Front and Rear Control Readers/Stands, and you're done.
+
+Note: The variable "MainLogicType" in the Mux E2's Config changes how the Engine Run/Gen Field switches on the two Control Readers/Stands behave. For most locomotives (EMD/ALCO), they are AND'd together, and the engineer is supposed to turn on the OPPOSITE SWITCH FIRST. For some locomotives (FM), the switches are OR'd together, and the only switches that should be on are on the side the engineer is controlling.
+
+### K: Extra Inputs
+
+There are a few optional inputs left over that weren't covered above. What do they do?
+
+* "HandBrakeOverride" (RLC) Allows external control of the handbrake.
+* "EmBrake" (Control Reader/Stand) allows external control of the Emergency Brake. Fender Bender Defender (FBD) has an output for this!
+* "IsolateBrakes" (RLC) allows you to cut out the Trainline/Automatic brakes for switching. This will make your brakes release faster, but you'll only be able to brake the locomotive!
+* "Number[STRING]" (RLC AND Control Reader/Stand) lets RLC know what the running number of the Locomotive is. This allows you to send Chat Commands to individual locomotives!
+
+### L: Updating RLC PT 2.0
+
+Every now and then, RLC PT2 may be updated. This should be easy to notice as long as you have an internet connection, as RLC PT2 will check for updates when spawned in.
+
+If an update is available:
+
+1- Go to the RLC PT2 GitHub (https://github.com/MagnumMacKivler/RLCPT2) and download the most recent version, including all accompanying files.
+
+2- Specify one of your config files in the RLC PT2 chip and upload it into the RLC chip of an existing RLC PT2 locomotive. RLC PT2 will automatically check to see if your Locomotive Config, Engine Config, Control Config, and Control Reader/Stand E2s are up to date. If any of them aren't RLC PT2 will notify you immediately via chat message.
+
+3- If any configs are out of date, update them using the latest versions on the GitHub. Once you re-upload the RLC PT2 chip, and it doesn't throw any more errors, your RLC PT2 is completely up to date!
+
 ## Locomotive Operation
 
 [(Table of Contents)](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#table-of-contents)
