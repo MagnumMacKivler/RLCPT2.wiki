@@ -44,23 +44,23 @@ Welcome to Magnum's RLC Platinum 2.0, now released for public use! RLC Pt 2.0 is
 
 [III- Locomotive Operation](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#locomotive-operation)
 
-    A- Startup & Shutdown
+----A- Startup & Shutdown
 
-    B- Reverser
+----B- Reverser
 
-    C- Throttle
+----C- Throttle
 
-    D- Dynamic Brakes
+----D- Dynamic Brakes
 
-    E- The Air System
+----E- The Air System
 
-    F- Train Brakes
+----F- Train Brakes
 
-    G- Locomotive Brakes
+----G- Locomotive Brakes
 
-    H- Transition & Selector
+----H- Transition & Selector
 
-    I- Changing Operating Ends
+----I- Changing Operating Ends
 
 [IV- Chat Commands](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#chat-commands)
 
