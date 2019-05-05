@@ -18,29 +18,29 @@ Welcome to Magnum's RLC Platinum 2.0, now released for public use! RLC Pt 2.0 is
 
 [II- Installation Instructions](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#installation-instructions)
 
-    [A- Where to Get It](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#a-where-to-get-it-probably-required)
+----[A- Where to Get It](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#a-where-to-get-it-probably-required)
 
-    [B- Basic Setup](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#b-basic-setup-required)
+----[B- Basic Setup](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#b-basic-setup-required)
 
-    [C- Multiple Unit (MU) Setup](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#c-multiple-unit-mu-setup)
+----[C- Multiple Unit (MU) Setup](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#c-multiple-unit-mu-setup)
 
-    [D- MU Headlights Setup](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#d-mu-headlights-setup-requires-mu-setup)
+----[D- MU Headlights Setup](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#d-mu-headlights-setup-requires-mu-setup)
 
-    [E- Dual Prime Mover (DPM) Setup](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#e-dual-prime-mover-dpm-setup)
+----[E- Dual Prime Mover (DPM) Setup](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#e-dual-prime-mover-dpm-setup)
 
-    [F- Head-End Power (HEP) Setup](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#f-head-end-power-hep-setup)
+----[F- Head-End Power (HEP) Setup](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#f-head-end-power-hep-setup)
 
-    [G- Slug Compatibility](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#g-slug-compatibility-requires-mu-setup)
+----[G- Slug Compatibility](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#g-slug-compatibility-requires-mu-setup)
 
-    [H- Remote Control Compatibility](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#h-remote-control-compatability)
+----[H- Remote Control Compatibility](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#h-remote-control-compatability)
 
-    [I- Buttonless Starting](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#i-buttonless-starting)
+----[I- Buttonless Starting](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#i-buttonless-starting)
 
-    [J- Dual Control Stand Setup](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#j-dual-control-stand-setup)
+----[J- Dual Control Stand Setup](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#j-dual-control-stand-setup)
 
-    [K- Extra Inputs](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#k-extra-inputs)
+----[K- Extra Inputs](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#k-extra-inputs)
 
-    [L- Updating RLC Pt 2.0](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#l-updating-rlc-pt-20)
+----[L- Updating RLC Pt 2.0](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#l-updating-rlc-pt-20)
 
 [III- Locomotive Operation](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#locomotive-operation)
 
