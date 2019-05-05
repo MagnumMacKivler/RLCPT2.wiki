@@ -18,29 +18,29 @@ Welcome to Magnum's RLC Platinum 2.0, now released for public use! RLC Pt 2.0 is
 
 [II- Installation Instructions](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#installation-instructions)
 
-    A- Where to Get It
+    [A- Where to Get It](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#a-where-to-get-it-probably-required)
 
-    B- Basic Setup
+    [B- Basic Setup](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#b-basic-setup-required)
 
-    C- Multiple Unit (MU) Setup
+    [C- Multiple Unit (MU) Setup](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#c-multiple-unit-mu-setup)
 
-    D- MU Headlights Setup
+    [D- MU Headlights Setup](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#d-mu-headlights-setup-requires-mu-setup)
 
-    E- Dual Prime Mover (DPM) Setup
+    [E- Dual Prime Mover (DPM) Setup](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#e-dual-prime-mover-dpm-setup)
 
-    F- Head-End Power (HEP) Setup
+    [F- Head-End Power (HEP) Setup](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#f-head-end-power-hep-setup)
 
-    G- Slug Compatibility
+    [G- Slug Compatibility](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#g-slug-compatibility-requires-mu-setup)
 
-    H- Remote Control Compatibility
+    [H- Remote Control Compatibility](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#h-remote-control-compatability)
 
-    I- Buttonless Starting
+    [I- Buttonless Starting](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#i-buttonless-starting)
 
-    J- Dual Control Stand Setup
+    [J- Dual Control Stand Setup](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#j-dual-control-stand-setup)
 
-    K- Extra Inputs
+    [K- Extra Inputs](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#k-extra-inputs)
 
-    L- Updating RLC Pt 2.0
+    [L- Updating RLC Pt 2.0](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#l-updating-rlc-pt-20)
 
 [III- Locomotive Operation](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#locomotive-operation)
 
@@ -180,6 +180,8 @@ Of course, because you are in fact looking at a manual hosted on the wiki, you'r
 
 ### B: Basic Setup (Required):
 
+[(Table of Contents)](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#table-of-contents)
+
 1- Select or Make an RLC PT2 Locomotive Config file. These can be found in "ptgamma/locos/". There's a lot to configure, so take your time and read through everything! 
 
 2- Configure RLC PT 2.0 (Henceforth referred to as "RLC"). A lot of the config has been outsourced to the Locomotive Config and Control Reader/Stand E2s. Need help making a locomotive config? Check out https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2 !
@@ -223,6 +225,8 @@ Wire the Control Reader/Stand's "Pod[ENTITY]" input to the Pod Controller's "Ent
 
 ### C: Multiple Unit (MU) Setup:
 
+[(Table of Contents)](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#table-of-contents)
+
 1- Spawn two Wire Sockets (Wire Plug Tool) and attach them to each end of the locomotive. _DO NOT PARENT THEM!_ The Sockets must be welded. Make sure that the "Use Array Inputs/Outputs Instead" tickbox is TICKED.
 As a standard convention, Locomotives should use the HL2 Lab Plug/Socket models to ensure compatibility.
 
@@ -232,17 +236,25 @@ As a standard convention, Locomotives should use the HL2 Lab Plug/Socket models 
 
 ### D: MU Headlights Setup (Requires MU Setup)
 
+[(Table of Contents)](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#table-of-contents)
+
 1- Simply allow RLC to insert itself between the lights and whatever controls them in the I/O chain as follows: Wire RLC's "Lights_Front" and "Lights_Rear" to whatever controls each individual headlight (For example, the headlight button). Wire the Front and Rear Headlights' "On" to RLC's "Lights_Forward" and "Lights_Backward," respectively. If using Wire Lights instead of Wire Lamps, wire their "RGB[VECTOR]" to RLC's "Lights_Fwd_RGB" and "Lights_Back_RGB", respectively.
 
 ### E: Dual Prime Mover (DPM) Setup:
+
+[(Table of Contents)](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#table-of-contents)
 
 1- Simply repeat Basic Setup Step 4 using a separate set of 4 buttons (you do not need a second GenField or BrakeCutIn Button). RLC's Wire inputs for the 2nd Prime Mover are "Prime2", "Start2", "Isolation2", and "EngineRun2".
 
 ### F: Head-End Power (HEP) Setup:
 
+[(Table of Contents)](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#table-of-contents)
+
 1- Spawn two NON-TOGGLED Wire Buttons somewhere accessible. Wire RLC's "HEP_Up" to one of the Wire Buttons. Wire RLC's "HEP_Dn" to the other Wire Button. Wire the Control Reader/Stand's "HEP_Notch" input to RLC's "HEP_Notch" output.
 
 ### G: Slug Compatibility (Requires MU Setup):
+
+[(Table of Contents)](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#table-of-contents)
 
 1- Spawn two Wire Sockets and attach them to each end of the Locomotive. Again, weld them instead of parenting them, and be sure to have "Use Array Inputs/Outputs Instead" ticked.
 
@@ -250,9 +262,13 @@ As a standard convention, Locomotives should use the HL2 Lab Plug/Socket models 
 
 ### H: Remote Control Compatability:
 
+[(Table of Contents)](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#table-of-contents)
+
 1- Spawn a TOGGLED Wire Button somewhere accessible. Wire the Control Reader/Stand's "RemoteControl" input to this Button (Henceforth referred to as the "Remote Control Switch"). Wire the Control Reader/Stand's "Active" input to the Pod Controller's "Active" Output. Wire RLC's "RemoteMode" input to the Control Reader/Stand's "RemoteMode" output. You can now control the locomotive using the Wire Remote Controller SWEP, provided the Remote Control Switch is on.
 
 ### I: Buttonless Starting
+
+[(Table of Contents)](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#table-of-contents)
 
 You don't actually need to have a full set of buttons for starting and shutting down the locomotive, since the AutoStart and Shutdown commands exist. This is useful if you find you have problems with people (including you) accidentally pressing the starter buttons at inopportune times. You can make a locomotive without:
 
@@ -263,11 +279,15 @@ However you will still need all of the other buttons for Isolation, Engine Run, 
 
 ### J: Dual Control Stand Setup
 
+[(Table of Contents)](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#table-of-contents)
+
 The Dual Control Stand Mux (Multiplexer) E2 ("ptgamma/extras/Dual_Control_Stand_Mux.txt") is a convenient way of sourcing two separate control setups for dual-control stand or dual-cab locomotives. Simply set up two completely independent control stands with separate Engine Run, Gen Field, and Brake Cut-In Switches. The Mux E2 has two sets of inputs and one set of outputs. Wire all the RLC PT2 inputs you'd normally connect to the control stand, to the Mux instead. Wire the Control Reader/Stand's "UsingRearSeat" input to the Mux's "UsingRearSeat" output. Lastly, wire the Mux's inputs to the corresponding outputs on the Front and Rear Control Readers/Stands, and you're done.
 
 Note: The variable "MainLogicType" in the Mux E2's Config changes how the Engine Run/Gen Field switches on the two Control Readers/Stands behave. For most locomotives (EMD/ALCO), they are AND'd together, and the engineer is supposed to turn on the OPPOSITE SWITCH FIRST. For some locomotives (FM), the switches are OR'd together, and the only switches that should be on are on the side the engineer is controlling.
 
 ### K: Extra Inputs
+
+[(Table of Contents)](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#table-of-contents)
 
 There are a few optional inputs left over that weren't covered above. What do they do?
 
@@ -277,6 +297,8 @@ There are a few optional inputs left over that weren't covered above. What do th
 * "Number[STRING]" (RLC AND Control Reader/Stand) lets RLC know what the running number of the Locomotive is. This allows you to send Chat Commands to individual locomotives!
 
 ### L: Updating RLC PT 2.0
+
+[(Table of Contents)](https://github.com/MagnumMacKivler/RLCPT2/wiki/RLC-PT2-Operator's-Manual#table-of-contents)
 
 Every now and then, RLC PT2 may be updated. This should be easy to notice as long as you have an internet connection, as RLC PT2 will check for updates when spawned in.
 
