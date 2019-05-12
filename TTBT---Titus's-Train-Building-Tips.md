@@ -2,7 +2,7 @@ A basic series of Wiki Pages for players who want to know how build a Locomotive
 
 # Basic
 * Where to find models
-* How to add Bogies to a Locomotive
+* [How to add Bogies to a Locomotive](https://github.com/MagnumMacKivler/RLCPT2/wiki/How-to-add-Bogies-to-your-Locomotive)
 * How to add RLCPT2 to your Locomotive
 
 # Advanced
