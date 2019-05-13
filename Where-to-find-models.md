@@ -14,7 +14,7 @@ Head onto one of the FC&N Garry's Mod Servers and open Console *(Default Key: **
 
 Type in, `lets get magspack` and read what follows. This will install the Magspack E2 Pack, I will go into more detail in another page.
 
-# How to find Grovestreets Models
+# How to find Grovestreetgman's Models
 Now that you have the addons downloaded and mounted, We can find them in-game.
 
 Open your Spawn Menu *(Default Key: **Q**)* Click on the + Icon on the "Addons" to expand the Addons Section.
