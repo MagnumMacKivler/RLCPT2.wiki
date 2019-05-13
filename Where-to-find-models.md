@@ -1,6 +1,7 @@
 Hi, I’m Titus, Well that’s what my online friends like to call me. Welcome to Titus's Train Build Tips *(TTBT for short)*
 This a short series covering the basics of Train Build and how to get a train running from a "New Player" Standpoint.
 This page will be on, Where to find Locomotive Models and Parts / Details.
+### Required Skill Level: Basic understanding of Garry's Mod
 
 # Before we Begin
 Before we begin, you need to download the Locomotive addons. To download them use the link below to head to the FC&N Addon Collection. I suggest you click on the **"Subscribe to all"** to download all the addons that will be required.
