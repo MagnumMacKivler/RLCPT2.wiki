@@ -6,6 +6,7 @@ This page will be on, Where to find Locomotive Models and Parts / Details.
 Before we begin, you need to download the Locomotive addons. To download them use the link below to head to the FC&N Addon Collection. I suggest you click on the **"Subscribe to all"** to download all the addons that will be required.
 
 ### [FC&N Addon Collection](http://steamcommunity.com/sharedfiles/filedetails/?id=390798140)
+**MAKE SURE! You unsubscribe from these addons however, [Nadmod Prop Protection](https://steamcommunity.com/sharedfiles/filedetails/?id=159298542) and [Workstop](https://steamcommunity.com/sharedfiles/filedetails/?id=256758253)**
 
 ## Optional
 Head onto one of the FC&N Garry's Mod Servers and open Console *(Default Key: **~**)*
