@@ -5,7 +5,7 @@ This page will be on, Where to find Locomotive Models and Parts / Details.
 # Before we Begin
 Before we begin, you need to download the Locomotive addons. To download them use the link below to head to the FC&N Addon Collection. I suggest you click on the **"Subscribe to all"** to download all the addons that will be required.
 
-### [FC&N Addon Collection Pack](http://steamcommunity.com/sharedfiles/filedetails/?id=390798140)
+### [FC&N Addon Collection](http://steamcommunity.com/sharedfiles/filedetails/?id=390798140)
 
 ## Optional
 Head onto one of the FC&N Garry's Mod Servers and open Console *(Default Key: **~**)*
