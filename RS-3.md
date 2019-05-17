@@ -15,24 +15,24 @@ Traction Motors | 4
 Minimum Weight | 240,000 lbs
 Maximum Weight | 254,000 lbs
 Model Base Speed | 65 MPH
-Top Speed | 65, 75, 80, or 92
+Top Speed | 65, 75, 80, or 92 MPH
 
 ---
 
 Electrical System | -
 -|-
-Generator Max Current | 3000 Amps
-Max Traction Motor (TM) Current | 1500 Amps
+Generator Max Current | 3000 Amps (2)
+Max Traction Motor (TM) Current | 1500 Amps (2)
 Max Continuous TM Current | 1085 Amps
 Traction Motor Type | DC
 Factor of Adhesion | 25%
-Transition Mode | Manual with Selector (2)
+Transition Mode | Manual with Selector (3)
 Transition Groups | 2, 2, 1, 1
 Transition Shunts | 1, 0.75, 1, 0.75
 Generator Transition | No
 Traction Control | APR
 Dynamic Braking (DB) Mode (if used) | Electrical Blowers (4)
-DB Max Current | 1500 Amps
+DB Max Current | 1500 Amps (2)
 DB Max Continuous Current | 640 Amps (5)
 Blended Braking | No
 
@@ -46,7 +46,7 @@ HEP Standby/Run Mode | N/A
 Load Ramp Speed | 10 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start
-Air Brake Schedule | 6-SL (3)
+Air Brake Schedule | 6-SL (6)
 Compressor CFM | 225 (Wabco [3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 1000 RPM)
 Main Reservoir Volume | 36.8 Cubic Feet
 ---
@@ -57,10 +57,12 @@ Main Reservoir Volume | 36.8 Cubic Feet
 
 (1): Later units were built with G or even H blocks.
 
-(2): "Automatic with Selector" was optional on early units, and standard on later units.
+(2): Very late units had a Max TM Current and DB Max Current of 1800 Amps, and a Gen Max Current of 3600 Amps.
 
-(3): 24-RL was optional.
+(3): "Automatic with Selector" was optional on early units, and standard on later units.
 
 (4): Later units had Mechanical Blowers @ 50%
 
-(5): Later units had a max continuous of 800 Amps.
+(5): In later production A high capacity brake grid was optional, raising the max continuous of 800 Amps.
+
+(6): 24-RL was optional.
