@@ -15,10 +15,10 @@ Horsepower | 1000
 Truck Type | AAR Type B
 Axles | 4
 Traction Motors | 4
-Minimum Weight | 230,000 lbs
-Maximum Weight | 254,000 lbs ⚠
+Minimum Weight | 240,000 lbs
+Maximum Weight | 248,000 lbs ⚠
 Model Base Speed | 60 MPH
-Top Speed | 60
+Top Speed | 60 MPH
 
 ---
 
