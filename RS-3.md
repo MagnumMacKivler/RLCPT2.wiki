@@ -1,4 +1,7 @@
-![Donnie's Girl](https://i.imgur.com/5z6Kyik.jpg)
+![chock full of 244](https://i.imgur.com/U0r57LJ.jpg)
+
+_Image Copyright flickr user Houghton's RailImages_
+
 
 The RS-3, introduced in 1950, was the successor of the [RS-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-2), and the road switcher companion to the [FA-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/FA-2). Powered by the now infamous 244 engine, the RS-3 was rather finicky, though to call it unreliable isn't justified; with the proper maintenance and care the RS-3 was a notoriously good puller and was heavily sought after by engineers. Having a significant production run of 1418 units (Alco's largest ever), you'd be mistaken to think they're a common sight, currently there are only six original North American RS-3s in revenue service.
 
