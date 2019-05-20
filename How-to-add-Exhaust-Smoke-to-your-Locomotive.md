@@ -14,3 +14,6 @@ Set the engine "cleaniness" value to your liking. Use this guide to set it:
 >     # 1 is a 'oh god please fix your engine it is dying' and your engine is basically constantly smoking
 >     # you should probably have a minimum of like, 4 - 4.5 in cleanliness because below that your engine is gonna die
 
+
+# [TO BE FINISHED] (5/20/19 12:07:23 NZDT)
+
