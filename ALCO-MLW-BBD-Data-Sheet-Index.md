@@ -67,9 +67,8 @@ Modular Series (M-Liners)
 * [M630](https://github.com/MagnumMacKivler/RLCPT2/wiki/M630)/[M636](https://github.com/MagnumMacKivler/RLCPT2/wiki/M636)/[M640](https://github.com/MagnumMacKivler/RLCPT2/wiki/M640)
 
 Light, Rapid, Comfortable/Léger, Rapide, et Confortable (LRC)
-* LRC-1
-* LRC-2
-* LRC-3
+* LRC
+* LRC-1/LRC-2/LRC-3
 
 HRC Line (High Revenue Capacity)
 * [HR-406](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR406) 📄
