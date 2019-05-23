@@ -5,8 +5,8 @@ Horsepower | 5000
 Truck Type | EMD HTC-R II
 Axles | 6
 Traction Motors | 6
-Minimum Weight | ###,### lbs
-Maximum Weight | ###,### lbs
+Minimum Weight | 420,000 lbs
+Maximum Weight | 435,000 lbs
 Model Base Speed | 75 MPH
 Top Speed | 75 or 80 MPH
  
