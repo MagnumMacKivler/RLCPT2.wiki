@@ -56,8 +56,8 @@ Special Duty / Standard Duty (SD) Series
 * [SD49](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD49) 📄/[SD50](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD50)/[SD60](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD60)
 * [SD60M](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD60)/[SD60I](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD60)
 * SD60MAC
-* SD70
-* SD70M/SD70I
+* [SD70](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70)
+* [SD70M](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70)/[SD70I](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70)
 * SD70MAC
 * SD80MAC/[SD90MAC-H](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD90MAC)/[SD90-43MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD9043MAC)
 * SD70M-2/SD70ACe/SD70ACe-T4
