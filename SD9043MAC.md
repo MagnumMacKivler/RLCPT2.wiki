@@ -10,7 +10,7 @@ Most "SD90MAC" line locomotives were the SD9043MAC variant, and outlasted their 
 General Info | -
 -|-
 Prime Mover | EMD 16-710G3-ES
-Horsepower | 4300 (1)
+Horsepower | 4300
 Truck Type | EMD HTC-R II
 Axles | 6
 Traction Motors | 6
@@ -55,5 +55,3 @@ Main Reservoir Volume | 33.8 Cubic Feet ⚠
 ###Notes:
 
 ⚠: Not verified or educated guess
-
-(1) Later units were produced with **4300 Horsepower**
