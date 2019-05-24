@@ -49,7 +49,7 @@ Load Ramp Speed | 1 Amps/Tick
 TM Overload Protection | N/A
 Starter Mode | Fully Automatic Start
 Air Brake Schedule | 26L
-Compressor CFM | 274.3 (Gardner Denver [WBO](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 1000 RPM)
+Compressor CFM | 254 (Gardner Denver [WBO](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 900 RPM)
 Main Reservoir Volume | 33.8 Cubic Feet ⚠
 ---
 ###Notes:
