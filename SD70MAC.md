@@ -6,7 +6,7 @@ The SD70MAC was Electro-Motive's answer to the newly created General Electric [A
 
 The SD70MAC was only available with the wide cab, however it still retained the "M" in the designation to signify its presence, as this was EMD's practice at the time. No standard cab "SD70AC" was ever made, nor cataloged. 
 
-Alaska Railroad purchased SD70MAC locomotives for not only coal service, but also had a small order set up for passenger service as well. This batch of locomotives was equipped with Head End Power for modern electricity setup by using power from the traction motors. 
+Alaska Railroad purchased SD70MAC locomotives for not only coal service, but also had a small order set up for passenger service as well. This batch of locomotives was equipped with Head End Power for modern electricity setup by using power from the traction motors. Electro-motive Division, however, did not officially offer this, and this was a setup created for the special needs of the ARR
 
 The SD70MAC was produced from 1993 to the end of 2004, when the EPA Tier 2 diesel emissions requirements took effect. The replacement to this locomotive was the Tier-II compliant [SD70ACe](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70ACe). The total number of units was 1109 locomotives. 
 
