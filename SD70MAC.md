@@ -1,4 +1,14 @@
-The SD70MAC 
+![](https://ogrforum.ogaugerr.com/fileSendAction/fcType/0/fcOid/7343020870566836/filePointer/7343020873224911/fodoid/7343020873224902/imageType/LARGE/inlineImage/true/BN%20SD70MAC.jpg)
+
+_A Burlington Northern SD70MAC shows off the executive scheme, exclusive to only SD70MAC locomotives and the railroad executive train [F9](https://github.com/MagnumMacKivler/RLCPT2/wiki/F9) and [E9](https://github.com/MagnumMacKivler/RLCPT2/wiki/E9) streamlined units. Photo credit unknown_
+
+The SD70MAC was Electro-Motive's answer to the newly created General Electric [AC4400CW](https://github.com/MagnumMacKivler/RLCPT2/wiki/AC4400CW), and featured the Siemens 1TB2630 AC traction motor (also used in the [SD60MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD60MAC)). Alternating current locomotives are able to haul heavy trains at lower speeds a lot more effectively than traditional direct current locomotives, and most railroads purchased them for mainline coal train service. The SD70MAC was the first introduction to AC locomotives for most railroads, and primarily railroads after their 70MAC orders purchased AC locomotives exclusively from both EMD and GE (with the exception of Canadian National and Norfolk Southern). 
+
+The SD70MAC was only available with the wide cab, however it still retained the "M" in the designation to signify that it still had the cab. No standard cab "SD70AC" was ever made, nor cataloged. 
+
+Alaska Railroad purchased SD70MAC locomotives for not only coal service, but also had a small order set up for passenger service as well. This batch of locomotives was equipped with Head End Power for modern electricity setup for passenger cars by using power from the traction motors. 
+
+The SD70MAC was produced from 1993 to 2005, when the EPA Tier 2 diesel emissions requirements took effect. The replacement to this locomotive was the Tier-II compliant [SD70ACe](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70ACe). The total number of units was 1109 locomotives. 
 
 ## PT-Specific Information
 
