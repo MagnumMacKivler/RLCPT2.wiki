@@ -1,3 +1,7 @@
+![](https://i.imgur.com/fkWNp8Z.jpg)
+
+_Burlington Northern SD60MAC 9501 sits at the Denver, Colorado diesel shops on a winter's day in February of 1993. Photo credit Greg Thompson_
+
 The SD60MAC was an experimental AC locomotive created by EMD by using the [SD60](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD60) design. The SD60MACs were the first locomotives within EMD's offerings to use alternating current traction motors, and used the newly developed HTC Radial steering truck. 
 
 Only four examples were made of this locomotive; all were test units used with the Burlington Northern railroad in June of 1991 (BN 9500 & 9501) and January of 1992 (9503 & 9504). The SD60MAC locomotives were primarily tested on Burlington Northern's coal trains from the Powder River Basin, where long and slow coal trains could benefit from less fast, but more powerful AC powered locomotives. Eventually, the SD60MACs would later give up their job to the [SD70MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70MAC) locomotive types, a group that the 60MAC tests helped to develop. 
@@ -6,14 +10,14 @@ After the successful test of the new AC traction setups, the SD60MACs were later
 
 The 9501 became a test bed for diesel engines to either wear them in before installations into EMD locomotives, or to try out experimental engine designs.
 
-![9501](https://www.railpictures.net/images/d1/2/7/9/9279.1347142848.jpg)
+![9501](https://i.imgur.com/mHloCCo.jpg)
 
 _Test bed locomotive SD60MAC 7501 sits with hood open with a motor subject to break-in or experiments at EMD's plant in LaGrange, Illinois in 2012. Photo credit Richard Rosinsk_
 
 The other three locomotives (9500, 9502, & 9503) are currently being used at the Association of American Railroads (AAR) 
 and Federal Railroad Administration (FRA) testing grounds out at Pueblo, Colorado for either locomotive power on test trains, or are otherwise in storage to an uncertain future. 
 
-![](https://www.railpictures.net/images/d1/5/7/7/8577.1194606000.jpg)
+![](https://i.imgur.com/QOpar1g.jpg)
 
 _SD60MACs 9500, 9502, and 9503 (still in BN paint with a few patches)  with [SDP40F](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40-2) (mechanically an SD40-2) 169 are on a test train experimenting with the new [SD70ACe](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70ACe) design in Pueblo, Colorado in 2007. Photo credit Eric Daly_
 
