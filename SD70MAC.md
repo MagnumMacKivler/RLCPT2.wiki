@@ -61,7 +61,7 @@ Main Reservoir Volume | 33.8 Cubic Feet ⚠
 
 ⚠: Not verified or educated guess
 
-(1) Later units were produced with **4300 Horsepower**, though the change from the 710G3B to G3C does not denote this.
+(1) Later units were produced with **4300 Horsepower**, though the change from the 710G3B to G3C occurred prior to the increase and does not denote this.
 
 (2) Some Alaska Railroad SD70MACs were equipped with Head End Power. However, it was not a factory option from EMD. **AS OF MAY 23, 2019, THE WAY THAT THESE LOCOMOTIVES PRODUCE HEP IS UNABLE TO BE REPLICATED WITH RLC PT**
 
