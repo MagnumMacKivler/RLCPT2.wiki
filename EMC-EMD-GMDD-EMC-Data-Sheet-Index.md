@@ -53,12 +53,12 @@ Special Duty / Standard Duty (SD) Series
 * [SDL39](https://github.com/MagnumMacKivler/RLCPT2/wiki/SDL39)
 * SDP45
 * [SD38-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD38-2)/[SD39-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD39-2) 📄/[SD40-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40-2)/[SD45-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD45-2)
-* [SD49](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD49) 📄/[SD50](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD50)/SD55 📄/[SD60](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD60)
+* [SD49](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD49) 📄/[SD50](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD50)/[SD60](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD60)
 * [SD60M](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD60)/[SD60I](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD60)
 * SD60MAC
 * [SD70](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70)
 * [SD70M](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70)/[SD70I](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70)
-* SD70MAC
+* [SD70MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70MAC)
 * SD80MAC/[SD90MAC-H](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD90MAC)/[SD90-43MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD9043MAC)
 * SD70M-2/SD70ACe/SD70ACe-T4
 
