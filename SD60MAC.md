@@ -19,7 +19,7 @@ and Federal Railroad Administration (FRA) testing grounds out at Pueblo, Colorad
 
 ![](https://i.imgur.com/QOpar1g.jpg)
 
-_SD60MACs 9500, 9502, and 9503 (still in BN paint with a few patches)  with [SDP40F](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40-2) (mechanically an SD40-2) 169 are on a test train experimenting with the new [SD70ACe](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70ACe) design in Pueblo, Colorado in 2007. Photo credit Eric Daly_
+_SD60MACs 9500, 9502, and 9503 (still in BN paint with a few patches)  with EMD [SDP40F](https://github.com/MagnumMacKivler/RLCPT2/wiki/SDP40F) 169 are on a test train experimenting with the new [SD70ACe](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70ACe) design in Pueblo, Colorado in 2007. Photo credit Eric Daly_
 
 ## PT-Specific Information
 
