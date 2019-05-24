@@ -1,4 +1,4 @@
-![](https://i.imgur.com/fkWNp8Z.jpg)
+![](https://i.imgur.com/G0uEfVr.jpg)
 
 _Burlington Northern SD60MAC 9501 sits at the Denver, Colorado diesel shops on a winter's day in February of 1993. Photo credit Greg Thompson_
 
