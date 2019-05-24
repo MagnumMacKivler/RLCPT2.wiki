@@ -4,11 +4,13 @@ Only four examples were made of this locomotive; all were test units used with t
 
 
 After the successful test of the new AC traction setups, the SD60MACs were later considered too unique and small to justify further use, and Burlington Northern returned the locomotives to Electo-Motive Division. The 9501 became a test bed for diesel engines to either wear them in before installations into EMD locomotives, or to try out experimental engine designs.
+
 ![9501](https://www.railpictures.net/images/d1/2/7/9/9279.1347142848.jpg)
 
 _Test bed locomotive SD60MAC 7501 sits with hood open with a motor subject to break-in or experiments at EMD's plant in LaGrange, Illinois in 2012. Photo credit Richard Rosinsk_
 
-The other three locomotives (9500, 9502, & 9503) are currently being used at the Association of American Railroads (AAR) testing grounds out at Pueblo, Colorado for either locomotive power on test trains, or are otherwise in storage to an uncertain future. 
+The other three locomotives (9500, 9502, & 9503) are currently being used at the Association of American Railroads (AAR) 
+and Federal Railroad Administration (FRA) testing grounds out at Pueblo, Colorado for either locomotive power on test trains, or are otherwise in storage to an uncertain future. 
 
 ![](https://www.railpictures.net/images/d1/5/7/7/8577.1194606000.jpg)
 
