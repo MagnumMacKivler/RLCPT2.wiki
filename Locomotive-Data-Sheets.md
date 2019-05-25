@@ -14,6 +14,8 @@ Brookville Locomotive Company (BLC) / Brookville Equipment Corporation (BEC)
 
 [General Electric Transportation (GE)](https://github.com/MagnumMacKivler/RLCPT2/wiki/General-Electric-Data-Sheets)
 
+[Lima-Hamilton](https://github.com/MagnumMacKivler/RLCPT2/wiki/LH-Data-Sheet-Index)
+
 [Morrison-Knudsen (MK) / MotivePower Inc.](https://github.com/MagnumMacKivler/RLCPT2/wiki/MK-MPI-Data-Sheet-Index)
 
 National Railway Equipment (NRE)
