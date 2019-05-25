@@ -28,10 +28,10 @@ Horsepower | 3000
 Truck Type | EMD HTC
 Axles | 6
 Traction Motors | 6
-Minimum Weight | 265000 lbs
-Maximum Weight | 280000 lbs ⚠
-Model Base Speed | 94 MPH
-Top Speed | 94, or 100 MPH
+Minimum Weight | 360000 lbs ⚠
+Maximum Weight | 387000 lbs ⚠
+Model Base Speed | 95 MPH
+Top Speed | 65, 71, 77, 83, 89, or 95 MPH
 
 ---
 
