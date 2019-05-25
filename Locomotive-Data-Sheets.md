@@ -2,18 +2,18 @@ Modeling a diesel-electric locomotive accurately is no simple task. The amount o
 
 ## Data sheets by Builder:
 
-[Electro-Motive Corporation (EMC) / Electro-Motive Division (EMD) / General Motors Diesel Division (GMDD) / Electro-Motive Diesel (EMD)](https://github.com/MagnumMacKivler/RLCPT2/wiki/EMC-EMD-GMDD-EMC-Data-Sheet-Index)
-
 [American Locomotive Company (ALCO) / Montreal Locomotive Works (MLW) / Bombardier Transportation (BBD)](https://github.com/MagnumMacKivler/RLCPT2/wiki/ALCO-MLW-BBD-Data-Sheet-Index)
 
-[General Electric Transportation (GE)](https://github.com/MagnumMacKivler/RLCPT2/wiki/General-Electric-Data-Sheets)
+Baldwin Locomotive Works (BLW) / Baldwin-Lima-Hamilton (BLH)
+
+Brookville Locomotive Company (BLC) / Brookville Equipment Corporation (BEC)
+
+[Electro-Motive Corporation (EMC) / Electro-Motive Division (EMD) / General Motors Diesel Division (GMDD) / Electro-Motive Diesel (EMD)](https://github.com/MagnumMacKivler/RLCPT2/wiki/EMC-EMD-GMDD-EMC-Data-Sheet-Index)
 
 [Fairbanks-Morse (FM) / Canadian Locomotive Company (CLC)](https://github.com/MagnumMacKivler/RLCPT2/wiki/FM-CLC-Data-Sheet-Index)
 
-Baldwin Locomotive Works (BLW) / Baldwin-Lima-Hamilton (BLH)
+[General Electric Transportation (GE)](https://github.com/MagnumMacKivler/RLCPT2/wiki/General-Electric-Data-Sheets)
 
 [Morrison-Knudsen (MK) / MotivePower Inc.](https://github.com/MagnumMacKivler/RLCPT2/wiki/MK-MPI-Data-Sheet-Index)
 
 National Railway Equipment (NRE)
-
-Brookville Locomotive Company (BLC) / Brookville Equipment Corporation (BEC)
