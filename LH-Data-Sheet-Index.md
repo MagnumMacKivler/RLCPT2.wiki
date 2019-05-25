@@ -1,4 +1,4 @@
-![https://i.imgur.com/zlJhoM4.gif](lima waz here)
+![lima waz here](https://i.imgur.com/zlJhoM4.gif)
 
 📄 Denotes a "paper" engine: something that was designed and catalogued, but never built.
 
