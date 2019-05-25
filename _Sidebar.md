@@ -1,11 +1,12 @@
 **[Data Sheets](https://github.com/MagnumMacKivler/RLCPT2/wiki/Locomotive-Data-Sheets)**
-* [EMD & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/EMC-EMD-GMDD-EMC-Data-Sheet-Index)
 * [ALCO & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/ALCO-MLW-BBD-Data-Sheet-Index)
-* [General Electric](https://github.com/MagnumMacKivler/RLCPT2/wiki/General-Electric-Data-Sheets)
 * Baldwin & Derivatives
-* [FM & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/FM-CLC-Data-Sheet-Index)
-* [MK & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/MK-MPI-Data-Sheet-Index)
 * Brookville
+* [EMD & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/EMC-EMD-GMDD-EMC-Data-Sheet-Index)
+* [FM & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/FM-CLC-Data-Sheet-Index)
+* [General Electric](https://github.com/MagnumMacKivler/RLCPT2/wiki/General-Electric-Data-Sheets)
+* [Lima Hamilton](https://github.com/MagnumMacKivler/RLCPT2/wiki/LH-Data-Sheets)
+* [MK & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/MK-MPI-Data-Sheet-Index)
 
 **Quick Resources**
 * [Configuring RLC PT2 Locomotives](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2)
