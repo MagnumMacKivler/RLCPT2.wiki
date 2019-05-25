@@ -24,4 +24,4 @@ Transfer Diesels
 * [LT-2500 (A-3177)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LT-2500)
 
 Cab Units
-* 3200HP Free Piston Turbine
+* 3200HP Free Piston Turbine 📄
