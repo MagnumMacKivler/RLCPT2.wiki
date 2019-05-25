@@ -19,7 +19,7 @@ Road Switchers
 * LRS-2400 📄
 
 Transfer Diesels
-* LT-1600  📄
+* [LT-1600](https://github.com/MagnumMacKivler/RLCPT2/wiki/LT-2400)  📄
 * [LT-2400 (A-3177)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LT-2400)
  📄
 * [LT-2500 (A-3177)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LT-2500)
