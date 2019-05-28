@@ -34,7 +34,7 @@ Carbody Units (Freight)
 * FA-4 📄/FPA-4
 
 Road Switcher (RS) Series
-* [RS-1](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-2)/[RSC-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-1)/RSC-1
+* [RS-1](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-1)/RSC-1
 * RSD-1
 * [RS-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-2)/[RSC-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-2)
 * [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-3)/[RSC-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-3)
