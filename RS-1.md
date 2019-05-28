@@ -51,7 +51,7 @@ TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start
 Air Brake Schedule | 14-EL (1)
 Compressor CFM | 228 (Wabco [3CD](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 740 RPM)
-Main Reservoir Volume | 35.2 Cubic Feet
+Main Reservoir Volume | 35 Cubic Feet
 ---
 
 ### Notes
