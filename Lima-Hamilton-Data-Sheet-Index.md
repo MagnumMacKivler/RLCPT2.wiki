@@ -1,5 +1,6 @@
 ![lima waz here](https://i.imgur.com/zlJhoM4.gif)
 
+
 Lima was a late and reluctant entrant to the diesel locomotive market, only starting construction in 1949 once steam engine orders ran dry. Merging with General Machinery Corporation, the company took the name Lima-Hamilton and manufactured 174 diesels of six types from 1949 to 1951, when they merged with Baldwin. Lima-Hamilton diesels were typically available with six or eight cylinder inline engines, and a turbocharger was added on higher horsepower units. Westinghouse electrical gear led to fairly dependable units, with respectable reliability overall. 
    
 Curiously, Lima-Hamilton did not assign model numbers to their models but referred to them by specification numbers; the first alphanumeric combination seen below is an invention of diesel spotters, and the second is Lima's specification for the unit. 
