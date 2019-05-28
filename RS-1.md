@@ -1,9 +1,9 @@
-![aeiou](https://i.imgur.com/fgTJqzi.png)
+![hood rattle](https://i.imgur.com/tXQxGD5.jpg)
 
-_Image Copyright Chris Tokarcik_
+_Image Copyright flickr user Rochester & Genesee Valley Railroad Museum_
 
 
-The RS-2 was the successor to the [RS-1](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-1) and the predecessor of the [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-3), often being overshadowed and forgotten because of the latter. Designed as a high horsepower replacement of the [RS-1](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-1) and as a road switcher counterpart to the [FA-1](https://github.com/MagnumMacKivler/RLCPT2/wiki/FA-1), it's only short coming compared to it's full width stablemate was the inability to equip dynamic brakes. A overall solid design, many were rebuilt in the 50s with much improved 244 engines, increasing their lives exponentially. Unfortunately, even though a rugged and durable design, many were scrapped in the late 1990s and 2000s, leaving only seven remaining in the current day.
+The RS-1 was the predecessor to the [RS-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-2) and the roadswitcher counterpart to the [S-1](https://github.com/MagnumMacKivler/RLCPT2/wiki/S-1) and [S-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/S-2). Overall a very solid design, it remained in production even after locomotives with 251s were being produced, and ended up having the longest production span of any diesel locomotive to this date. As a result of its large numbers and extremely robust design, many survive to this day.
 
 
 ## PT-Specific Information 
@@ -16,7 +16,7 @@ Truck Type | AAR Type B
 Axles | 4
 Traction Motors | 4
 Minimum Weight | 240,000 lbs
-Maximum Weight | 248,000 lbs ⚠
+Maximum Weight | 250,000 lbs
 Model Base Speed | 60 MPH
 Top Speed | 60 MPH
 
@@ -24,8 +24,8 @@ Top Speed | 60 MPH
 
 Electrical System | -
 -|-
-Generator Max Current | 2400 Amps (3)
-Max Traction Motor (TM) Current | 1200 Amps (3)
+Generator Max Current | 1200 Amps
+Max Traction Motor (TM) Current | 1200 Amps
 Max Continuous TM Current | 840 Amps
 Traction Motor Type | DC
 Factor of Adhesion | 25%
@@ -49,13 +49,13 @@ HEP Standby/Run Mode | N/A
 Load Ramp Speed | 10 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start
-Air Brake Schedule | 14-EL (2)
+Air Brake Schedule | 14-EL (1)
 Compressor CFM | 228 (Wabco [3CD](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 740 RPM)
-Main Reservoir Volume | 36.8 Cubic Feet ⚠
+Main Reservoir Volume | 35.2 Cubic Feet
 ---
 
 ### Notes
 
 ⚠: Not Verified or Educated Guess
 
-(2): 24-RL was optional on later production.
+(1): 24-RL or 6-SL was optional on later production.
