@@ -55,7 +55,7 @@ Special Duty / Standard Duty (SD) Series
 * [SD38-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD38-2)/[SD39-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD39-2) 📄/[SD40-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40-2)/[SD45-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD45-2)
 * [SD49](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD49) 📄/[SD50](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD50)/[SD60](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD60)
 * [SD60M](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD60)/[SD60I](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD60)
-* SD60MAC
+* [SD60MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD60MAC)
 * [SD70](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70)
 * [SD70M](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70)/[SD70I](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70)
 * [SD70MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70MAC)
@@ -63,10 +63,10 @@ Special Duty / Standard Duty (SD) Series
 * SD70M-2/SD70ACe/SD70ACe-T4
 
 Cowl Units  (Incomplete)
-* SDP40F
+* [SDP40F](https://github.com/MagnumMacKivler/RLCPT2/wiki/SDP40F)
 * F40C
-* F45
-* FP45
+* [F45](https://github.com/MagnumMacKivler/RLCPT2/wiki/F45)
+* [FP45](https://github.com/MagnumMacKivler/RLCPT2/wiki/FP45)
 * F40PH
 * SD40-2F
 * SD50F/SD60F
