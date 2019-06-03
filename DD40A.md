@@ -2,7 +2,7 @@
 
 _Diagram of the DD40A from EMD's 1966 "new dimensions" 645 line catalog_
 
-The DD40A was the replacement in the "645 line" catalog for the [DD35A](https://github.com/MagnumMacKivler/RLCPT2/wiki/DD35) series, replacing the concept of two [GP35s](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP35) on one frame with two [GP40s](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP40), producing a total of 6000 horsepower. Unlike the DD35/DD35A, the DD40A did not have a DD40 (cabless) companion.
+The DD40A was the replacement in the "645 line" catalog for the [DD35A](https://github.com/MagnumMacKivler/RLCPT2/wiki/DD35), replacing the concept of two [GP35s](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP35) on one frame with two [GP40s](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP40), producing a total of 6000 horsepower. Unlike the DD35/DD35A, the DD40A did not have a DD40 (cabless) companion.
 
 An upgraded version of the DD40A, the[DDA40X](https://github.com/MagnumMacKivler/RLCPT2/wiki/DDA40X) ("X" denoting it's experimental status, the "A" being moved to avoid confusion), was designed and produced for Union Pacific starting in 1969. These units featured F45-style cabs for more crew space, the first deployment of EMD's modular electrical system, and an experimental version of the 645E3, which increased horsepower to 3300 per motor.
 
