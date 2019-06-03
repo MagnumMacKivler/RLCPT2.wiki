@@ -1,10 +1,13 @@
 ![diagram](https://i.imgur.com/mfNAM8Q.png)
 
-_A diagram from Electro-Motive Division showing the planned DD40A locomotive_
+_Diagram of the DD40A from EMD's 1966 "new dimensions" 645 line catalog_
 
-The DD40A was a planned, but unmade, double diesel locomotive that improved off of the [DD35](https://github.com/MagnumMacKivler/RLCPT2/wiki/DD35) series. This locomotive would probably have only been purchased by the Union Pacific railroad, and was also likely superseded by the [DDA40X](https://github.com/MagnumMacKivler/RLCPT2/wiki/DDA40X). It's replacement, which had 600 more horsepower and also featured a new wide cab for better crew safety, had experimental (later standard in the "Dash 2" line) modular electronics. 
+The DD40A was the replacement in the "645 line" for the [DD35A](https://github.com/MagnumMacKivler/RLCPT2/wiki/DD35) series, replacing the concept of two [GP35s](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP35) on one frame with two [GP40s](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP40), producing a total of 6000 horsepower. Unlike the DD35/DD35A, the DD40A did not have a DD40 (cabless) companion in the catalog.
 
-The DD40A was likely offered some time between 1965 (when the 40 series locomotives, like the [GP40](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP40) and [SD40](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40), were made) and 1969 (when the DDA40X was made). 
+An upgraded version of the DD40A, the[DDA40X](https://github.com/MagnumMacKivler/RLCPT2/wiki/DDA40X) ("X" denoting it's experimental status, the "A" being moved to avoid confusion), was designed and produced for Union Pacific starting in 1969. These units featured F45-style cabs for more crew space, the first deployment of EMD's modular electrical system, and an experimental version of the 645E3, which increased horsepower to 3300 per motor.
+
+The "double diesel" concept was dropped from the catalog entirely with the end of the "645 line" in December 1971, being deemed more hassle than maintaining two separate locomotives. However, many improvements tested on the DDA40X locomotives, such as the modular electrical system and improvements to the 645 engine - albeit without the increase in horsepower - were implemented in the "dash 2" line, debuting in 1972.
+
 
 ## PT-Specific Information
 
@@ -57,4 +60,4 @@ Notes:
 
 ⚠: Not Verified or Educated Guess
 
-(1): Later-built DD40As might have had a simplified transition setup: Groups 1 / Shunts 1
+(1): Later-built DD40As would have had a simplified transition setup: Groups 1 / Shunts 1
