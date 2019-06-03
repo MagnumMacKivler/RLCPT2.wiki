@@ -79,7 +79,7 @@ Branchline (BL) Series
 
 DD ([D-D](https://en.wikipedia.org/wiki/AAR_wheel_arrangement#D-D)) Series
 * [DD35](https://github.com/MagnumMacKivler/RLCPT2/wiki/DD35)/[DD35A](https://github.com/MagnumMacKivler/RLCPT2/wiki/DD35)
-* DD40A 📄
+* [DD40A](https://github.com/MagnumMacKivler/RLCPT2/wiki/DD40A) 📄
 * DDA40X
 * DDM45
 
