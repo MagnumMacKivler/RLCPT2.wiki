@@ -6,7 +6,7 @@ The DDA40X was a dual engine locomotive exclusively made for Union Pacific by El
 
 These locomotives, made in time for the 100 year anniversary of the 1869 completion of the Transcontinental Railroad, were nicknamed "Centennials" among railfans. 
 
-47 examples were made; 34 were scrapped (some for their cabs by Morrison Knudsen passenger [GP40](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP40) rebuilds), 11 were preserved in museums, 1 is used as a parts locomotive for the final category: UP 6939, the sole operating DDA40X locomotive in the world, still in operation for Union Pacific as a part of their heritage fleet. 
+47 examples were made; 34 were scrapped (some for their cabs by Morrison Knudsen passenger [GP40](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP40) rebuilds), 11 were preserved in museums, and 1 is used as a parts locomotive for one more locomotive: UP 6939, the sole operating DDA40X locomotive in the world, for Union Pacific as a part of their heritage fleet. 
 
 ## PT-Specific Information
 
