@@ -24,9 +24,9 @@ Top Speed | 60 MPH
 
 Electrical System | -
 -|-
-Generator Max Current | 1200 Amps
-Max Traction Motor (TM) Current | 1200 Amps
-Max Continuous TM Current | 840 Amps
+Generator Max Current | 1500 Amps
+Max Traction Motor (TM) Current | 1500 Amps
+Max Continuous TM Current | 950 Amps
 Traction Motor Type | DC
 Factor of Adhesion | 25%
 Transition Mode | Automatic with Selector Limiter
