@@ -40,7 +40,7 @@ Blended Braking | Yes
 Miscellaneous | -
 -|-
 Head-End Power (HEP) | Yes 
-HEP Power Consumption | 700 HP
+HEP Power Consumption | 700 HP ⚠
 HEP Standby/Run Mode | N4, N8 
 Load Ramp Speed | 2 Amps/Tick
 TM Overload Protection | Yes 
