@@ -1,5 +1,7 @@
 ![F40ph friday](https://rapidotrains.com/content/images/f40/amt/class1.jpg)
 
+_An Amtrak F40PH is fresh in Phase 2 paint. Photo credit Matt Donnelly_
+
 The F40PH was EMD's answer to the new age of passenger trains, after government-run Amtrak and VIA Rail assumed operation over the Class 1s private operations in the United States and Canada in the 1970s. The F40PH, based off the popular and successful [GP40-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP40-2) 4 axle freight locomotive, solved a need for a reliable replacement locomotive to rather problematic 6 axle locomotives (like Amtrak's [P30CH](https://github.com/MagnumMacKivler/RLCPT2/wiki/P30CH) and [SDP40F](https://github.com/MagnumMacKivler/RLCPT2/wiki/SDP40F]) fleet) and archaic streamline 4 axle locomotives (like VIA's [FP9](https://github.com/MagnumMacKivler/RLCPT2/wiki/FP9), and [FPA-4](https://github.com/MagnumMacKivler/RLCPT2/wiki/FPA-4) fleet). 
 
 ![If young metra does not trust you he shall shoot you](http://img14.deviantart.net/11cd/i/2013/133/b/a/metra_f40ph_119_0064_5_13_13_by_eyepilot13-d6573d6.jpg)
