@@ -28,6 +28,7 @@ Carbody Units (Passenger)
 * E3/E4/E5/E6
 * E7/E8/E9
 * FL9
+* FP7/FP9
 
 Carbody Units (Freight)
 * FT/F2/F3/F7/F9
