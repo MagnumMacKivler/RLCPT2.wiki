@@ -1,6 +1,6 @@
-![Take that, FM!](https://i.imgur.com/65tqgem.png)
+![Take that, FM!](https://i.imgur.com/0I1DeRQ.png)
 
-_Image Copyright Wil Hata_
+_Image Copyright ATSF, Rika's personal collection_
 
 The RSD-7 was introduced in 1954 as Alco's response to Fairbanks Morse's iconic [H24-66](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-24-66) "Train Master". Due to there being no market for high horsepower locomotives, the RSD-7 was the only freight locomotive to be powered by a 16-244, adding to that it was one of the few locomotives to be built with the much-improved 244G and 244H, two variations which turned the 244 into a very solid engine. The RSD-7 was Alco's first full-height carbody locomotive, setting the standard design for the RS and RSD locomotives until their production ended. Despite being pioneers of their time, the RSD-7 and [H24-66](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-24-66) sold considerably awful, especially when compared to EMD's [SD24](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD24). The RSD-7's 251 powered replacement, the [RSD-15](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-15), only came in late 1956, making the RSD-7 one of the last 244 powered locomotives to be produced. 
 
