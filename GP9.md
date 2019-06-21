@@ -14,7 +14,7 @@ Axles | 4
 Traction Motors | 4
 Minimum Weight | 238,000 lbs
 Maximum Weight | 260,000 lbs ⚠
-Model Base Speed | 55 MPH
+Model Base Speed | 65 MPH
 Top Speed | 55, 65, 71, 77, 83, or 89
 
 ---
