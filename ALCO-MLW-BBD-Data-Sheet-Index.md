@@ -58,9 +58,9 @@ Century Series
 * [C855](https://github.com/MagnumMacKivler/RLCPT2/wiki/C855)/[C860](https://github.com/MagnumMacKivler/RLCPT2/wiki/C860)
 
 Diesel Hydrauilics
-* G 3300 BB (DH-433/C433-H) 📄
-* C643-H (DH-643)/C650-H (DH-650) 📄
-* DH-660 📄
+* DH-433 (G 3300 BB/C433-H) 📄
+* DH-643 (C643-H)/DH-650 (C650-H) 📄
+* DH-660 📄 (Proposed 6000hp 6 axle diesel hydraulic)
 
 Modular Series (M-Liners)
 * M420TR Type 1
