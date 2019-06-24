@@ -62,7 +62,7 @@ Main Reservoir Volume | 35 Cubic Feet
 
 (2): Very late units had a Max TM Current and DB Max Current of 1800 Amps, and a Gen Max Current of 3600 Amps.
 
-(3): "Automatic with Selector" was optional on early units, and standard on later units.
+(3): "Automatic with Selector" was optional.
 
 (4): Later units had Mechanical Blowers @ 50%
 
