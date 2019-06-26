@@ -30,7 +30,7 @@ Multiple variants were made based on the F40PH platform, however only 5 were off
 
 -A final variant had a full nose cab window section, and was called the **F40PHM-2**; these locomotives were exclusively made for Metra, and were one of the last F40PH locomotive types made. 
 
-![](http://bonbytes.eu/usa/usa_metra_f40phm-2nr187_coaches_unionstation_10_182_chicago_il_2014_L.jpg)
+![](https://i.imgur.com/xCDGXnx.jpg)
 
 _A Metra F40PHM-2, with a slanted cab window attached to the nose, sits in a Chicago railroad yard. Photo credit Gerald Putz._
 
