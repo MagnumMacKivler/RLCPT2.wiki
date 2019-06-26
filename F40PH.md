@@ -19,10 +19,15 @@ One final customer category was spearheaded by the Speno railroad maintenance an
 ## Variants
 
 Multiple variants were made based on the F40PH platform, however only 5 were officially made by EMD/GMDD company:
+
 -One came about after EMD was swamped with a surplus of SDP40F locomotives from Amtrak, and utilized components from them (like the engines, electronics, and others) to make **F40PHR** locomotives (with **R** for **r**ebuilt); 132 were made. 
+
 -Another variant was an F40PH with 3200 horsepower versus 3000 HP, and was dubbed the **F40PH-2**. VIA Rail Canada and Metra purchases these locomotives. 
+
 -A third variant, called the **F40PH-2M** (**M** for **M**odified), lacked a turbocharger and was exclusively made for Speno. This locomotive only had 2000 horsepower
+
 -A fourth variant was made with a separate Cummins generator for head end power; this locomotive is called an **F40PH-2C**; these were made for the Massachusetts Bay Transit Authority
+
 -A final variant had a full nose cab window section, and was called the **F40PHM-2**; these locomotives were exclusively made for Metra, and were one of the last F40PH locomotive types made. 
 
 ![](http://bonbytes.eu/usa/usa_metra_f40phm-2nr187_coaches_unionstation_10_182_chicago_il_2014_L.jpg)
