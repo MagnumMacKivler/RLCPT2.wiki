@@ -2,7 +2,7 @@
 
 _Image Copyright ATSF, Rika's personal collection_
 
-The RSD-7 was introduced in 1954 as Alco's response to Fairbanks Morse's iconic [H24-66](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-24-66) "Train Master". Due to there being no market for high horsepower locomotives, the RSD-7 was the only freight locomotive to be powered by a 16-244, adding to that it was one of the few locomotives to be built with the much-improved 244G and 244H, two variations which turned the 244 into a very solid engine. The RSD-7 was Alco's first full-height carbody locomotive, setting the standard design for the RS and RSD locomotives until their production ended. Despite being pioneers of their time, the RSD-7 and [H24-66](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-24-66) sold considerably awful, especially when compared to EMD's [SD24](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD24). The RSD-7's 251 powered replacement, the [RSD-15](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-15), only came in late 1956, making the RSD-7 one of the last 244 powered locomotives to be produced. 
+Introduced in early 1954, the RSD-7 was Alco's response to Fairbanks Morse's iconic [H24-66](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-24-66) "Train Master". Pioneering a new full height carbody, the RSD-7 could be equipped with dynamic brakes and a steam generator simultaneously without sacrificing capacity on either, something that hadn't been available before on Alco's road switchers such as the [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-3). Initially, two 2250 horsepower demonstrators (DL600 and DL601) with 16-244G engines were built with the specification DL-600, they went on a tour of the United States for the majority of 1954, eventually being sold to ATSF in mid-1955. Shortly after the demonstrators were sold, the DL-600 specification was revised slightly, the new DL-600A had an increased length to fit clasp brake trucks and an improved 16-244H engine rated at 2400 horsepower, ATSF 602 being the first production unit, rolling off the line in October 1955. The RSD-7 was the only freight locomotive to be powered by a 16-244, adding to that it was one of the few locomotives to be built with the much-improved 244G and 244H, two variations which turned the 244 into a very solid engine. Despite being a pioneer of its time, the RSD-7 sold considerably awful, especially when compared to EMD's [SD24](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD24) and FM's [H24-66](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-24-66). The RSD-7's replacement, the [RSD-15](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-15), was much improved and was powered by Alco's now notorious 251 engine, boosting reliability and performance significantly. Unfortunately, due to many factors such as the time peirod they were built and what they were as a locomotive, none are known to exist today.
 
 ## PT-Specific Information 
 
@@ -22,8 +22,8 @@ Top Speed | 65, 75, or 80
 
 Electrical System | -
 -|-
-Generator Max Current | 5400 Amps (3)
-Max Traction Motor (TM) Current | 1800 Amps (3)
+Generator Max Current | 5400 Amps (1)
+Max Traction Motor (TM) Current | 1800 Amps (1)
 Max Continuous TM Current | 1085 Amps
 Traction Motor Type | DC
 Factor of Adhesion | 25%
@@ -33,7 +33,7 @@ Transition Shunts | 1, 0.75, 1, 0.75
 Generator Transition | No
 Traction Control | APR
 Dynamic Braking (DB) Mode (if used) | Mechanical Blowers @ 50%
-DB Max Current | 1800 Amps (3)
+DB Max Current | 1800 Amps (1)
 DB Max Continuous Current | 830 Amps
 Blended Braking | No
 
@@ -56,9 +56,7 @@ Main Reservoir Volume | 35.2 Cubic Feet
 
 ⚠: Not Verified or Educated Guess
 
-(1): The first two RSD-7s were powered by 16-244G engines at 2250 horsepower, and shorter by several feet.
+(1): The first two demonstrators were powered by 16-244G engines and had earlier GE 752 motors changing the horsepower to 2250, the Max TM Current and DB Max Current to 1500 Amps, and Gen Max Current to 4500 Amps
 
 (2): This is Alco's given weight, ATSF's ordered units (602-611) were rated at 398,000 lbs, so the limit in 
      practice may have been higher.
-
-(3): Early units had a Max TM Current and DB Max Current of 1500 Amps, and a Gen Max Current of 4500 Amps.
