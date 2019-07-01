@@ -86,11 +86,11 @@ Main Reservoir Volume | 33.8 Cubic Feet
 ---
 ###Notes:
 
-(1): F40PH-2Ms were not turbocharged and use a **16-645E** engine
+(1): F40PH-2Ms were not turbocharged and use a **16-645E** engine.
 
-(2): F40PH-2, F40PHM-2s, and F40PH-2C locomotives were upgraded to **3200** HP, while F40PH-2Ms were not turbocharged and were **2000** HP
+(2): F40PH-2, F40PHM-2s, and F40PH-2C locomotives were upgraded to **3200** HP, while F40PH-2Ms were not turbocharged and were **2000** HP.
 
-(3): F40PH-2C locomotives were equipped with seperate Cummins HEP engines and lengthened frames. The **Minimum Weight** is likely **270,000lbs**, while the **Maximum Weight** is likely **290,000lbs**
+(3): F40PH-2C locomotives were equipped with seperate Cummins HEP engines and lengthened frames. The **Minimum Weight** is likely **270,000lbs**, while the **Maximum Weight** is likely **290,000lbs.**
 
 (4): F40PH-2C locomotives used a seperate Cummins engine from the prime mover to provide HEP. Ergo, the locomotives themselves do not provide Head End Power. 
 
