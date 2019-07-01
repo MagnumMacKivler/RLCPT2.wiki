@@ -17,7 +17,8 @@ Cab Units (Freight)
 Cab Units (Passenger)
 * DR-6-4-1500
 * DR-6-4-2000/DRX-6-4-2000/DR-6-2-1000
-* DR-12-8-1500/2 (Centipede)
+* DR-6-4-3000
+* DR-12-8-3000 (Centipede)
 
 Road Switchers
 * VO-1000 (proposed VO road switcher) 📄
