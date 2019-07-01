@@ -2,13 +2,13 @@
 
 _An Amtrak F40PH is fresh in Phase 2 paint. Photo credit Matt Donnelly_
 
-The F40PH was EMD's answer to the new age of passenger trains, after government-run Amtrak and VIA Rail assumed operation over the Class 1s private operations in the United States and Canada in the 1970s. The F40PH, based off the popular and successful [GP40-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP40-2) 4 axle freight locomotive, solved a need for a reliable replacement locomotive to rather problematic 6 axle locomotives (like Amtrak's [P30CH](https://github.com/MagnumMacKivler/RLCPT2/wiki/P30CH) and [SDP40F](https://github.com/MagnumMacKivler/RLCPT2/wiki/SDP40F]) fleet) and archaic streamline 4 axle locomotives (like VIA's [FP9](https://github.com/MagnumMacKivler/RLCPT2/wiki/FP9), and [FPA-4](https://github.com/MagnumMacKivler/RLCPT2/wiki/FPA-4) fleet). 
+The F40PH was EMD's answer to the new age of passenger trains, after government-run Amtrak and VIA Rail assumed operation over the Class 1s' passenger service in the United States and Canada in the 1970s. The F40PH, based off the popular and successful [GP40-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP40-2) 4 axle freight locomotive, solved the need for a reliable replacement for rather problematic 6 axle locomotives (like Amtrak's [P30CH](https://github.com/MagnumMacKivler/RLCPT2/wiki/P30CH) and [SDP40F](https://github.com/MagnumMacKivler/RLCPT2/wiki/SDP40F]) fleet) and archaic streamline 4 axle locomotives (like VIA's [FP9](https://github.com/MagnumMacKivler/RLCPT2/wiki/FP9), and [FPA-4](https://github.com/MagnumMacKivler/RLCPT2/wiki/FPA-4) fleet). 
 
 ![If young metra does not trust you he shall shoot you](http://img14.deviantart.net/11cd/i/2013/133/b/a/metra_f40ph_119_0064_5_13_13_by_eyepilot13-d6573d6.jpg)
 
 _A Metra F40PH sits in an Indiana Harbor Belt yard on May 13, 2013. Photo credit Deviantart user eyepilot13_
 
-The F40PH was also around a time when many municipality-run commuter railroads were either starting from the ground up (Caltrain for an example), or were cycling through used Class 1 power (like GO Transit). Many commuter railroads, including the two railroads afformentioned, along with New Jersey Transit, Metra, and the Massachusetts Bay Transportation Authority, purchased F40PH locomotives. 
+The F40PH was also introduced during a time when many municipality-run commuter railroads were either starting from the ground up (Caltrain for example), or were cycling through used Class 1 power (like GO Transit). Many commuter railroads, including the two railroads afformentioned, along with New Jersey Transit, Metra, and the Massachusetts Bay Transportation Authority, purchased F40PH locomotives. 
 
 ![Grindy boi](https://upload.wikimedia.org/wikipedia/commons/1/13/Speno_International_RMS101_at_CP_Yard_at_Coquitlam%2C_BC_on_September_20%2C_1987_%2822423087108%29.jpg)
 
@@ -24,7 +24,7 @@ Multiple variants were made based on the F40PH platform, however only 5 were off
 
 -Another variant was an F40PH with 3200 horsepower versus 3000 HP, and was dubbed the **F40PH-2**. VIA Rail Canada and Metra purchases these locomotives. 
 
--A third variant, called the **F40PH-2M** (**M** for **M**odified), lacked a turbocharger and was exclusively made for Speno. This locomotive only had 2000 horsepower
+-A third variant, called the **F40PH-2M** (**M** for **M**odified), lacked a turbocharger and was exclusively made for Speno. This locomotive only produced 2000 horsepower.
 
 -A fourth variant was made with a separate Cummins generator for head end power; this locomotive is called an **F40PH-2C**; these were made for the Massachusetts Bay Transit Authority
 
