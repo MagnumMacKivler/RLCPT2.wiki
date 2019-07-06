@@ -27,6 +27,10 @@ Sections are colored bits on the base prop. They are only separated with clip pr
 -todo add info on submaterial isolation, coloring, and submaterial overrides
 
 -todo list of commands affecting sections
+### Clips
+-todo
+### Mirrors
+-todo
 ### Decals
 Decals are a flat 2D plane with a texture on it. They can be scaled on the X and Y axis', colored, and have their material changed. They can also be mirrored, and be affected by clips.
 
@@ -60,6 +64,8 @@ Examples of a full command with a prefix:
 Whenever you type something in for a command, it is automatically lowercased. You can avoid this by putting that in quotes.
 
 Example: `text "This text won't be lowercased!"`
+### Inserting Running Numbers
+-todo
 ### Variables
 Variables are a method of storing information to be used later. A frequent example would be a specific color that you don't want to repeatedly type or don't want to push to memory. They are used with `$` as a prefix, like `$green`. To create a variable, you do the following:
 
@@ -76,14 +82,44 @@ Usage examples:
 * `material $acrylic` | But now, you have to put a `$` prefix.
 
 ### The `create` Command
-The `create` command is the most complex command. It has multiple branching paths, depending on what type of object you want to create, like a section or decal.
+The `create` command is a complex command. It used for creating objects in Rattlecan. It has multiple branching paths, depending on what type of object you want to create, like a section or decal.
+
+If you see `*` that means this information is required within the command. Otherwise, it is not required, and will often default to some value. For example, when you create a section generically (like `create section`), it will default to white with no submaterial isolation indexes.
+
+Paths:
+* `create section [r,g,b] [index1,index2...]`
+* `create clip`
+* `create mirror`
+* `create decal`
+* `create text3d [text]*`
+* `create var [varname]* [data]*`
 
 ## Command List
 All information in the following command list can be found in the chip itself with the `help` command.
 
-Commands | Description
--|-
-`create` | Test
+Many commands have a shorthand, and their listed from shortest to longest in the Commands column of the table.
+
+Commands | Takes | Description
+:-:|:-:|:-
+`load` | `filename:string` | Loads a scheme from the specified filename.
+`save` | `nothing` or `filename:string` | Saves a scheme with the specified name. If no filename is specified, it uses the last filename loaded or saved.
+`ed,edit` | `nothing` | Switches to edit mode and loads the scheme in edit mode.
+`op,oper,operation` | `nothing` | Switches to operation mode, and removes editor components.
+`ref,refresh` | `nothing` or `type` | Refreshes the entire scheme if no type is specified. If a type is specified, it will refresh that section of the renderer. Types:<br />`5` \| `text` \| `text2d` \| `text3d` \| `decals` \| `elements`<br />`4` \| `sections`
+`reset` | `nothing` | Resets and restarts the chip.
+`clear` | `nothing` | Edit only. Clears and renders an empty scheme.
+`undo` | `nothing` or `stepsback:number` | Edit only. Reverts to a previous point in history of the scheme. If number of steps back isn't specified, it will revert 1 step back.
+`name` | `name:string` | Edit only. Sets the formal name of the scheme within the scheme table. Shows up when you load a scheme. Otherwise the name will default based off filename.
+`col,color` | `r,g,b` | Edit only. Sets the currently selected object's color. You can provide just one number and it will be a greyscale brightness.
+`mat,material` | `mat:string` | Edit only. Sets the currently selected object's material.
+`scale` | `x,y` | Edit only. Sets the selected object's scale. Providing only one number scales the object based off the current aspect ratio.
+`font` | `font:number` or `font:string` | Edit only. Sets the selected element's font. With Text3D elements, this is 0-3. Text2D elements have many fonts in string form, and more can be manually added. See above for list of fonts.
+`text` | `text:string` | Edit only. Sets the selected object's text. You can insert `|runningnumber|` in the text field to automatically replace text with the current running number (this persists in the scheme).
+`scan` | `nothing` | Scans the base prop and sets the rendered scheme's submaterials and bodygroups.
+`del,delete` | `nothing` | Edit only. Deletes the selected object.
+`preview` | `nothing` | Edit only. Hides all editor components for a quick preview. Is a toggle, `preview` to hide, `preview `again to show.
+`rn,number,runningnumber` | `number` or `number-number` | Changes the running number or running number range. Can be embedded into scheme if done in edit mode. To insert a range, go into edit and put a dash between two numbers.
+`create` | `type:string` | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#The-create-command).
 
 ## Credits:
 * Coded by Monkatraz.
