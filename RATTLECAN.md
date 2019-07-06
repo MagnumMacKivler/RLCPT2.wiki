@@ -1,4 +1,3 @@
-# RATTLECAN
 Rattlecan is a paint scheme editor made in Expression 2 designed for locomotives included in Magspack 2.
 ### Table of Contents:
 * [Basics](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#Basics)
