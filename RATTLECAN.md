@@ -22,7 +22,7 @@ As you might eventually find out, Rattlecan has _a lot_ of commands and features
 
 ## Objects
 ### Sections
-Sections are colored bits on the base prop. They are only separated with clip props, and these act like normal holoclip planes, but moved around and defined with a prop.
+Sections are colored areas on the base prop. They are separated with clips.
 
 -todo add info on submaterial isolation, coloring, and submaterial overrides
 
@@ -47,10 +47,9 @@ Text2D elements represent text comprised of 2D planes with textures on them. The
 Holo (short for Hologram) elements are simple generic holograms. They can have their model changed, can be scaled on any axis, can be colored, and can have their material changed. They can also be mirrored, and affected by clips.
 
 -todo list of commands affecting Holo elements
+## Running Numbers
+-todo
 ## Commands
-### A few clarifications for this page
-* Whenever something is in brackets, like `[command]` it means you can put something in that spot, without the brackets.
-
 ### Prefix
 All commands are started with a command prefix, which can be changed in the chip configuration. By default, it is simply the period character. It does not matter if you follow the prefix with a space or not. Whenever this page states "use `x` command" it is expecting this prefix before it.
 
@@ -61,11 +60,9 @@ Examples of a full command with a prefix:
 * `;create section`
 
 ### Automatic Lowercasing
-Whenever you type something in for a command, it is automatically lowercased. You can avoid this by putting that in quotes.
+Whenever you type something in for a command, it is automatically lowercased. You can avoid this by putting whatever you want in quotes.
 
 Example: `text "This text won't be lowercased!"`
-### Inserting Running Numbers
--todo
 ### Variables
 Variables are a method of storing information to be used later. A frequent example would be a specific color that you don't want to repeatedly type or don't want to push to memory. They are used with `$` as a prefix, like `$green`. To create a variable, you do the following:
 
