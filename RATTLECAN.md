@@ -1,20 +1,10 @@
 Rattlecan is a paint scheme editor made in Expression 2 designed for locomotives included in Magspack 2.
 ### Table of Contents:
-* [Basics](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#Basics)
 * [Editor Controls](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#Editor-Controls)
 * [Objects](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#Objects)
 * [Commands](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#Commands)
 * [Command List](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#Command-List)
 * [Credits](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#Credits)
-
-## Basics:
-Rattlecan loads "schemes" from saved text files in your E2 folder. These schemes contain the entirety of the information required to render them, and do not require any manual editing within configurations or within the Expression 2 chip itself. These schemes can be created with Rattlecan, and is its primary "selling point" so to say.
-
-To elaborate, Rattlecan has two modes. The first is Operation. In Operation, Rattlecan will render the loaded scheme onto the locomotive, and then pause. The second mode is Edit. In Edit, Rattlecan will load the scheme with editor props that are used to modify the scheme. This will also open up many chat commands used to spawn editor components (props), or edit specific bits of information within the scheme itself (such as its running number).
-
-You would then save this scheme you have created/modified, and be able to load it on any locomotive equipped with Rattlecan. This isn't to say that it would automatically adjust your schemes for various locomotives, it just supports saving and loading of any scheme.
-
-As you might eventually find out, Rattlecan has _a lot_ of commands and features. They are all listed below. Rattlecan is mostly intuitive once you know these commands.
 
 ## Editor Controls
 -todo write up controls, which is just editor weapon, E, and up and down arrows
