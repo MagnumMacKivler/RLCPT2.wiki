@@ -1,41 +1,9 @@
 Rattlecan is a paint scheme editor made in Expression 2 designed for locomotives included in Magspack 2.
 ### Table of Contents:
-* [Editor Controls](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#Editor-Controls)
-* [Objects](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#Objects)
 * [Commands](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#Commands)
 * [Command List](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#Command-List)
 * [Credits](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#Credits)
 
-## Editor Controls
--todo write up controls, which is just editor weapon, E, and up and down arrows
-
-## Objects
-### Sections
-Sections are colored areas on the base prop. They are separated with clips.
-
--todo add info on submaterial isolation, coloring, and submaterial overrides
-
--todo list of commands affecting sections
-### Clips
--todo
-### Mirrors
--todo
-### Decals
-Decals are a flat 2D plane with a texture on it. They can be scaled on the X and Y axis', colored, and have their material changed. They can also be mirrored, and be affected by clips.
-
--todo list of commands affecting decals
-### Text3D
-Text3D elements represent text composed of 3D props, from SProps. They have 4 fonts, can be scaled on X and Y axis', can be colored, and can have their material changed. They can also be mirrored.
-
--todo list of commands affecting text3d elements
-### Text2D
-Text2D elements represent text comprised of 2D planes with textures on them. There is many fonts, can be scaled on X and Y axis', and can be colored. They can also be mirrored.
-
--todo list of commands affecting Text2D elements
-### Holo
-Holo (short for Hologram) elements are simple generic holograms. They can have their model changed, can be scaled on any axis, can be colored, and can have their material changed. They can also be mirrored, and affected by clips.
-
--todo list of commands affecting Holo elements
 ## Running Numbers
 -todo
 ## Commands
@@ -77,6 +45,7 @@ Paths:
 * `create clip`
 * `create mirror`
 * `create decal`
+* `create model [modelpath]`
 * `create text3d [text]*`
 * `create var [varname]* [data]*`
 
@@ -98,13 +67,14 @@ Commands | Takes | Description
 `name` | `name:string` | Edit only. Sets the formal name of the scheme within the scheme table. Shows up when you load a scheme. Otherwise the name will default based off filename.
 `col,color` | `r,g,b` | Edit only. Sets the currently selected object's color. You can provide just one number and it will be a greyscale brightness.
 `mat,material` | `mat:string` | Edit only. Sets the currently selected object's material.
-`scale` | `x,y` | Edit only. Sets the selected object's scale. Providing only one number scales the object based off the current aspect ratio.
+`scale` | `x,y` or `x,y,z` | Edit only. Sets the selected object's scale. Providing only one number scales the object based off the current aspect ratio.
 `font` | `font:number` or `font:string` | Edit only. Sets the selected element's font. With Text3D elements, this is 0-3. Text2D elements have many fonts in string form, and more can be manually added. See above for list of fonts.
 `text` | `text:string` | Edit only. Sets the selected object's text. You can insert `|runningnumber|` in the text field to automatically replace text with the current running number (this persists in the scheme).
 `scan` | `nothing` | Scans the base prop and sets the rendered scheme's submaterials and bodygroups.
 `del,delete` | `nothing` | Edit only. Deletes the selected object.
 `preview` | `nothing` | Edit only. Hides all editor components for a quick preview. Is a toggle, `preview` to hide, `preview `again to show.
 `rn,number,runningnumber` | `number` or `number-number` | Changes the running number or running number range. Can be embedded into scheme if done in edit mode. To insert a range, go into edit and put a dash between two numbers.
+`model` | `modelpath:string` | Edit only. Changes the model of the selected holo element.
 `create` | `type:string` | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#The-create-command).
 
 ## Credits:
