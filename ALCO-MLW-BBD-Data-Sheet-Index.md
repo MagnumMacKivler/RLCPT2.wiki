@@ -40,8 +40,8 @@ Road Switcher (RS) Series
 * [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-3)/[RSC-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-3)
 * [RSD-4](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-4)/[RSD-5](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-5)
 * [RSD-7](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-7)/[RSD-15](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-15)/[RSD-17](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-17)
-* [RS-10](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-10)/RS-18 / RSC-14 🛠
-* RS-11/RSC-11/RS-32/RS-36
+* [RS-10](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-10)/RS-18/RSC-14 🛠
+* RS-11/RSC-11 📄/RS-32/RS-36
 * RSD-12/RSD-33 📄/RSD-38 📄
 * RS-13 📄/RSC-13
 * RS-23/RSC-23 📄
