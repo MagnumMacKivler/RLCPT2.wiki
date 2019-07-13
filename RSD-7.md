@@ -58,5 +58,4 @@ Main Reservoir Volume | 35.2 Cubic Feet
 
 (1): The first two demonstrators were powered by 16-244G engines and had earlier GE 752 motors changing the horsepower to 2250, the Max TM Current and DB Max Current to 1500 Amps, and Gen Max Current to 4500 Amps
 
-(2): This is Alco's given weight, ATSF's ordered units (602-611) were rated at 398,000 lbs, so the limit in 
-     practice may have been higher.
+(2): This is Alco's given weight, ATSF's ordered units (602-611) were ballasted at 398,000 lbs because they had weight added behind the fuel tank, so the limit in practice may have been higher.
