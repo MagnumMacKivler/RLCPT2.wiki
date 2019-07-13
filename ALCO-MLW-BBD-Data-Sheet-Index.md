@@ -55,7 +55,7 @@ Century Series
 * [C430](https://github.com/MagnumMacKivler/RLCPT2/wiki/C430)
 * [C620](https://github.com/MagnumMacKivler/RLCPT2/wiki/C620) 📄/[C628](https://github.com/MagnumMacKivler/RLCPT2/wiki/C628)/[C630](https://github.com/MagnumMacKivler/RLCPT2/wiki/C630)/[C636](https://github.com/MagnumMacKivler/RLCPT2/wiki/C636)
 * [C624](https://github.com/MagnumMacKivler/RLCPT2/wiki/C624) 📄
-* [C855](https://github.com/MagnumMacKivler/RLCPT2/wiki/C855)/[C860](https://github.com/MagnumMacKivler/RLCPT2/wiki/C860)
+* [C855](https://github.com/MagnumMacKivler/RLCPT2/wiki/C855)/[C860](https://github.com/MagnumMacKivler/RLCPT2/wiki/C860) 📄
 
 Diesel Hydrauilics
 * DH-433 (G 3300 BB/C433-H) 📄
