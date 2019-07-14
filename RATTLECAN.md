@@ -4,8 +4,6 @@ Rattlecan is a paint scheme editor made in Expression 2 designed for locomotives
 * [Command List](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#Command-List)
 * [Credits](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#Credits)
 
-## Running Numbers
--todo
 ## Commands
 ### Prefix
 All commands are started with a command prefix, which can be changed in the chip configuration. By default, it is simply the period character. It does not matter if you follow the prefix with a space or not. Whenever this page states "use `x` command" it is expecting this prefix before it.
