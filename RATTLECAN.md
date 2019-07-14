@@ -49,6 +49,17 @@ Paths:
 * `create text3d [text]*`
 * `create var [varname]* [data]*`
 
+### The `submaterial` command
+The `submaterial` command is also complex. It used for editing, and adjusting submaterials of various objects in Rattlecan. The basic premise is that every object, except for text elements, can have their submaterials changed. It has four paths, dependent whether you want to delete a submaterial index or replace one.
+
+Paths:
+* `submaterial [index] [material]`
+* `submaterial all [material]` | This will replace all submaterials with the defined material FIRST. Additional definitions will override this, which is the whole point.
+* `submaterial delete [index]`
+* `submaterial clear` | This will delete ALL submaterial definitions on the selected object.
+
+Sections, normally, will take their submaterials from the base model. However, if they have a submaterial definition on them, it will override that specific index, but take from the base model on all the others.
+
 ## Command List
 All information in the following command list can be found in the chip itself with the `help` command.
 
@@ -68,14 +79,17 @@ Commands | Takes | Description
 `col,color` | `r,g,b` | Edit only. Sets the currently selected object's color. You can provide just one number and it will be a greyscale brightness.
 `mat,material` | `mat:string` | Edit only. Sets the currently selected object's material.
 `scale` | `x,y` or `x,y,z` | Edit only. Sets the selected object's scale. Providing only one number scales the object based off the current aspect ratio.
-`font` | `font:number` or `font:string` | Edit only. Sets the selected element's font. With Text3D elements, this is 0-3. Text2D elements have many fonts in string form, and more can be manually added. See above for list of fonts.
+`font` | `font:number` or `font:string` | Edit only. Sets the selected element's font. With Text3D elements, this is 0-3. Text2D elements have many fonts in string form, and more can be manually added.
+`fonts` | `nothing` | Lists the available Text2D fonts.
 `text` | `text:string` | Edit only. Sets the selected object's text. You can insert `|runningnumber|` in the text field to automatically replace text with the current running number (this persists in the scheme).
 `scan` | `nothing` | Scans the base prop and sets the rendered scheme's submaterials and bodygroups.
+`offset` | `offset:number` | Edit only. Offsets an element's editor component (prop) up or down. Number determines amount of offset, in multiples of 12.
 `del,delete` | `nothing` | Edit only. Deletes the selected object.
 `preview` | `nothing` | Edit only. Hides all editor components for a quick preview. Is a toggle, `preview` to hide, `preview `again to show.
 `rn,number,runningnumber` | `number` or `number-number` | Changes the running number or running number range. Can be embedded into scheme if done in edit mode. To insert a range, go into edit and put a dash between two numbers.
 `model` | `modelpath:string` | Edit only. Changes the model of the selected holo element.
 `create` | `type:string` | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#The-create-command).
+`sub,submaterial` | Many | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#The-submaterial-command).
 
 ## Credits:
 * Coded by Monkatraz.
