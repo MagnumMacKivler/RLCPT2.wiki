@@ -39,7 +39,7 @@ The `create` command is a complex command. It used for creating objects in Rattl
 If you see `*` that means this information is required within the command. Otherwise, it is not required, and will often default to some value. For example, when you create a section generically (like `create section`), it will default to white with no submaterial isolation indexes.
 
 Paths:
-* `create section [r,g,b] [index1,index2...]`
+* `create section [r,g,b]`
 * `create clip`
 * `create mirror`
 * `create decal`
