@@ -10,8 +10,8 @@ Curiously, Lima-Hamilton did not assign model numbers to their models but referr
 🛠 Denotes a notable rebuild.
 
 Switchers
-* LS-750 (A-3149)
-* LS-800 (A-3171)
+* [LS-750 (A-3149)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-750) 
+* [LS-800 (A-3171)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-800)
 * [LS-1000 (A-3080)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-1000)
 * [LS-1200 (A-3170)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-1200)
 * LS-1600 📄
