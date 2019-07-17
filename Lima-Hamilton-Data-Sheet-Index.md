@@ -19,7 +19,7 @@ Switchers
 
 Road Switchers
 * LRS-800 📄
-* LRS-1200 (A-3174)
+* [LRS-1200 (A-3174)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LRS-1200)
 * LRS-1600 📄
 * LRS-2400 📄
 
