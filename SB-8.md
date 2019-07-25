@@ -1,4 +1,4 @@
-![cow owo](https://i.imgur.com/FYPte0B.jpg)
+![cow owo](https://i.imgur.com/qd6w0E4.jpg)
 
 _Image Copyright flickr user Robert Thomson_
 
