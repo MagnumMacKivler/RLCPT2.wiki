@@ -1,4 +1,4 @@
-![mooo](https://i.imgur.com/FYPte0B.jpg)
+![mooo](https://i.imgur.com/iAi07P9.jpg)
 
 _Image Copyright flickr user Robert Thomson_
 
