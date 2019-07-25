@@ -27,7 +27,7 @@ The class remains predominantly employed on general freight duties on all routes
 General Info | -
 -|-
 Prime Mover | 12-645E3C
-Horsepower | 1650
+Horsepower | 2250
 Truck Type | Flexicoil Type-C Co-Co
 Axles | 6
 Traction Motors | 6
@@ -42,7 +42,7 @@ Electrical System | -
 -|-
 Generator Max Current | 3000 Amps
 Max Traction Motor (TM) Current | 600
-Max Continuous TM Current | 475
+Max Continuous TM Current | 475 
 Traction Motor Type | DC
 Factor of Adhesion | 25%
 Transition Mode | Automatic with Selector
