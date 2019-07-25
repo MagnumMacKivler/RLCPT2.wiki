@@ -51,8 +51,8 @@ Transition Shunts | 1, 0.75, 1, 0.75
 Generator Transition | No
 Traction Control | APR with sanding
 Dynamic Braking (DB) Mode (if used) | Mechanical Blowers
-DB Max Current | 400
-DB Max Continuous Current | 450
+DB Max Current | 450
+DB Max Continuous Current | 400
 Blended Braking | No
  
 ---
@@ -64,11 +64,11 @@ HEP Power Consumption | N/A
 HEP Standby/Run Mode | N/A
 Load Ramp Speed | 2 Amps/Tick
 TM Overload Protection | No
-TM Overload Protection (DFB Class) | Yes
+TM Overload Protection (KiwiRail DFB Class) | Yes
 Starter Mode | Manual Primer, Manual Start
 Air Brake Schedule | 26L
 Compressor CFM | 254 (WBO @ 900 RPM)
-Main Reservoir Volume | 30.5 Cubic Feet ⚠
+Main Reservoir Volume | 35 Cubic Feet
 ---
 
 ⚠: Not Verified or Educated Guess
