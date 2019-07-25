@@ -16,8 +16,8 @@ Switchers
 * SSB-1 📄
 * S-2/S-4/S-7
 * SSB-2 📄
-* [S-5](https://github.com/MagnumMacKivler/RLCPT2/wiki/S-5)/[S-6](https://github.com/MagnumMacKivler/RLCPT2/wiki/S-6)/SB-8/[T-6](https://github.com/MagnumMacKivler/RLCPT2/wiki/T-6)
-* SSB-9
+* [S-5](https://github.com/MagnumMacKivler/RLCPT2/wiki/S-5)/[S-6](https://github.com/MagnumMacKivler/RLCPT2/wiki/S-6)/[SB-8](https://github.com/MagnumMacKivler/RLCPT2/wiki/SB-8)/[T-6](https://github.com/MagnumMacKivler/RLCPT2/wiki/T-6)
+* [SSB-9](https://github.com/MagnumMacKivler/RLCPT2/wiki/SSB-9)
 * S-11/S-12/S-13
 
 Carbody Units (Passenger)
