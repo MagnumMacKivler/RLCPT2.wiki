@@ -45,6 +45,7 @@ Paths:
 * `create decal`
 * `create model [modelpath]`
 * `create text3d [text]*`
+* `create text2d [text]*`
 * `create var [varname]* [data]*`
 
 ### The `submaterial` command
