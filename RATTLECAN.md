@@ -43,7 +43,7 @@ Paths:
 * `create clip`
 * `create mirror`
 * `create decal`
-* `create model [modelpath]`
+* `create holo [modelpath]`
 * `create text3d [text]*`
 * `create text2d [text]*`
 * `create var [varname]* [data]*`
