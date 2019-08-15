@@ -32,7 +32,7 @@ Max Traction Motor (TM) Current | 600
 Max Continuous TM Current | 475
 Traction Motor Type | DC
 Factor of Adhesion | 25%
-Transition Mode | Automatic with Selector
+Transition Mode | Fully Automatic
 Transition Groups | 2,2,1,1
 Transition Shunts | 1, 0.75, 1, 0.75
 Generator Transition | No
