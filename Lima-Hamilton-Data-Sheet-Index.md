@@ -10,6 +10,7 @@ Curiously, Lima-Hamilton did not assign model numbers to their models but referr
 🛠 Denotes a notable rebuild.
 
 Switchers
+* [LS-660 (A-3169(?))](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-660) 📄
 * [LS-750 (A-3149)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-750) 
 * [LS-800 (A-3171)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-800)
 * [LS-1000 (A-3080)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-1000)
@@ -18,11 +19,11 @@ Switchers
 * LS-2400 (A-3180) (drawbarred LS-1200) 📄
 
 Road Switchers
-* LRS-800 (A-3173) 📄
+* [LRS-800 (A-3173)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LRS-800) 📄
 * [LRS-1200 (A-3174)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LRS-1200)
 
 Transfer Diesels
-* [LT-1600 (A-3175)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LT-1600)  📄
+* [LT-1600 (A-3175)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LT-1600) 📄
 * LRS-1600 (A-3176) 📄
 * [LT-2400 (A-3177)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LT-2400) 📄
 * [LT-2500/LS-25/LS-25M (A-3177)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LT-2500)
