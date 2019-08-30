@@ -3,7 +3,7 @@
 _Image Copyright flickr user Robert Thomson_
 
 
-The SSB-9 was the calf unit for the [SB-8](https://github.com/MagnumMacKivler/RLCPT2/wiki/SB-8) in the cow-calf offering of the [S-6](https://github.com/MagnumMacKivler/RLCPT2/wiki/S-6). Mechanically the same as the [S-6](https://github.com/MagnumMacKivler/RLCPT2/wiki/S-6), the only major difference was the lack of a control cab. Unfortunately, only two sets were built, and none of the calves from either set are known to exist.
+The SB-8 was the calf unit offering for the [S-6](https://github.com/MagnumMacKivler/RLCPT2/wiki/S-6), the cow-calf pair being referred to as an SSB-9. Mechanically the same as the [S-6](https://github.com/MagnumMacKivler/RLCPT2/wiki/S-6), the only major difference was the lack of a control cab. Unfortunately, only two sets were built, and none of the calves from either set are known to exist.
 
 
 ## PT-Specific Information 
