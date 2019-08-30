@@ -1,6 +1,6 @@
 **[Data Sheets](https://github.com/MagnumMacKivler/RLCPT2/wiki/Locomotive-Data-Sheets)**
 * [ALCO & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/ALCO-MLW-BBD-Data-Sheet-Index)
-* Baldwin & Derivatives
+* [Baldwin & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/BLW-BLH-BWL-Data-Sheet-Index)
 * Brookville
 * [EMD & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/EMC-EMD-GMDD-EMC-Data-Sheet-Index)
 * [FM & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/FM-CLC-Data-Sheet-Index)
