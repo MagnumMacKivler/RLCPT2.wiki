@@ -4,8 +4,6 @@
 
 🛠 Denotes a notable rebuild.
 
-⚠ Denotes an assumption.
-
 ## Domestic
 
 Switchers
@@ -22,14 +20,14 @@ Switchers
 * [SB-8](https://github.com/MagnumMacKivler/RLCPT2/wiki/SB-8)
 * S-11/S-12/S-13
 
-Carbody Units (Passenger)
+Cab Units (Passenger)
 * DL-103
 * DL-105
 * DL-107
 * DL-109
 * PA-1/PA-2/PA-3 📄
 
-Carbody Units (Freight)
+Cab Units (Freight)
 * Black Maria (DL-200 to DL-203)
 * FA-1
 * FA-2/FPA-2
@@ -61,10 +59,10 @@ Century Series
 * [C430](https://github.com/MagnumMacKivler/RLCPT2/wiki/C430)
 * [C620](https://github.com/MagnumMacKivler/RLCPT2/wiki/C620) 📄/[C628](https://github.com/MagnumMacKivler/RLCPT2/wiki/C628)/[C630](https://github.com/MagnumMacKivler/RLCPT2/wiki/C630)/[C636](https://github.com/MagnumMacKivler/RLCPT2/wiki/C636)
 * [C624](https://github.com/MagnumMacKivler/RLCPT2/wiki/C624) 📄
-* C840 (RD-1/DL-840) 📄⚠
+* C840 (RD-1/DL-840) 📄
 * [C855](https://github.com/MagnumMacKivler/RLCPT2/wiki/C855)/[C860](https://github.com/MagnumMacKivler/RLCPT2/wiki/C860) 📄
 
-Diesel Hydrauilics
+Diesel Hydraulics
 * RHD-1 (DH-400) 📄
 * RHD-2 (DH-401) 📄
 * G 3300 BB (DH-433) 📄
@@ -88,7 +86,7 @@ HRC Line (High Revenue Capacity)
 * [HR-416](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR416) 📄
 * [HR-616](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR616)/[HR-618](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR618) 📄
 
-## Export (work in progess)
+## Export (work in progress)
 
 B/C Line
 * DL-500-S (C-22)
