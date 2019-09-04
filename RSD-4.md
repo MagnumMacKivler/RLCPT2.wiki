@@ -13,7 +13,7 @@ Horsepower | 1500
 Truck Type | Alco Trimount C
 Axles | 6
 Traction Motors | 6
-Minimum Weight | 280,000 lbs
+Minimum Weight | 270,000 lbs
 Maximum Weight | 360,000 lbs
 Model Base Speed | 60 MPH
 Top Speed | 60, 70, or 80 ⚠
