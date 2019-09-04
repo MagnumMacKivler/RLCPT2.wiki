@@ -4,6 +4,8 @@
 
 🛠 Denotes a notable rebuild.
 
+⚠ Denotes an assumption.
+
 ## Domestic
 
 Switchers
@@ -44,22 +46,29 @@ Road Switcher (RS) Series
 * RS-11/RSC-11 📄/RS-32/RS-36
 * RSD-12/RSD-33 📄/RSD-38 📄
 * RS-13 📄/RSC-13
+* RS-19 📄
+* RS-21 📄
 * RS-23/RSC-23 📄
 * RS-24 🛠📄/RSC-24 🛠
 * RS-27
+* RS-28 📄
 
 Century Series
+* C410 📄
 * [C415](https://github.com/MagnumMacKivler/RLCPT2/wiki/C415)
 * [C420](https://github.com/MagnumMacKivler/RLCPT2/wiki/C420)
 * [C424](https://github.com/MagnumMacKivler/RLCPT2/wiki/C424)/[C425](https://github.com/MagnumMacKivler/RLCPT2/wiki/C425)/[C428](https://github.com/MagnumMacKivler/RLCPT2/wiki/C428) 📄
 * [C430](https://github.com/MagnumMacKivler/RLCPT2/wiki/C430)
 * [C620](https://github.com/MagnumMacKivler/RLCPT2/wiki/C620) 📄/[C628](https://github.com/MagnumMacKivler/RLCPT2/wiki/C628)/[C630](https://github.com/MagnumMacKivler/RLCPT2/wiki/C630)/[C636](https://github.com/MagnumMacKivler/RLCPT2/wiki/C636)
 * [C624](https://github.com/MagnumMacKivler/RLCPT2/wiki/C624) 📄
+* C840 (RD-1/DL-840) 📄⚠
 * [C855](https://github.com/MagnumMacKivler/RLCPT2/wiki/C855)/[C860](https://github.com/MagnumMacKivler/RLCPT2/wiki/C860) 📄
 
 Diesel Hydrauilics
-* DH-433 (G 3300 BB/C433-H) 📄
-* DH-643 (C643-H)/DH-650 (C650-H) 📄
+* RHD-1 (DH-400) 📄
+* RHD-2 (DH-401) 📄
+* G 3300 BB (DH-433) 📄
+* C643-H (DH-643/C650-H (DH-650) 📄
 * DH-660 📄 (Proposed 6000hp 6 axle diesel hydraulic)
 
 Modular Series (M-Liners)
