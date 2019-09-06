@@ -50,13 +50,11 @@ Load Ramp Speed | 10 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start
 Air Brake Schedule | 6-SL (6)
-Compressor CFM | 225 (Wabco [3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 1000 RPM)
+Compressor CFM | 225 (Wabco [3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 1000 RPM) (7)
 Main Reservoir Volume | 35 Cubic Feet
 ---
 
 ### Notes
-
-⚠: Not Verified or Educated Guess
 
 (1): Later units were built with G or even H blocks.
 
@@ -64,8 +62,10 @@ Main Reservoir Volume | 35 Cubic Feet
 
 (3): "Automatic with Selector" was optional.
 
-(4): Later units had Mechanical Blowers @ 50%
+(4): Very late units had Mechanical Blowers @ 50%
 
 (5): In later production A high capacity brake grid was optional, raising the max continuous of 800 Amps.
 
 (6): 24-RL was optional.
+
+(7): 306 and 450 CFM compressors were available.
