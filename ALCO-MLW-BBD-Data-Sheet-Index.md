@@ -27,9 +27,7 @@ Switchers
 
 Cab Units (Passenger)
 * DL-103
-* DL-105
-* DL-107
-* DL-109
+* DL-105/DL-107/DL-109
 * PA-1/PA-2/PA-3 📄
 
 Cab Units (Freight)
@@ -62,7 +60,7 @@ Century Series
 * [C420](https://github.com/MagnumMacKivler/RLCPT2/wiki/C420)
 * [C424](https://github.com/MagnumMacKivler/RLCPT2/wiki/C424)/[C425](https://github.com/MagnumMacKivler/RLCPT2/wiki/C425)/[C428](https://github.com/MagnumMacKivler/RLCPT2/wiki/C428) 📄
 * [C430](https://github.com/MagnumMacKivler/RLCPT2/wiki/C430)
-* [C620](https://github.com/MagnumMacKivler/RLCPT2/wiki/C620) 📄/[C628](https://github.com/MagnumMacKivler/RLCPT2/wiki/C628)/[C630](https://github.com/MagnumMacKivler/RLCPT2/wiki/C630)/[C636](https://github.com/MagnumMacKivler/RLCPT2/wiki/C636)
+* [C620](https://github.com/MagnumMacKivler/RLCPT2/wiki/C620) 📄/[C628](https://github.com/MagnumMacKivler/RLCPT2/wiki/C628)/[C630](https://github.com/MagnumMacKivler/RLCPT2/wiki/C630)/[C636](https://github.com/MagnumMacKivler/RLCPT2/wiki/C636)/C636F 📄/C636P 📄
 * [C624](https://github.com/MagnumMacKivler/RLCPT2/wiki/C624) 📄
 * C840 (RD-1/DL-840) 📄
 * [C855](https://github.com/MagnumMacKivler/RLCPT2/wiki/C855)/[C860](https://github.com/MagnumMacKivler/RLCPT2/wiki/C860) 📄
