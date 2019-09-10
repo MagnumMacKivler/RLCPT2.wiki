@@ -1,6 +1,6 @@
-![oops all my traction](https://i.imgur.com/t0QrzHQ.jpg)
+![oops all my traction](https://i.imgur.com/SUPDjzW.jpg)
 
-_Image Copyright flickr user Dn5824_
+_Image Copyright Chloe Ozey_
 
 
 The RSC-3, introduced in 1950 as the [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-3)'s light axle counterpart, as the successor of the [RSC-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-2). As with the [RS-3](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-3), the RSC-3 was a very durable locomotive, the only real issue being the GE turbocharger, which also like the RS-3, was phased out of production as soon as a suitable replacement was developed. With the demand for lighter axle loading in the United States all but gone (mostly due to the shortcomings of an A1A-A1A wheel arrangement versus a C-C wheel arrangement), only a handful were built for the domestic market, and most RSC-3s were built for the export market with Australia and Pakistan being largest buyers. Due to being mostly built for railroads outside of North America, many soldier on today, with at least a dozen still in revenue service.
@@ -56,7 +56,7 @@ Main Reservoir Volume | 35 Cubic Feet
 
 ### Notes
 
-(1): Later units were built with G or even H blocks.
+(1): Later units were built with G or even H blocks, or rebuilt with a 12-250.
 
 (2): Often RSC locomotives had their idlers removed or trucks replaced with AAR Type B's, making the axle count four.
 
