@@ -56,7 +56,7 @@ Main Reservoir Volume | 35 Cubic Feet
 
 ### Notes
 
-(1): Later units were built with G or even H blocks.
+(1): Later units were built with G or even H blocks, or rebuilt with a 12-250.
 
 (2): Very late units had a Max TM Current and DB Max Current of 1800 Amps.
 
