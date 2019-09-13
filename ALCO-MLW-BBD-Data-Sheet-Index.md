@@ -21,6 +21,7 @@ Switchers
 * SSB-1 📄
 * S-2/S-4/S-7
 * SSB-2 📄
+* SSB
 * [S-5](https://github.com/MagnumMacKivler/RLCPT2/wiki/S-5)/[S-6](https://github.com/MagnumMacKivler/RLCPT2/wiki/S-6)/[T-6](https://github.com/MagnumMacKivler/RLCPT2/wiki/T-6)
 * [SB-8](https://github.com/MagnumMacKivler/RLCPT2/wiki/SB-8)
 * S-11/S-12/S-13
