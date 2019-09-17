@@ -56,7 +56,7 @@ Main Reservoir Volume | 35 Cubic Feet
 
 ### Notes
 
-(1): Later units were built with G or even H blocks, or rebuilt with a 12-250.
+(1): Later units were built with a 12-244G, 12-244H, or rebuilt with a 12-250.
 
 (2): Often RSC locomotives had their idlers removed or trucks replaced with AAR Type B's, making the axle count four.
 
