@@ -6,9 +6,6 @@
 
 ## Domestic
 
-Boxcabs
-* Alco 300 HP 66 ton
-
 Switchers
 * HH-150 📄
 * HH-300
@@ -21,7 +18,6 @@ Switchers
 * SSB-1 📄
 * S-2/S-4/S-7
 * SSB-2 📄
-* SSB
 * [S-5](https://github.com/MagnumMacKivler/RLCPT2/wiki/S-5)/[S-6](https://github.com/MagnumMacKivler/RLCPT2/wiki/S-6)/[T-6](https://github.com/MagnumMacKivler/RLCPT2/wiki/T-6)
 * [SB-8](https://github.com/MagnumMacKivler/RLCPT2/wiki/SB-8)
 * S-11/S-12/S-13
@@ -63,7 +59,6 @@ Century Series
 * [C430](https://github.com/MagnumMacKivler/RLCPT2/wiki/C430)
 * [C620](https://github.com/MagnumMacKivler/RLCPT2/wiki/C620) 📄/[C628](https://github.com/MagnumMacKivler/RLCPT2/wiki/C628)/[C630](https://github.com/MagnumMacKivler/RLCPT2/wiki/C630)/[C636](https://github.com/MagnumMacKivler/RLCPT2/wiki/C636)/C636F 📄/C636P 📄
 * [C624](https://github.com/MagnumMacKivler/RLCPT2/wiki/C624) 📄
-* C840 (RD-1/DL-840) 📄
 * [C855](https://github.com/MagnumMacKivler/RLCPT2/wiki/C855)/[C860](https://github.com/MagnumMacKivler/RLCPT2/wiki/C860) 📄
 
 Diesel Hydraulics
@@ -89,6 +84,11 @@ HRC Line (High Revenue Capacity)
 * [HR-412](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR412)
 * [HR-416](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR416) 📄
 * [HR-616](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR616)/[HR-618](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR618) 📄
+
+Miscellaneous
+* Alco 300 HP 66 ton
+* SSB
+* RD-1 (DL-840) 📄
 
 ## Export (work in progress)
 
