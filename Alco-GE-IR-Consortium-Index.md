@@ -10,4 +10,4 @@ Road Units
 
 * 60 ton
 * [100 ton](https://github.com/MagnumMacKivler/RLCPT2/wiki/AGEIR-100-ton-Boxcab)
-* 108 ton 
+* 108 ton 📄
