@@ -1,5 +1,5 @@
 **[Data Sheets](https://github.com/MagnumMacKivler/RLCPT2/wiki/Locomotive-Data-Sheets)**
-* AGEIR Consortium
+* [AGEIR Consortium](https://github.com/MagnumMacKivler/RLCPT2/wiki/Alco-GE-IR-Consortium-Index)
 * [ALCO & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/ALCO-MLW-BBD-Data-Sheet-Index)
 * [Baldwin & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/BLW-BLH-BWL-Data-Sheet-Index)
 * Brookville
