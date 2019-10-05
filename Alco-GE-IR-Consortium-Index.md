@@ -4,6 +4,8 @@ A partnership between GE and ALCo had existed prior to this time; after success 
 Three models were formally offered; a 60 ton 300hp, a 100 ton 600 hp (utilizing two IR engines) and a 108 ton 750 hp unit. 
 All three were offered with "switching" or "road" unit options - the only real difference was in the gearing of the trucks. However, the low horsepower and relatively short truck wheelbases lent the design to be relegated to switching service regardless. 
 
+📄 Denotes a "paper" engine: something that was designed and catalogued, but never built.
+
 Road Units
 
 * 60 ton
