@@ -9,5 +9,5 @@ All three were offered with "switching" or "road" unit options - the only real d
 Road Units
 
 * 60 ton
-* 100 ton
+* [100 ton](https://github.com/MagnumMacKivler/RLCPT2/wiki/AGEIR-100-ton-Boxcab)
 * 108 ton 
