@@ -24,7 +24,7 @@ Top Speed | 65, 75, 80, or 92 MPH
 
 Electrical System | -
 -|-
-Generator Max Current | 3600 Amps
+Generator Max Current | 3000 Amps (3)
 Max Traction Motor (TM) Current | 1500 Amps (3)
 Max Continuous TM Current | 1085 Amps
 Traction Motor Type | DC
@@ -60,7 +60,7 @@ Main Reservoir Volume | 35 Cubic Feet
 
 (2): Often RSC locomotives had their idlers removed or trucks replaced with AAR Type B's, making the axle count four.
 
-(3): Very late units had a Max TM Current and DB Max Current of 1800 Amps.
+(3): Very late units had a Max TM Current and DB Max Current of 1800 Amps, and a Gen Max Current of 3600 Amps.
 
 (4): "Automatic with Selector" was optional.
 
