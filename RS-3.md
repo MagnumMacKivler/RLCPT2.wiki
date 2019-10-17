@@ -24,7 +24,7 @@ Top Speed | 65, 75, 80, or 92 MPH
 
 Electrical System | -
 -|-
-Generator Max Current | 3600 Amps
+Generator Max Current | 3000 Amps (2)
 Max Traction Motor (TM) Current | 1500 Amps (2)
 Max Continuous TM Current | 1085 Amps
 Traction Motor Type | DC
@@ -58,7 +58,7 @@ Main Reservoir Volume | 35 Cubic Feet
 
 (1): Later units were built with a 12-244G, 12-244H, or rebuilt with a 12-250.
 
-(2): Very late units had a Max TM Current and DB Max Current of 1800 Amps.
+(2): Very late units had a Max TM Current and DB Max Current of 1800 Amps, and a Gen Max Current of 3600 Amps.
 
 (3): "Automatic with Selector" was optional.
 
