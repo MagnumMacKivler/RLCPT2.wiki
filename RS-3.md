@@ -70,4 +70,4 @@ Main Reservoir Volume | 35 Cubic Feet (8)
 
 (7): 306 and 450 CFM compressors were available.
 
-(8): if equipped with the 2000 gallon fuel tank, the reservoir capacity is raised to 35.2 Cubic Feet.
+(8): If equipped with the 2000 gallon fuel tank, the reservoir capacity is raised to 35.2 Cubic Feet.
