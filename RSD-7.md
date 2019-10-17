@@ -22,7 +22,7 @@ Top Speed | 65, 75, or 80
 
 Electrical System | -
 -|-
-Generator Max Current | 5400 Amps
+Generator Max Current | 5400 Amps (1)
 Max Traction Motor (TM) Current | 1800 Amps (1)
 Max Continuous TM Current | 1085 Amps
 Traction Motor Type | DC
@@ -54,6 +54,6 @@ Main Reservoir Volume | 35.2 Cubic Feet
 
 ### Notes
 
-(1): The first two demonstrators were powered by 16-244G engines and had earlier GE 752 motors changing the horsepower to 2250, the Max TM Current and DB Max Current to 1500 Amps.
+(1): The first two demonstrators were powered by 16-244G engines and had earlier GE 752 motors changing the horsepower to 2250, the Max TM Current and DB Max Current to 1500 Amps, and Gen Max Current 4500 Amps.
 
 (2): This is Alco's listed weight from an RSD-7 operators manual, however, if requested you could get the RSD-7 ballasted up to 400,000lb; ATSF's ordered units (602-611) exercised this option and were ballasted at 398,000lbs, a side effect of this was fitting anything other than the base fuel tank was impossible due to the ballasting block under the frame.
