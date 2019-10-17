@@ -31,7 +31,7 @@ Traction Motor Type | DC
 Factor of Adhesion | 25%
 Transition Mode | Manual with Selector (4)
 Transition Groups | 2, 2, 1, 1
-Transition Shunts | 1, 0.75, 1, 0.75
+Transition Shunts | 1, 0.55, 1, 0.55
 Generator Transition | No
 Traction Control | APR
 Dynamic Braking (DB) Mode (if used) | Electrical Blowers (5)
