@@ -51,7 +51,7 @@ TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start
 Air Brake Schedule | 6-SL (7)
 Compressor CFM | 225 (Wabco [3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 1000 RPM) (8)
-Main Reservoir Volume | 35 Cubic Feet
+Main Reservoir Volume | 35 Cubic Feet (9)
 ---
 
 ### Notes
@@ -71,3 +71,5 @@ Main Reservoir Volume | 35 Cubic Feet
 (7): 24-RL was optional.
 
 (8): 306 and 450 CFM compressors were available.
+
+(9): If equipped with the 2000 gallon fuel tank, the reservoir capacity is raised to 35.2 Cubic Feet.
