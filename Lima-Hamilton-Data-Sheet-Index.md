@@ -16,20 +16,20 @@ Switchers
 * [LS-1000 (A-3080)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-1000)
 * [LS-1200 (A-3170)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-1200)
 * LSS-1600 (A-3179) (drawbarred [LS-800](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-800)) 📄
-* LSS-2000 (drawbarred [LS-1000](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-1000))
+* LSS-2000 (drawbarred [LS-1000](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-1000)) 📄
 * LSS-2400 (A-3180) (drawbarred [LS-1200](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-1200)) 📄
 
 Road Switchers
 * [LRS-800 (A-3173)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LRS-800) 📄
-* LRS-1000
+* LRS-1000 📄
 * [LRS-1200 (A-3174)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LRS-1200)
 
 Transfer Diesels
-* LT-1500
+* LT-1500 📄
 * [LT-1600 (A-3175)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LT-1600) 📄
 * LRS-1600 (A-3176) 📄
-* LT-2000
-* LT-2200
+* LT-2000 📄
+* LT-2200 📄
 * [LT-2400 (A-3177)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LT-2400) 📄
 * [LT-2500/LS-25/LS-25M (A-3177)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LT-2500)
 * LRS-2400 (A-3178) 📄
