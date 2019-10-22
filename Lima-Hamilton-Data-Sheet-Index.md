@@ -16,7 +16,7 @@ Switchers
 * [LS-1000 (A-3080)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-1000)
 * [LS-1200 (A-3170)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-1200)
 * LSS-1600 (A-3179) (drawbarred [LS-800](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-800)) 📄
-* LSS-2000 (drawbarred [LS-1000 (A-3080)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-1000))
+* LSS-2000 (drawbarred [LS-1000](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-1000))
 * LSS-2400 (A-3180) (drawbarred [LS-1200](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-1200)) 📄
 
 Road Switchers
