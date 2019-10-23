@@ -61,4 +61,4 @@ Transfer Locomotives (internally called road switchers), Steam-Gen equipped
 ### other wacky cool fun time baldwin man bad
 Cab Units
 * 3200HP Free Piston Turbine 📄
-   *yes we have drawings and concept art, no you may not see them. this thing is weird. please do not build it.
+   * yes we have drawings and concept art, no you may not see them. this thing is weird. please do not build it.
