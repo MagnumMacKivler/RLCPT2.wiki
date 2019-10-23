@@ -8,31 +8,57 @@ Curiously, Lima-Hamilton did not assign model numbers to their models but referr
 
 📄 Denotes a "paper" engine: something that was designed and catalogued, but never built.
 
+### First Generation (Pre-Uprated, Initial Offerings) 
 
 Switchers
-* [LS-660 (A-3081(?))](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-660) 📄
+* [LS-660 (A-3071(?))](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-660) 📄
 * [LS-750 (A-3149)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-750) 
-* [LS-800 (A-3171)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-800)
 * [LS-1000 (A-3080)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-1000)
-* [LS-1200 (A-3170)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-1200)
-* LSS-1600 (A-3179) (drawbarred [LS-800](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-800)) 📄
+
+"Transfers"
 * LSS-2000 (drawbarred [LS-1000](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-1000)) 📄
+   * Note: these were offered in both drawbarred cabbed switchers and cow-and-calf config
+
+Transfers
+* LT-1500 📄 
+* LT-2000 📄
+
+Road Switchers
+* LRS-1000 📄 
+
+### Second Generation Initial Offerings (Uprated units) 
+These units were simply improved over the prior offerings by means of adjusting the fuel rack. 
+Lima-Hamilton, in turn, was the first to standardize switcher horsepower at 1200hp. 
+
+Switchers
+* [LS-800 (A-3171)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-800)
+* [LS-1200 (A-3170)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-1200)
+
+"Transfers"
+* LSS-1600 (A-3179) (drawbarred [LS-800](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-800)) 📄
 * LSS-2400 (A-3180) (drawbarred [LS-1200](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-1200)) 📄
+
+Transfers
+* LT-2200 📄
+
+### Second Generation Roadgoing Units (Standardized/Streamlined Components) 
+These units were functionally similar to initial "large" units but shared major components between them.
+Common parts were cabs, hood parts, radiator assemblies, frame and end sections and more. 
 
 Road Switchers
 * [LRS-800 (A-3173)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LRS-800) 📄
-* LRS-1000 📄
 * [LRS-1200 (A-3174)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LRS-1200)
 
-Transfer Diesels
-* LT-1500 📄
+Transfer Locomotives
 * [LT-1600 (A-3175)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LT-1600) 📄
-* LRS-1600 (A-3176) 📄
-* LT-2000 📄
-* LT-2200 📄
 * [LT-2400 (A-3177)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LT-2400) 📄
 * [LT-2500/LS-25/LS-25M (A-3177)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LT-2500)
+
+Transfer Locomotives (internally called road switchers), Steam-Gen equipped
+* LRS-1600 (A-3176) 📄
 * LRS-2400 (A-3178) 📄
 
+### other wacky cool fun time baldwin man bad
 Cab Units
 * 3200HP Free Piston Turbine 📄
+   *yes we have drawings and concept art, no you may not see them. this thing is weird. please do not build it.
