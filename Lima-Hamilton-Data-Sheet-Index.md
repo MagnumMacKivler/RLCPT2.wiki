@@ -11,7 +11,7 @@ Curiously, Lima-Hamilton did not assign model numbers to their models but referr
 ### First Generation (Pre-Uprated, Initial Offerings) 
 
 Switchers
-* [LS-660 (A-3071(?))](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-660) 📄
+* [LS-660 (A-3081(?))](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-660) 📄
 * [LS-750 (A-3149)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-750) 
 * [LS-1000 (A-3080)](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-1000)
 
