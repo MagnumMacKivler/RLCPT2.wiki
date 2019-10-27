@@ -13,7 +13,7 @@ These locomotives, made in time for the 100 year anniversary of the 1869 complet
 General Info | -
 -|-
 Prime Mover | 2x EMD 16-645E3
-Horsepower | 6600 HP
+Horsepower | 6600 HP (1)
 Truck Type | EMD "Flexicoil" D
 Axles | 8
 Traction Motors | 8
@@ -57,6 +57,8 @@ Main Reservoir Volume | 33.8 Cubic Feet ⚠
 ---
 ###Notes:
 
-(1) Union Pacific DDA40X engines were geared for 90 MPH for faster trains. 
+(1): The first three units were delivered as 7000 horsepower, they were later derated to 6600 horsepower and all future units were built as such.
+
+(2): Union Pacific DDA40X engines were geared for 90 MPH for faster trains. 
 
 ⚠: Not verified or educated guess
