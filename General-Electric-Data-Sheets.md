@@ -2,6 +2,8 @@
 genera electric was a big company that, ironically, is now no longer owned by general electric.
 they made a shitload of locomotives and were known for being in the right place at the right time with an absurd amount of capital, cheap engines in a time when railroads were omega poor and roving packs of engineers; they outcompeted ALCo due to a massive repertoire of resources and the abilitiy to finance and build stupid amounts of locomotives and grew to give EMD a run for their money. 
 
+to this very day they have yet to successfully design a turbocharger for ground use
+
 📄 Denotes a "paper" engine: something that was designed and catalogued, but never built.
 
 Industrial Locomotives
