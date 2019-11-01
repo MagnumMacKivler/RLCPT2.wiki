@@ -48,8 +48,8 @@ Load Ramp Speed | 10 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start
 Air Brake Schedule | 24-RL
-Compressor CFM | 306 (Wabco [3CDB](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 1000 RPM)
-Main Reservoir Volume | 35.2 Cubic Feet
+Compressor CFM | 307 (Wabco [3CDB](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 1000 RPM)
+Main Reservoir Volume | 35.24 Cubic Feet
 ---
 
 ### Notes
