@@ -4,7 +4,7 @@ Monkatraz's Advanced Exhaust E2 has made it very simple to add great looking exh
 
 # Step 1: Configuring the E2
 
-Spawn in the E2 on your Locomotive, *or download it [Here](https://www.titusstudios.net/data/static/starfall/monkatraz/Wireable_Particle_Emitter.txt)*
+Spawn in the E2 on your Locomotive, **or download it [Here](https://www.titusstudios.net/data/static/starfall/monkatraz/Wireable_Particle_Emitter.txt)**
 
 **Right Click** on the E2 to open the Expression 2 Editor, Once the E2 downloads and validates *(Wait for the validation bar on the bottom to turn green)*
 
