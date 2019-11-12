@@ -66,6 +66,6 @@ Main Reservoir Volume | 20.7 Cubic Feet (7)
 
 (5): 24-RL was optional.
 
-(6): 306 and 450 CFM compressors were available.
+(6): 307 and 450 CFM compressors were available.
 
 (7): A reservoir capacity of 32.4 Cubic Feet was optional.
