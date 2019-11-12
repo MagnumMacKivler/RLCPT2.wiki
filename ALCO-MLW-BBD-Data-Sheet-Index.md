@@ -33,7 +33,7 @@ Cab Units (Freight)
 * FA-2/FPA-2
 * FA-4 📄/FPA-4
 
-Road Switcher (RS) Series
+Road Switcher (RS/RSC/RSD) Series
 * [RS-1](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-1)/RSC-1
 * RSD-1
 * [RS-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/RS-2)/[RSC-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSC-2)
