@@ -4,7 +4,7 @@ Modeling a diesel-electric locomotive accurately is no simple task. The amount o
 
 [American Locomotive Company (ALCO) / Montreal Locomotive Works (MLW) / Bombardier Transportation (BBD)](https://github.com/MagnumMacKivler/RLCPT2/wiki/ALCO-MLW-BBD-Data-Sheet-Index)
 
-Baldwin Locomotive Works (BLW) / Baldwin-Lima-Hamilton (BLH)
+[Baldwin Locomotive Works (BLW) / Baldwin-Lima-Hamilton (BLH)](https://github.com/MagnumMacKivler/RLCPT2/wiki/BLW-BLH-BWL-Data-Sheet-Index)
 
 Brookville Locomotive Company (BLC) / Brookville Equipment Corporation (BEC)
 
