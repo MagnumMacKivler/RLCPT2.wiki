@@ -1,8 +1,8 @@
 ![Turbocharger Explosion](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/GElectric_transportation_logo.svg/2000px-GElectric_transportation_logo.svg.png)
-general electric was a big company that, ironically, is now no longer owned by general electric. 
-they made a shitload of locomotives and were known for being in the right place at the right time with an absurd amount of capital, cheap engines in a time when railroads were omega poor and roving packs of engineers in the face of disposable engines (seriously the manual says complete replacement after 12 years); they outcompeted ALCo due to a massive repertoire of resources and the abilitiy to finance and build stupid amounts of locomotives and grew to give EMD a run for their money. 
+General Electric was a big company that, ironically, is now no longer owned by General Electric. 
+They made a shitload of locomotives and were known for being in the right place at the right time with an absurd amount of capital, cheap engines in a time when railroads were omega poor and roving packs of engineers in the face of disposable engines (seriously the manual says complete replacement after 12 years); they outcompeted ALCo due to a massive repertoire of resources and the abilitiy to finance and build stupid amounts of locomotives and grew to give EMD a run for their money. 
 
-to this very day they have yet to successfully design a turbocharger for ground use
+To this very day, they have yet to successfully design a turbocharger for ground use.
 
 📄 Denotes a "paper" engine: something that was designed and catalogued, but never built.
 
