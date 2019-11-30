@@ -1,7 +1,10 @@
-baldwin made locomotives
-they died due to corporate mismanagement and from building the biggest factory in the world for no reason and realizing keeping the lights on is very expensive
+![bladwonmangood](https://i.imgur.com/B7o48QK.png)![bladwonmanbad](https://i.imgur.com/J1bnIYX.png)
 
-sorted by type then generation then cylinder count
+baldwin locomotive works made locomotives from the mid 1800s to the mid 1900s, competing primarily with alco, lima, fairbanks-m'orse, general motors oldsmobile division and, curiously, baldwin locomotive works. they ate lima, pranked fm, promptly got dunked on by alco and then decided to cancel their V12 and V16 engine projects that made 200hp/cyl _in 1948 because corporate wanted opposing piston engines._ thus begins our story. 
+in the 1920s they made eddystone, which for its entire existance was the largest factory in the world. however something baldwin man didnt plan for is that keeping the lights on in an indoors version of rhode island is expensive to the point of freaking out and trying to buy companies just to fill up the floor space. thus despite being profitable they couldn't pull off a lima via low-volume high-efficiency production despite their best efforts. they exited the gmod trainbuild market in 1956 when their computer couldnt run source sdk 2007 anymore and westinghouse had Freaked Out(tm) and bailed and ge being ge, and imploded proper circa 1960 after burning all of their records out of spite for future modellers. 
+
+sorted by type then generation then cylinder count then, where duplicate names exist, aspiration
+spellcheck/autocorrecting my articles instead of making a Proper Description makes you gay. wrong photos makes you double gay. 
 
 📄 Denotes a "paper" engine: something that was designed and catalogued, but never built.
 
@@ -41,11 +44,15 @@ Transfer Diesels
 * RT624
 
 Export Units
-_Hood_
+
+_Hood Units_
+
 * DRS-6-4-660/DRS-6-4-760
 * DRS-6-4-1000
 * AS412E
 * AS616E
-_Cowl_
+
+_Cab Units_
+
 * DB-20
 * RF615E
