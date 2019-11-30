@@ -31,7 +31,7 @@ Carbody Units (Passenger)
 * FP7/FP9
 
 Carbody Units (Freight)
-* FT/F2/F3/F7/F9
+* FT/F2/F3/[F7](https://github.com/MagnumMacKivler/RLCPT2/wiki/F7)/[F9](https://github.com/MagnumMacKivler/RLCPT2/wiki/F9
 * F18 📄/F20 📄
 
 General Purpose (GP) Series
