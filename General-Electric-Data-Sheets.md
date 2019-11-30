@@ -1,8 +1,8 @@
-![Turbocharger Explosion](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/GElectric_transportation_logo.svg/2000px-GElectric_transportation_logo.svg.png)
-General Electric was a big company that, ironically, is now no longer owned by General Electric. 
-They made a shitload of locomotives and were known for being in the right place at the right time with an absurd amount of capital, cheap engines in a time when railroads were omega poor and roving packs of engineers in the face of disposable engines (seriously the manual says complete replacement after 12 years); they outcompeted ALCo due to a massive repertoire of resources and the abilitiy to finance and build stupid amounts of locomotives and grew to give EMD a run for their money. 
+![ugh](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/GElectric_transportation_logo.svg/2000px-GElectric_transportation_logo.svg.png)
 
-To this very day, they have yet to successfully design a turbocharger for ground use.
+General Electric, known nowadays as GE Transportation and incorporated as a division of Wabtec is a long-standing "branch" of the American GE. While rail production is only a branch of GE Transportation, it's one of the longer-standing ones. It got it's start in the 1910s, first experimenting with gas-electics developed in house and then deciding that the largest hurdle was control gear, and abandoned ICE development; things really got their start after [entering a consortium with Ingersoll-Rand and ALCo](https://github.com/MagnumMacKivler/RLCPT2/wiki/Alco-GE-IR-Consortium-Index). After that fell apart with the departure of ALCo, GE continued to market road locomotives with Ingersoll-Rand until diesel technology outpaced the company in the late 30s. General Electric then entered a co-op with [ALCo](https://github.com/MagnumMacKivler/RLCPT2/wiki/ALCO-MLW-BBD-Data-Sheet-Index), providing first-choice electrical gear until 1954. GE again began toying with their own diesel motive power and lessons learned in the Second World War, going on to acquire Cooper-Bessemer engine technology as a base and experimenting with such on export engines; one thing lead to another, with the UD18 to the U25B and before long their dirt-cheap locomotives and impressive financial backing capacity made them a popular EMD alternative, along with an aptitude of being in the right place at the right time. To date, GE Transportation is rumored to maintain around a 70% market share. 
+
+
 
 📄 Denotes a "paper" engine: something that was designed and catalogued, but never built.
 
@@ -65,4 +65,5 @@ Evolution Series (Gevo)
 * ET44C4
 
 Export Universal Series
+* UD18
 * U26C/DX/DXB/DXC/DXH/DXR
