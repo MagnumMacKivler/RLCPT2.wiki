@@ -8,12 +8,14 @@ spellcheck/autocorrecting my articles instead of making a Proper Description mak
 
 📄 Denotes a "paper" engine: something that was designed and catalogued, but never built.
 
-🛠 Denotes a notable rebuild.
+🌀 Denotes a unit where a designation is duplicated, but the 606SC/606A is used in place of a 608.
 
+
+### Domesticated Units 
 Switchers
 * VO-660
 * VO-1000
-* DS-4-4-660/DS-4-4-750/DS-4-4-1000(SC)
+* DS-4-4-660/DS-4-4-750/DS-4-4-1000 🌀
 * DS-4-4-1000 
 * S-8/S-12
 
@@ -26,7 +28,7 @@ Cab Units (Freight)
 Cab Units (Passenger)
 * [DR-12-8-3000 ("Centipede")](https://github.com/MagnumMacKivler/RLCPT2/wiki/DR-12-8-1500-2)
 * DR-6-4-1500/DR-6-4-2000 ("Babyface" Units)
-* DR-6-4-2000/DR-6-2-1000
+* DR-6-4-2000 🌀/DR-6-2-1000 
 * DRX-6-4-2000
 * DR-6-4-3000
 * RP210
@@ -40,19 +42,17 @@ Road Switchers
 
 Transfer Diesels
 * DT-6-6-2000
-* DT-6-6-2000(SC)
+* DT-6-6-2000 🌀
 * RT624
 
-Export Units
+### Export Units
 
-_Hood Units_
-
+Hood Units
 * DRS-6-4-660/DRS-6-4-760
 * DRS-6-4-1000
 * AS412E
 * AS616E
 
-_Cab Units_
-
+Cab Units
 * DB-20
 * RF615E
