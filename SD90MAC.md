@@ -1,12 +1,12 @@
-*Plz insert SD90MAC-H photo thank you keep the change*
+*Plz insert SD90MAC photo thank you keep the change*
 
-The SD90MAC-H was EMD's solution to the horsepower race of the 1990s. With pressure to create a high output locomotive from the Morrison Knudsen group's [MK5000C](https://github.com/MagnumMacKivler/RLCPT2/wiki/MK5000C) and General Electric's [AC6000CW](https://github.com/MagnumMacKivler/RLCPT2/wiki/AC6000CW), EMD eventually released their own 6000 horsepower competitor. The SD90MAC-H was then crowned the largest horsepower, single-engine locomotive produced by EMD (not to be compared to the double-engined [DD35](https://github.com/MagnumMacKivler/RLCPT2/wiki/DD35),[DD35A](https://github.com/MagnumMacKivler/RLCPT2/wiki/DD35A), and [DDA40X](https://github.com/MagnumMacKivler/RLCPT2/wiki/DDA40X)).However, early SD90MACs were notorious for a host of problems from their 265H engines, and most were released with a standard issue 4,300 EMD 710 engine (This type was known as the [SD9043MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD9043MAC)) for later conversion. 
+The SD90MAC was EMD's solution to the horsepower race of the 1990s. With pressure to create a high output locomotive from the Morrison Knudsen group's [MK5000C](https://github.com/MagnumMacKivler/RLCPT2/wiki/MK5000C) and General Electric's [AC6000CW](https://github.com/MagnumMacKivler/RLCPT2/wiki/AC6000CW), EMD eventually released their own 6000 horsepower competitor. The SD90MAC was then crowned the largest horsepower, single-engine locomotive produced by EMD (not to be compared to the double-engined [DD35](https://github.com/MagnumMacKivler/RLCPT2/wiki/DD35),[DD35A](https://github.com/MagnumMacKivler/RLCPT2/wiki/DD35A), and [DDA40X](https://github.com/MagnumMacKivler/RLCPT2/wiki/DDA40X)).However, early SD90MACs were notorious for a host of problems from their 265H engines, and most were released with a standard issue 4,300 EMD 710 engine (This type was known as the [SD9043MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD9043MAC)) for later conversion. 
 
-The SD90MAC-H II was an improvement upon the H series, and featured a newly styled carbody with more angular geometry. The 265H engine was improved, but was not enough however for a long 6000 HP single-engined locomotive with a large train to afford. (Two 6000 HP locomotives on a train will loose half of their horsepower if a single engine goes out, compared to three 4000 HP locomotives only losing a third.) Thus, only Union Pacific and Canadian Pacific bought true 265H equipped locomotives, and most were retired within 15 years of their build dates. Out of both the H and H II, only 400 units were produced. 
+The SD90MAC II was an improvement upon the H series, and featured a newly styled carbody with more angular geometry. The 265H engine was improved, but was not enough however for a long 6000 HP single-engined locomotive with a large train to afford. (Two 6000 HP locomotives on a train will loose half of their horsepower if a single engine goes out, compared to three 4000 HP locomotives only losing a third.) Thus, only Union Pacific and Canadian Pacific bought true 265H equipped locomotives, and most were retired within 15 years of their build dates. Out of both the I and II, only 400 units were produced. 
 
-![SD90MAC-H II](http://www.cprdieselroster.com/Roster%20Archive/CP%209300/CP%209302-1.jpg)
+![SD90MAC II](http://www.cprdieselroster.com/Roster%20Archive/CP%209300/CP%209302-1.jpg)
 
-_A Canadian Pacific SD90MAC-H II sits at Port Coquitlam, B.C. This unit was built in 1999 and would be retired a mere 9 years later; it was then cut up in 2010. Photo credit to Mark Forseille and www.cprdieselroster.com_
+_A Canadian Pacific SD90MAC II sits at Port Coquitlam, B.C. This unit was built in 1999 and would be retired a mere 9 years later; it was then cut up in 2010. Photo credit to Mark Forseille and www.cprdieselroster.com_
 ## PT-Specific Information
 
 General Info | -
@@ -55,6 +55,6 @@ Compressor CFM | 295 (Gardner Denver [WBO](https://github.com/MagnumMacKivler/RL
 Main Reservoir Volume | 33.8 Cubic Feet ⚠
 ---
 ###Notes:
-(1) SD90MAC-H IIs weighed 425,000. The minimum weight is an assumption because of so few purchasing railroads.
+(1) SD90MAC IIs weighed 425,000. The minimum weight is an assumption because of so few purchasing railroads.
 
 ⚠: Not verified or educated guess
