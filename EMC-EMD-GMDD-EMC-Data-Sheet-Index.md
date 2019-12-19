@@ -60,7 +60,7 @@ Special Duty / Standard Duty (SD) Series
 * [SD70](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70)
 * [SD70M](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70)/[SD70I](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70)
 * [SD70MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70MAC)
-* SD80MAC/[SD90MAC-H](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD90MAC)/[SD90-43MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD9043MAC)
+* SD80MAC/[SD90MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD90MAC)/[SD9043MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD9043MAC)
 * SD70M-2/SD70ACe/SD70ACe-T4
 
 Cowl Units  (Incomplete)
