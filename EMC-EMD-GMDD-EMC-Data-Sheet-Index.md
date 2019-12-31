@@ -32,7 +32,7 @@ Carbody Units (Passenger)
 
 Carbody Units (Freight)
 * FT/F2/F3/[F7](https://github.com/MagnumMacKivler/RLCPT2/wiki/F7)/[F9](https://github.com/MagnumMacKivler/RLCPT2/wiki/F9)
-* [F18]((https://github.com/MagnumMacKivler/RLCPT2/wiki/F18)📄/[F20]((https://github.com/MagnumMacKivler/RLCPT2/wiki/F20) 📄
+* [F18](https://github.com/MagnumMacKivler/RLCPT2/wiki/F18)📄/[F20](https://github.com/MagnumMacKivler/RLCPT2/wiki/F20) 📄
 
 General Purpose (GP) Series
 * [GP7](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP7)/[GP9](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP9)/[GP18](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP18)/[GP20](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP20)
