@@ -12,9 +12,9 @@ The F40PH was also introduced during a time when many municipality-run commuter 
 
 ![Grindy boi](https://upload.wikimedia.org/wikipedia/commons/1/13/Speno_International_RMS101_at_CP_Yard_at_Coquitlam%2C_BC_on_September_20%2C_1987_%2822423087108%29.jpg)
 
-_A Speno F40PH, assigned to a rail grinder train, sits in Coquitlam, British Columbia on a September day in 1987. Photo credit Roger Puta_
+_A Speno F40PHM-2, assigned to a rail grinder train, sits in Coquitlam, British Columbia on a September day in 1987. Photo credit Roger Puta_
 
-One final customer category was spearheaded by the Speno railroad maintenance and construction company; they purchased 4 F40PHM-2 (_see Variants below_) locomotives to be used on rail re-profiling trains (called rail grinder trains for the grinding heads used on the machinery to re-round the head of the rail). It is unclear why they chose a passenger locomotive for this task. 
+One final customer category was spearheaded by the Speno railroad maintenance and construction company; they purchased 4 F40PHM-2 (_see **Variants** below_) locomotives to be used on rail re-profiling trains (called rail grinder trains for the grinding heads used on the machinery to re-round the head of the rail). It is unclear why they chose a passenger locomotive for this task. 
 
 ## Variants
 
