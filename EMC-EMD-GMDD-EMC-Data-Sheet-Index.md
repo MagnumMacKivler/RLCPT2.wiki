@@ -44,7 +44,7 @@ General Purpose (GP) Series
 * [GP38-2P](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP38-2)/[GP39-2P](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP39-2P)/[GP40-2P](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP40-2)
 * GP15-1/GP15AC/GP15T
 * [GP49](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP49)/[GP50](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP50)
-* [GP59](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP59)/[GP60](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP60)/GP70 📄
+* [GP59](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP59)/[GP60](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP60)/[GP70](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP70) 📄
 
 Special Duty / Standard Duty (SD) Series
 * [SD7](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD7)/[SD9](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD9)/[SD18](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD18)/[SD24](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD24)
@@ -63,7 +63,7 @@ Special Duty / Standard Duty (SD) Series
 * SD80MAC/[SD90MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD90MAC)/[SD9043MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD9043MAC)
 * SD70M-2/SD70ACe/SD70ACe-T4
 
-Cowl Units  (Incomplete)
+[Cowl](https://github.com/MagnumMacKivler/RLCPT2/wiki/Cowl-Locomotive) Units  (Incomplete)
 * [SDP40F](https://github.com/MagnumMacKivler/RLCPT2/wiki/SDP40F)
 * F40C
 * [F45](https://github.com/MagnumMacKivler/RLCPT2/wiki/F45)
