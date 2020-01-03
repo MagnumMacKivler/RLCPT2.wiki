@@ -2,7 +2,7 @@
 
 _Two SDP45s sit in the failed Southern Pacific Santa Fe merger paint scheme on a April 1986 morning in San Antonio, TX. Photo credit Jay Glenewinkel_
 
-The SDP45 was a passenger version of the SD45 made for railroads that were looking for a cost-effective, steam generator capable locomotive to haul passenger trains at higher speeds than normal freight locomotives. Utilizing an already in-production locomotive, the SDP45 took the SD45's frame, and extended it to accommodate an extended fuel tank and Vapor Clarkson steam generator (which fed off of a water tank welded to the fuel tank, and siphoned diesel for heat). 
+The SDP45 was a passenger version of the [SD45](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD45) made for railroads that were looking for a cost-effective, steam generator capable locomotive to haul passenger trains at higher speeds than normal freight locomotives. Utilizing an already in-production locomotive, the SDP45 took the SD45's frame, and extended it to accommodate an extended fuel tank and Vapor Clarkson steam generator (which fed off of a water tank welded to the fuel tank, and siphoned diesel for heat). 
 
 The SDP45 was built from May of 1967 to August of 1970. While the Southern Pacific and Great Northern bought 10 and 8 locomotives respectively for passenger service, Erie Lackawanna bought 34 of these locomotives specifically for their larger fuel capacity to increase their times between stops (likely for the larger V20 engines.) While some websites do refer to them as SD45Ms, this has not been confirmed by any documents. EL's SDP45s had a fuel-only tank in place of a split diesel/water one, and had concrete in place of the steam generator. 
 
