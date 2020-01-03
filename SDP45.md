@@ -72,6 +72,6 @@ Main Reservoir Volume | 35 Cubic Feet
 
 (1): Only Erie Lackawanna SDP45s were rated for 71 MPH from factory. Others were set up with passenger gearing at the time of their use; SP later converted theirs back to freight gearing of 71 MPH once passenger services ended. 
 
-(2): Later-built SDP45s may have had a simplified transition setup, such as Groups 2, 1 / Shunts 1, 1. ⚠
+(2): Later-built SDP45s may have had a simplified transition setup, such as Groups 2, 1 / Shunts 1, 1
 
 ⚠: Not Verified or Educated Guess
