@@ -8,7 +8,7 @@ The SDP45 was built from May of 1967 to August of 1970. While the Southern Pacif
 
 ![EL SDP45 (SD45M?)](https://imgur.com/9Q5SNua.jpg)
 
-_A former Erie Lackawanna SDP45 shows no sign of any takeover by new it's new owner, Conrail,  in a July 1976 view in Akron, Ohio. Notice how the fuel tank is all one solid piece. Photo credit Railpictures.net user "refarkas"_
+_A former Erie Lackawanna SDP45 shows no sign of any takeover by new it's new owner, Conrail,  in a July 1976 view in Akron, Ohio. Photo credit Railpictures.net user "refarkas"_
 
 One former Northern Pacific SDP45, which then became Burlington Northern 6599, was part of an experiment by Electro-Motive and the BN to work on a 4 axle truck. This locomotive was later returned back to its normal state, and the 4 axle truck were not used on any locomotives afterwards. 
 
