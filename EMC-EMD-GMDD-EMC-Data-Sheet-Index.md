@@ -70,7 +70,7 @@ Cowl Units  (Incomplete)
 * [FP45](https://github.com/MagnumMacKivler/RLCPT2/wiki/FP45)
 * [F40PH](https://github.com/MagnumMacKivler/RLCPT2/wiki/F40PH)/[F40PH-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/F40PH)/[F40PH-2C](https://github.com/MagnumMacKivler/RLCPT2/wiki/F40PH)/[F40PH-2M](https://github.com/MagnumMacKivler/RLCPT2/wiki/F40PH)/[F40PHM-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/F40PH)
 * [SD40-2F](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD40-2F)
-* SD50F/SD60F
+* [SD50F](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD50)/[SD60F](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD60)
 * F59PH/F59PHI
 
 Branchline (BL) Series
