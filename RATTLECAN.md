@@ -80,7 +80,7 @@ Commands | Takes | Description
 `scale` | `x,y` or `x,y,z` | Edit only. Sets the selected object's scale. Providing only one number scales the object based off the current aspect ratio.
 `font` | `font:number` or `font:string` | Edit only. Sets the selected element's font. With Text3D elements, this is 0-3. Text2D elements have many fonts in string form, and more can be manually added.
 `fonts` | `nothing` | Lists the available Text2D fonts.
-`text` | `text:string` | Edit only. Sets the selected object's text. You can insert `|runningnumber|` in the text field to automatically replace text with the current running number (this persists in the scheme).
+`text` | `text:string` | Edit only. Sets the selected object's text. You can insert "|runningnumber|" in the text field to automatically replace text with the current running number (this persists in the scheme).
 `scan` | `nothing` | Scans the base prop and sets the rendered scheme's submaterials and bodygroups.
 `offset` | `offset:number` | Edit only. Offsets an element's editor component (prop) up or down. Number determines amount of offset, in multiples of 12.
 `del,delete` | `nothing` | Edit only. Deletes the selected object.
