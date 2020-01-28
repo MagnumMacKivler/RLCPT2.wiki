@@ -39,7 +39,7 @@ Road Switchers
 * DRS-4-4-1000/DRS-6-4-1000 📄/DRS-6-6-1000 📄
 * DRS-4-4-1500/DRS-6-4-1500/DRS-6-6-1500
 * RS12
-* AS16/AS416/AS616
+* [AS-16](https://github.com/MagnumMacKivler/RLCPT2/wiki/AS-16)/AS-416/AS-616
 
 Transfer Diesels
 * DT-6-6-2000
