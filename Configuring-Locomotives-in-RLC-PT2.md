@@ -199,6 +199,15 @@ This particular manual very helpfully provides the % field shunting for each tra
 
 Note that the transition shunt goes back to 1 (full strength) when the grouping shifts from series-parallel to parallel.
 
+If there are multiple times the transition groups shunt (say the Array looks like (3,3,3,2,2,2,2,1), then a really-REALLY general, best-guess effort would be to guess shunt values would be the following equation=
+
+Shunt number series = ("n"rd array shunt / Number of Arrays)
+
+Ex. If we look at "TransitionGroups = array(2, 2, 2, 2, 2, 2, 1, 1, 1, 1)", then we can say 
+
+(3rd array shunt/ 3 arrays total) = 3/3 = 1  OR (2nd array shunt/ 4 "Series Parallel" arrays total) = 2/4 = .5
+Ergo a general would be (1/6, 2/6, 3/6, 4/6, 5/6, 6/6, 1/4, 2/4, 3/4, 4/4). In decimal form, this would be (0.16, 0.3, 0.5, 0.6, 0.83, 1, 0.25, 0.5 ,0.75 , 1)
+
 ### Dynamic Brakes
 
 `DynamicsMode = 1`
