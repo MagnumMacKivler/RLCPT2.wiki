@@ -29,7 +29,7 @@ Cab Units
 C-Liners (1)
 * CFA-16-4 | CPFA-16-4 📄 (2) | CPA-16-4 🍁 | CPA-16-5 🍁
 * CFA-20-4 | CPA-20-5
-* CFA-24-4 📄 | CPA-24-5
+* CFA-24-4 📄 | [CPA-24-5](https://github.com/MagnumMacKivler/RLCPT2/wiki/CPA-24-5)
 
 Road Switchers
 * H-15-44
