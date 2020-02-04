@@ -14,7 +14,7 @@ Fairbanks Morse, at least in the engine manufacturing form, is still around toda
 
 FM Locomotive designations introduce some problems - the designations are based off the specifications, and thus don't usually have known unique model numbers. Even worse, FM didn't follow perfect stepped generations - they might build a locomotive following older conventions. This practice resulted in FM having something like 29 locomotives, all with conflicting names, in 5 distinct groups. The list below will attempt to categorize them in some rational matter, and may not be entirely accurate.
 
-Left to add: Dates for the generations, early gasoline motor cars, CLC diesel-hydraulics and other unique locomotives from CLC
+Left to add: Dates for the generations, descriptions for the generations, early gasoline motor cars, CLC diesel-hydraulics and other unique locomotives from CLC, redo some of the data sheets to match the generation
 
 📄 Denotes a "paper" engine: something that was designed and catalogued, but never built.
 
@@ -73,7 +73,7 @@ Left to add: Dates for the generations, early gasoline motor cars, CLC diesel-hy
 #### Road-Switchers
 * H16-44
 * H16-66
-* [H24-66](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-34-66) [Specification 500]
+* [H24-66](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-24-66) [Specification 500]
 #### Slugs
 * H66 📄 [H24-66 Slug] (? may have been official)
 #### Exports (Unknown proper designations)
