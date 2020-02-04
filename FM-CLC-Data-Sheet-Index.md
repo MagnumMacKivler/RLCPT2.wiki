@@ -84,7 +84,7 @@ Left to add: Dates for the generations, descriptions for the generations, early 
 #### Talgo
 * P12-42
 #### Road-Switchers
-* [H34-66 📄](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-34-66)
+* [H34-66 🛠 📄](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-34-66)
 
 ## Notes
 
