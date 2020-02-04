@@ -35,12 +35,14 @@ also consider just crying and just have a giant list of locomotives going H12-44
 ### 1st Gen - Reymond Lowey Gets His Paychecks
 Its almost hard to describe this as a "generation". These were just very early FM designs, starting with the H10-44 and the Erie-Built in 1945. They went on to produce the H15-44 and H20-44 starting in 1947.
 #### Switchers
+* H8-44 📄
 * H10-44
 #### Cab-Units
 * Erie-Built
 #### Road-Switchers
 * H15-44
 * H20-44
+###### Note: Some advertising literature suggests that an 800hp switcher did exist, although I don't know when it was offered.
 -----
 ### Consolidated Line (C-Liners) - FM you did it too late, morons, this is why you don't strike for 9 months
 Consolidated Line locomotives were a group of _very_ standardized cab units, designed for both passenger and freight service. They started production in early 1950. You could purchase C-Liners all the way up to about 1953-54 or so, when the Train Masters came out. American railroads never even purchased one beyond 1952. If you were looking for high horsepower from FM before 1953 or so, you would get a C-Liner.
@@ -55,8 +57,10 @@ Consolidated Line locomotives were a group of _very_ standardized cab units, des
 ### 2nd Gen - Give me The Swoop
 Beginning with the Consolidated Line and the new H12-44, this "generation" featured the introduction of slightly higher horsepower road-switchers, along with 6 axle units. Cosmetically, these were still _very_ Reymond Lowey. Pretty much all of these locomotives had their introduction in 1950, except for the H20-44. The H20-44 started production in 1947, and this version is effectively just a cheaper, more standardized version of it.
 #### Switchers
+* H8-44 📄
 * H10-44
 * [H12-44](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-12-44) 
+###### Note: Some advertising literature suggests that an 800hp switcher did exist, although I don't know when it was offered.
 ###### Note: Very early H12-44s were just uprated H10-44s, so the H10 and H12 are effectively the same early in this generation
 #### Road-Switchers
 * H16-44
