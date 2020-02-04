@@ -12,7 +12,7 @@ Fairbanks Morse, at least in the engine manufacturing form, is still around toda
 
 -----
 
-FM Locomotive designations introduce some problems - the designations are based off the features, and thus don't usually have known unique model numbers. Even worse, FM didn't follow perfect stepped generations - they might build a locomotive following older conventions. This practice resulted in FM having something like around 30 locomotives, all with conflicting names, in around 5 distinct groups. The list below will attempt to categorize them in some rational matter, and may not be entirely accurate.
+FM Locomotive designations introduce some problems - the designations are based off the features. They don't usually have known unique model numbers. Even worse, FM didn't follow perfect stepped generations - they might build a locomotive following older conventions. This practice resulted in FM having something like 30 locomotives, all with conflicting names, in around 5 distinct groups. The list below will attempt to categorize them in some rational matter, and may not be entirely accurate.
 
 Left to add: Dates for the generations, descriptions for the generations, early gasoline motor cars, CLC diesel-hydraulics and other unique locomotives from CLC, redo some of the data sheets to match the generation
 
@@ -32,6 +32,7 @@ Left to add: Dates for the generations, descriptions for the generations, early 
 * OP800 ⚙️
 -----
 ### 1st Gen - Reymond Lowey Gets His Paychecks
+Its almost hard to describe this as a "generation". These were just very early FM designs, starting with the H10-44 and the Erie-Built in 1945. They went on to produce the H15-44 and H20-44 starting in 1947.
 #### Switchers
 * H10-44
 #### Cab-Units
@@ -40,15 +41,21 @@ Left to add: Dates for the generations, descriptions for the generations, early 
 * H15-44
 * H20-44
 -----
-### Consolidated Line (C-Liners) (1) - FM you did it too late, morons
-* CFA-16-4 | CPFA-16-4 📄 (2) | CPA-16-4 🍁 | CPA-16-5 🍁
-* CFA-20-4 | CPA-20-5
-* CFA-24-4 📄 | [CPA-24-5](https://github.com/MagnumMacKivler/RLCPT2/wiki/CPA-24-5)
+### Consolidated Line (C-Liners) - FM you did it too late, morons, this is why you don't strike for 9 months
+Consolidated Line locomotives were a group of _very_ standardized cab units, designed for both passenger and freight service. They started production in early 1950. You could purchase C-Liners all the way up to about 1953-54 or so, when the Train Masters came out. American railroads never even purchased one beyond 1952. These units should basically be considered separate from the hood units. If you were looking for high horsepower from FM before 1953, you would get a C-Liner.
+#### Units
+* CFA16-4 | CPFA16-4 📄 | CPA16-4 🍁 | CPA16-5 🍁
+* CFA20-4 | CPA20-5
+* CFA24-4 📄 | [CPA24-5](https://github.com/MagnumMacKivler/RLCPT2/wiki/CPA-24-5)
+###### Note: C-Liners could be ordered both in Passenger or Freight variants (CPA vs CFA), the main differences being the truck used on the rear bolster, gearing, and a steam generator. Of course, in reality, both of these variants might not have been ordered and only one of them may have ever existed, even though a railroad could've bought a passenger/freight variant. C-Liners could also be ordered in CFB/CPB variants, AKA B units.
+###### On the CPFA16-4: Unknown if it really had this designation, or if it was the same unit as the CPA-16-4 that CLC manufactured. However, it is known that FM offered a combined passenger/freight unit in the 1600 horsepower range.
 -----
-### 2nd Gen - Give me The Swoop Standard
+### 2nd Gen - Give me The Swoop
+Beginning with the Consolidated Line and the new H12-44, this "generation" featured the introduction of slightly higher horsepower road-switchers, along with 6 axle units. Cosmetically, these were still _very_ Reymond Lowey. Pretty much all of these locomotives had their introduction in 1950, except for the H20-44. The H20-44 started production in 1947, and this version is effectively just a cheaper, more standardized version of it.
 #### Switchers
 * H10-44
-* [H12-44](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-12-44)
+* [H12-44](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-12-44) 
+###### Note: Very early H12-44s were just uprated H10-44s, so the H10 and H12 are effectively the same early in this generation
 #### Road-Switchers
 * H16-44
 * H16-64 📄 (? absolutely belongs here, but did they offer it in other generations?)
@@ -57,17 +64,21 @@ Left to add: Dates for the generations, descriptions for the generations, early 
 * H20-66 📄 (? absolutely belongs here, but did they offer it in other generations?)
 -----
 ### 3rd Gen - GET OUT REYMOND LOWEY (but not entirely) a.k.a the most blursed generation
+As is tradition with FM, its hard to actually describe this as a generation. This, lets say "time period", came right before the Train Master, and it shows. FM was clearly planning a big change, and didn't put much effort into standardizing the current line of locomotives. The only major changes done here are removing Reymond Lowey elements, and the introduction of many H12-44 variants. Thus, these units are pretty haphazardly spread around date-wise. You could say these locomotives are what you got if you purchased an FM _right before_ the Train Master locomotives came out.
 #### Switchers
-* H12-44 (very delayed?)
+* H12-44
 * H12-44TS
 * H12-64 🍁
 #### Road-Switchers
 * H12-44 🍁 (? believe this belongs in this generation)
 * H16-44
-* H16-66 (? very minor changes)
-* H20-44 (? need to make a phase list)
+* H16-66
+* H20-44
+###### Note: It's difficult to say for the H16-66 and H20-44 whether or not they should count as being part of this generation. They both had very minor changes. They were actually sold during this generation's time period, so who knows.
+###### Note: The H12-44s in this generation actually came out AFTER the Train Master generation, but isn't styled after the Train Master. Later on, however, the H12-44 actually _DID_ get a new design seemingly based off the Train Master, and used Train Master components.
 -----
 ### Train Master - Where Everything starts making Sense
+Starting out, this generation was effectively just the H24-66 in 1953. If you wanted a road-switcher from FM, you got a Train Master. However, as time progressed, railroad's were interested in purchasing lower HP Train Master designs, and FM obliged with effectively smaller, bastardized H24-66s. You can somewhat argue in this case that the H16-44 and H16-66 were not true successors, as they were custom ordered. Also, this is the generation where you could finally purchase GE equipment for your locomotives. A bizarre case of this was very late 1954 CLC C-Liners coming with GE equipment, even though the Train Master was already out. Beyond a certain point, all you could get is GE gear, as Westinghouse left the locomotive business.
 #### Switchers
 * H12-44 [Specification 101]
 #### Road-Switchers
@@ -81,13 +92,10 @@ Left to add: Dates for the generations, descriptions for the generations, early 
 * H8-66/64/44 📄
 -----
 ### WHAT FUG FM - Nevermind
+It's not really accurate to call this a "generation". Even during the release of the P12-42, FM was still selling/offering the previous locomotives. These designs were just very late - late 50s, if not potentially early 60s for the H34-66.
 #### Talgo
 * P12-42
 #### Road-Switchers
 * [H34-66 🛠 📄](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-34-66)
 
 ## Notes
-
-(1): C-Liners could be ordered both in Passenger or Freight variants (CPA vs CFA), the main differences being the truck used on the rear bolster, gearing, and a steam generator. Of course, in reality, both of these variants might not have been ordered and only one of them may have ever existed, even though a railroad could've bought a passenger/freight variant. C-Liners could also be ordered in CFB/CPB variants, AKA B units, although for the purposes of PT configurations this doesn't matter much.
-
-(2): Unknown if it had this designation, or if it was the same unit as the CPA-16-4 that CLC manufactured. However, it is known that FM offered a combined passenger/freight unit in the 1600 horsepower range.
