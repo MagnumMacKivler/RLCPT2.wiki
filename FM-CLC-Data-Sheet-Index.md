@@ -42,12 +42,13 @@ Its almost hard to describe this as a "generation". These were just very early F
 * H20-44
 -----
 ### Consolidated Line (C-Liners) - FM you did it too late, morons, this is why you don't strike for 9 months
-Consolidated Line locomotives were a group of _very_ standardized cab units, designed for both passenger and freight service. They started production in early 1950. You could purchase C-Liners all the way up to about 1953-54 or so, when the Train Masters came out. American railroads never even purchased one beyond 1952. These units should basically be considered separate from the hood units. If you were looking for high horsepower from FM before 1953, you would get a C-Liner.
+Consolidated Line locomotives were a group of _very_ standardized cab units, designed for both passenger and freight service. They started production in early 1950. You could purchase C-Liners all the way up to about 1953-54 or so, when the Train Masters came out. American railroads never even purchased one beyond 1952. If you were looking for high horsepower from FM before 1953 or so, you would get a C-Liner.
 #### Units
 * CFA16-4 | CPFA16-4 📄 | CPA16-4 🍁 | CPA16-5 🍁
 * CFA20-4 | CPA20-5
 * CFA24-4 📄 | [CPA24-5](https://github.com/MagnumMacKivler/RLCPT2/wiki/CPA-24-5)
-###### Note: C-Liners could be ordered both in Passenger or Freight variants (CPA vs CFA), the main differences being the truck used on the rear bolster, gearing, and a steam generator. Of course, in reality, both of these variants might not have been ordered and only one of them may have ever existed, even though a railroad could've bought a passenger/freight variant. C-Liners could also be ordered in CFB/CPB variants, AKA B units.
+###### Note: C-Liners could be ordered both in Passenger or Freight variants (CPA vs CFA), the main differences being the truck used on the rear bolster, gearing, and a steam generator. Of course, in reality, both of these variants might not have been ordered and only one of them may have ever existed, even though a railroad theoretically could've bought either variant. 
+###### Note: C-Liners could also be ordered in CFB/CPB variants, AKA B units. They would come with all the same options either way.
 ###### On the CPFA16-4: Unknown if it really had this designation, or if it was the same unit as the CPA-16-4 that CLC manufactured. However, it is known that FM offered a combined passenger/freight unit in the 1600 horsepower range.
 -----
 ### 2nd Gen - Give me The Swoop
@@ -92,7 +93,7 @@ Starting out, this generation was effectively just the H24-66 in 1953. If you wa
 * H8-66/64/44 📄
 -----
 ### WHAT FUG FM - Nevermind
-It's not really accurate to call this a "generation". Even during the release of the P12-42, FM was still selling/offering the previous locomotives. These designs were just very late - late 50s, if not potentially early 60s for the H34-66.
+It's not really accurate to call this a "generation". Even during the pitiful production of the P12-42, FM was still selling/offering the previous locomotive designs. These new designs were just very late - late 50s, if not potentially early 60s for the H34-66.
 #### Talgo
 * P12-42
 #### Road-Switchers
