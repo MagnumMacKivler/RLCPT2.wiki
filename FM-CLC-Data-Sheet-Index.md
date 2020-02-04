@@ -98,6 +98,6 @@ It's not really accurate to call this a "generation". Even during the pitiful pr
 #### Talgo
 * P12-42
 #### i̴͉̺̖̳͇͊̈́͗̌̇̏͠ṱ̶̟̪̪͚̮͊̅͒͂s̸̱̟̯͕̱̦̹͔̠̳̙̜͙̣̈́ ̵͉̞̼͇̦̓͊͂͋̉̉́̓̀̋̀̍͘ͅH̷̖̮̗͖̩͙̳͍̓́͒̅̎́͑̃̋̄̊̀͋͗̕E̵̤̝͓͙̩̩̥̙̞̜̋̓͜R̶̛̠̭̲̱͈̝̞̊̍͜͜͝E̵̘̻̭̭̠̍͜ͅ
-* [H34-66 🛠 📄](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-34-66)
+* [Ḧ̸͈3̵̖̏4̶̖̽-̴̡̆6̷͔̏6̶̟̃ 🛠 📄](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-34-66)
 
 ## Notes
