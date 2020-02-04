@@ -1,6 +1,6 @@
 ![Monk where's the Train Master?](https://www.american-rails.com/images/FM_Logo.jpg)
 
-Fairbanks-Morse Locomotives came from an interesting place - not from Steam, but from maritime diesel engines. Sporting the unusual opposed piston engine design and ~~Westinghouse electr~~- GE electronics, FM locomotives had an incredible amount of power, great lugging capacity, and had room to grow. They were arguably ahead of the curve in the 1940s/1950s.
+Fairbanks-Morse Locomotives came from an interesting place - not from Steam, but from maritime diesel engines. Sporting the unusual opposed piston engine design and ~~in-house electron~~- ~~Westinghouse electr~~- GE electronics, FM locomotives had an incredible amount of power, great lugging capacity, and had room to grow. They were arguably ahead of the curve in the 1940s/1950s.
 
 It does say something that just the pure existence of the 2000hp Erie Built (**IN 1945!!!!**) ~~rekted Baldwin~~ caused Westinghouse to freakout (as the Erie Built used GE gear and had a ton of horsepower for the time), which caused them to begin a hostile takeover of Baldwin, and seriously, what the hell Baldwin? Why did you **_HURT MY LIMA_** Why did you cancel your actually good engine? You know you had a chance of doing insanely well, right? Stupid Westinghouse good thing my Virginian order got GE gear because you suck. You didn't need to do that to Lima, okay? God damn it ~~baldwin man~~ westinghouse you mor-
 
