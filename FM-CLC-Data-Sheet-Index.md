@@ -38,11 +38,12 @@ Its almost hard to describe this as a "generation". These were just very early F
 * H8-44 📄
 * H10-44
 #### Cab-Units
-* Erie-Built
+* Erie-Built [Specification ALT100.3]
 #### Road-Switchers
 * H15-44
 * H20-44
 ###### Note: Some advertising literature suggests that an 800hp switcher did exist, although I don't know when it was offered.
+###### Note: Erie Built specification may be only for the Milwaukee Road locomotives.
 -----
 ### Consolidated Line (C-Liners) - FM you did it too late, morons, this is why you don't strike for 9 months
 Consolidated Line locomotives were a group of _very_ standardized cab units, designed for both passenger and freight service. They started production in early 1950. You could purchase C-Liners all the way up to about 1953-54 or so, when the Train Masters came out. American railroads never even purchased one beyond 1952. If you were looking for high horsepower from FM before 1953 or so, you would get a C-Liner.
@@ -60,14 +61,14 @@ Beginning with the Consolidated Line and the new H12-44, this "generation" featu
 * H8-44 📄
 * H10-44
 * [H12-44](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-12-44) 
-###### Note: Some advertising literature suggests that an 800hp switcher did exist, although I don't know when it was offered.
-###### Note: Very early H12-44s were just uprated H10-44s, so the H10 and H12 are effectively the same early in this generation
 #### Road-Switchers
 * H16-44
 * H16-64 📄 (? absolutely belongs here, but did they offer it in other generations?)
 * H16-66
 * H20-44
 * H20-66 📄 (? absolutely belongs here, but did they offer it in other generations?)
+###### Note: Some advertising literature suggests that an 800hp switcher did exist, although I don't know when it was offered.
+###### Note: Very early H12-44s were just uprated H10-44s, so the H10 and H12 are effectively the same early in this generation
 -----
 ### 3rd Gen - GET OUT REYMOND LOWEY (but not entirely) a.k.a the most blursed generation
 As is tradition with FM, its hard to actually describe this as a generation. This, lets say "time period", came right before the Train Master, and it shows. FM was clearly planning a big change, and didn't put much effort into standardizing the current line of locomotives. The only major changes done here are removing Reymond Lowey elements, and the introduction of many H12-44 variants. Thus, these units are pretty haphazardly spread around date-wise. You could say these locomotives are what you got if you purchased an FM _right before_ the Train Master locomotives came out.
