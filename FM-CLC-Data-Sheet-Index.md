@@ -12,9 +12,9 @@ Fairbanks Morse, at least in the engine manufacturing form, is still around toda
 
 -----
 
-FM Locomotive designations introduce some problems - the designations are based off the specifications, and thus don't have known unique model numbers. Even worse, FM didn't follow perfect stepped generations - they might build a locomotive following older conventions. This practice resulted in FM having something like 29 locomotives, all with conflicting names, in 5 distinct groups. The list below will attempt to categorize them in some rational matter, and may not be entirely accurate.
+FM Locomotive designations introduce some problems - the designations are based off the specifications, and thus don't usually have known unique model numbers. Even worse, FM didn't follow perfect stepped generations - they might build a locomotive following older conventions. This practice resulted in FM having something like 29 locomotives, all with conflicting names, in 5 distinct groups. The list below will attempt to categorize them in some rational matter, and may not be entirely accurate.
 
-Left to add: Early gasoline motor cars, CLC diesel-hydraulics, FM paper export units
+Left to add: Early gasoline motor cars, CLC diesel-hydraulics and other unique locomotives from them
 
 📄 Denotes a "paper" engine: something that was designed and catalogued, but never built.
 
@@ -33,55 +33,58 @@ Left to add: Early gasoline motor cars, CLC diesel-hydraulics, FM paper export u
 -----
 ### 1st Gen - Reymond Lowey Gets His Paychecks
 #### Switchers
-* H-10-44
+* H10-44
 #### Cab-Units
 * Erie-Built
 #### Road-Switchers
-* H-15-44
-* H-20-44
+* H15-44
+* H20-44
 -----
-### Consolidated Line (C-Liners) (1)
+### Consolidated Line (C-Liners) (1) - FM you did it too late, morons
 * CFA-16-4 | CPFA-16-4 📄 (2) | CPA-16-4 🍁 | CPA-16-5 🍁
 * CFA-20-4 | CPA-20-5
 * CFA-24-4 📄 | [CPA-24-5](https://github.com/MagnumMacKivler/RLCPT2/wiki/CPA-24-5)
 -----
 ### 2nd Gen - Give me The Swoop Standard
 #### Switchers
-* H-10-44
-* [H-12-44](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-12-44)
+* H10-44
+* [H12-44](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-12-44)
 #### Road-Switchers
-* H-16-44
-* H-16-64 📄 (? absolutely belongs here, but did they offer it in other generations?)
-* H-16-66
-* H-20-44
-* H-20-66 📄 (? absolutely belongs here, but did they offer it in other generations?)
+* H16-44
+* H16-64 📄 (? absolutely belongs here, but did they offer it in other generations?)
+* H16-66
+* H20-44
+* H20-66 📄 (? absolutely belongs here, but did they offer it in other generations?)
 -----
 ### 3rd Gen - GET OUT REYMOND LOWEY (but not entirely) a.k.a the most blursed generation
 #### Switchers
-* H-12-44 (very delayed?)
-* H-12-44TS
-* H-12-64 🍁
+* H12-44 (very delayed?)
+* H12-44TS
+* H12-64 🍁
 #### Road-Switchers
-* H-12-44 🍁 (? believe this belongs in this generation)
-* H-16-44
-* H-16-66 (? very minor changes)
-* H-20-44 (? need to make a phase list)
+* H12-44 🍁 (? believe this belongs in this generation)
+* H16-44
+* H16-66 (? very minor changes)
+* H20-44 (? need to make a phase list)
 -----
 ### Train Master - Where Everything starts making Sense
 #### Switchers
-* H-12-44
+* H12-44 [Specification 101]
 #### Road-Switchers
-* H-16-44
-* H-16-66
-* [H-24-66](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-34-66)
+* H16-44
+* H16-66
+* [H24-66](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-34-66) [Specification 500]
 #### Slugs
-* H-66 📄 [H-24-66 Slug] (? may have been official)
+* H66 📄 [H24-66 Slug] (? may have been official)
+#### Exports (Unknown proper designations)
+* H6-66/64/44 📄
+* H8-66/64/44 📄
 -----
 ### WHAT FUG FM - Nevermind
 #### Talgo
-* P-12-42
+* P12-42
 #### Road-Switchers
-* [H-34-66 📄](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-34-66)
+* [H34-66 📄](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-34-66)
 
 ## Notes
 
