@@ -38,12 +38,12 @@ Its almost hard to describe this as a "generation". These were just very early F
 * H8-44 📄
 * H10-44
 #### Cab-Units
-* Erie-Built [Specification ALT100.3]
+* Erie-Built [Specification ALT100.3] ⚙️
 #### Road-Switchers
 * H15-44
 * H20-44
 ###### Note: Some advertising literature suggests that an 800hp switcher did exist, although I don't know when it was offered.
-###### Note: Erie Built specification may be only for the Milwaukee Road locomotives.
+###### Note: Erie Built specification may be only for the Milwaukee Road locomotives. Also, saying that it was built either by FM or General Electric isn't exactly correct. It's pretty much entirely FM designed, but manufactured by GE at Erie.
 -----
 ### Consolidated Line (C-Liners) - FM you did it too late, morons, this is why you don't strike for 9 months
 Consolidated Line locomotives were a group of _very_ standardized cab units, designed for both passenger and freight service. They started production in early 1950. You could purchase C-Liners all the way up to about 1953-54 or so, when the Train Masters came out. American railroads never even purchased one beyond 1952. If you were looking for high horsepower from FM before 1953 or so, you would get a C-Liner.
