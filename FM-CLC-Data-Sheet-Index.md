@@ -91,7 +91,7 @@ Starting out, this generation was effectively just the H24-66 in 1953. If you wa
 #### Road-Switchers
 * H16-44
 * H16-66
-* [H24-66](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-24-66) [Specification 500]
+* [H24-66](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-24-66) [Specification 500, 501, 550]
 #### Slugs (Unknown proper designations)
 * H66 📄 [H24-66 Slug] (? may have been official)
 #### Exports (Unknown proper designations)
