@@ -110,12 +110,18 @@ It's not really accurate to call this a "generation". Even during the pitiful pr
 * [Ḧ̸͈3̵̖̏4̶̖̽-̴̡̆6̷͔̏6̶̟̃ 🛠 📄](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-34-66)
 
 -----
-### Other stuff, with CLC - fairbanks m'orse didn't know how to do 1 thing so they did _all the things_
+### Other stuff, and CLC - fairbanks m'orse didn't know how to do 1 thing so they did _all the things_
 #### Motor Cars [FM]
 * No. 16
 * Model 40-B | No. 40B
 * Model 53
 * Model 101
 * Model 757
+#### Itty Bitty Switchers [CLC]
+* 25DE26 [Whitcomb]
+* 30T [unknown]
+* 50T [Whitcomb]
+* 40-H4-A1 [Home-grown design]
+* H44A1 | H44A3 (?) | DT-2 [Home-grown design]
 
 ## Notes
