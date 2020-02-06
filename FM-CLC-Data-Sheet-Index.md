@@ -44,8 +44,6 @@ Locomotives that technically existed on paper - but don't have any semi-concrete
 #### Road-Switchers
 * H16-64 📄
 * H20-66 📄 `[end cab]`
-#### Slugs
-* H66 📄 `[H24-66 slug]`
 #### Train Master styled small export units (75/hp per cylinder)
 * H6-66/64/44 📄
 * H8-66/64/44 📄
@@ -80,6 +78,8 @@ If there is a question mark with the date, it means I'm not sure about it, or ha
 * H20-44 `[?] [Optimized]`
 ###### .
 * H24-66 "Train Master" `[1953] [Specification 500, 501, 550]`
+#### Slugs
+* H66 📄 `[H24-66 slug]`
 -----
 ### Consolidated Line (C-Liners) - FM you did it too late, morons, this is why you don't strike for 9 months
 Consolidated Line locomotives were a group of _very_ standardized cab units, designed for both passenger and freight service. They started production in early 1950. You could purchase C-Liners all the way up to about 1953-54 or so, when the Train Masters came out. American railroads never even purchased one beyond 1952. If you were looking for high horsepower from FM before 1953 or so, you would get a C-Liner.
