@@ -75,9 +75,9 @@ As is tradition with FM, its hard to actually describe this as a generation. Thi
 #### Switchers
 * H12-44
 * H12-44TS
-* H12-64 🍁
 #### Road-Switchers
 * H12-44 🍁 (? believe this belongs in this generation)
+* H12-64 🍁
 * H16-44
 * H16-66
 * H20-44
