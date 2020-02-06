@@ -31,7 +31,7 @@ Left to add:
 * RDG 97 ⚙️
 #### Cab Units
 * OP800 ⚙️
-* Erie-Built [Specification ALT100.3] ⚙️
+* Erie-Built ⚙️ `[1944] [Specification ALT100.3]`
 
 ###### Note: Erie Built specification may be only for the Milwaukee Road locomotives. Also, saying that it was built either by FM or General Electric isn't exactly correct. It's pretty much entirely FM designed, but manufactured by GE at Erie.
 -----
@@ -45,7 +45,7 @@ Locomotives that technically existed on paper - but don't have any semi-concrete
 * H16-64 📄
 * H20-66 📄 `[end cab]`
 #### Slugs
-H66 📄 `[H24-66 slug, may have been unofficial]`
+* H66 📄 `[H24-66 slug, may have been unofficial]`
 #### Train Master styled small export units (75/hp per cylinder)
 * H6-66/64/44 📄
 * H8-66/64/44 📄
