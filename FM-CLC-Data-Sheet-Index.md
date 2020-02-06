@@ -66,7 +66,7 @@ If there is a question mark with the date, it means I'm not sure about it, or ha
 * H12-44 `[1956] [Train Master Variant] [Specification 101]`
 #### Road-Switchers
 * H12-44 🍁 `[?] [Optimized H12-44 variant]`
-* H12-64 🍁 `[?]`
+* H12-64 🍁 `[1955]`
 ###### .
 * H15-44 `[1947]`
 * H16-44 `[1950] [First Gen]`
