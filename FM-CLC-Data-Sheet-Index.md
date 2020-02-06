@@ -45,7 +45,7 @@ Locomotives that technically existed on paper - but don't have any semi-concrete
 * H16-64 📄
 * H20-66 📄 `[end cab]`
 #### Slugs
-* H66 📄 `[H24-66 slug, may have been unofficial]`
+* H66 📄 `[H24-66 slug]`
 #### Train Master styled small export units (75/hp per cylinder)
 * H6-66/64/44 📄
 * H8-66/64/44 📄
