@@ -14,8 +14,12 @@ Fairbanks Morse, at least in the engine manufacturing form, is still around toda
 
 FM Locomotive designations introduce some problems - because they're based off of the locomotive features, they can conflict. They don't usually have known unique model numbers either. Even worse, FM didn't follow perfect stepped generations - they might build a locomotive following an older design! These facts resulted in FM having something like 30 locomotives, all with conflicting names, in around 5 distinct groups. The list below will attempt to categorize them in some rational matter, and may not be entirely perfect.
 
-Left to add: early gasoline motor cars, CLC diesel-hydraulics and other unique locomotives from CLC, redo some of the data sheets to match the generation
-also consider just crying and just have a giant list of locomotives going H12-44 [First Variant], H12-44, [Second Variant], etc
+Left to add:
+* Early Motor Cars
+* CLC Diesel-hydraulics
+* Potentially remove the generations and just make a sorted-by-date list of locomotives
+* Put the eraless paper locomotives in their own category
+* Redo data sheets
 
 📄 Denotes a "paper" engine: something that was designed and catalogued, but never built.
 
