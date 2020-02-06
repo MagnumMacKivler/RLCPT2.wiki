@@ -113,7 +113,7 @@ It's not really accurate to call this a "generation". Even during the pitiful pr
 ### Other stuff, with CLC - fairbanks m'orse didn't know how to do 1 thing so they did _all the things_
 #### Motor Cars [FM]
 * No. 16
-* Model 40-B
+* Model 40-B | No. 40B
 * Model 53
 * Model 101
 * Model 757
