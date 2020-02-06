@@ -94,7 +94,7 @@ Consolidated Line locomotives were a group of _very_ standardized cab units, des
 ### WHAT FUG FM - Nevermind
 Wacky stuff that FM had at the very end.
 #### Passenger
-* P12-42 "Speed Merchant"
+* P12-42 "Speed Merchant" `[1957]`
 * Train Master styled passenger unit 📄 `[late 50s, complete unknown at this time]`
 #### i̴͉̺̖̳͇͊̈́͗̌̇̏͠ṱ̶̟̪̪͚̮͊̅͒͂s̸̱̟̯͕̱̦̹͔̠̳̙̜͙̣̈́ ̵͉̞̼͇̦̓͊͂͋̉̉́̓̀̋̀̍͘ͅH̷̖̮̗͖̩͙̳͍̓́͒̅̎́͑̃̋̄̊̀͋͗̕E̵̤̝͓͙̩̩̥̙̞̜̋̓͜R̶̛̠̭̲̱͈̝̞̊̍͜͜͝E̵̘̻̭̭̠̍͜ͅ
 * [Ḧ̸͈3̵̖̏4̶̖̽-̴̡̆6̷͔̏6̶̟̃ 🛠 📄](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-34-66)
