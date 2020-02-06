@@ -48,12 +48,12 @@ Its almost hard to describe this as a "generation". These were just very early F
 ### Consolidated Line (C-Liners) - FM you did it too late, morons, this is why you don't strike for 9 months
 Consolidated Line locomotives were a group of _very_ standardized cab units, designed for both passenger and freight service. They started production in early 1950. You could purchase C-Liners all the way up to about 1953-54 or so, when the Train Masters came out. American railroads never even purchased one beyond 1952. If you were looking for high horsepower from FM before 1953 or so, you would get a C-Liner.
 #### Units
-* CFA16-4 | CPFA16-4 📄 | CPA16-4 🍁 | CPA16-5 🍁
+* CFA16-4 | CPA16-4 🍁 | CPA16-5 🍁
 * CFA20-4 | CPA20-5
 * CFA24-4 📄 | [CPA24-5](https://github.com/MagnumMacKivler/RLCPT2/wiki/CPA-24-5)
 ###### Note: C-Liners could be ordered both in Passenger or Freight variants (CPA vs CFA), the main differences being the truck used on the rear bolster, gearing, and a steam generator. Of course, in reality, both of these variants might not have been ordered and only one of them may have ever existed, even though a railroad theoretically could've bought either variant. 
 ###### Note: C-Liners could also be ordered in CFB/CPB variants, AKA B units. They would come with all the same options either way.
-###### On the CPFA16-4: Unknown if it really had this designation, or if it was the same unit as the CPA-16-4 that CLC manufactured. However, it is known that FM offered a combined passenger/freight unit in the 1600 horsepower range.
+###### Note: The passenger 1600hp locomotives could be ordered in either -4 or -5 variants. The difference between the two was most likely steam generator size, and definitely feedwater tank capacity.
 -----
 ### 2nd Gen - Give me The Swoop
 Beginning with the Consolidated Line and the new H12-44, this "generation" featured the introduction of slightly higher horsepower road-switchers, along with 6 axle units. Cosmetically, these were still _very_ Reymond Lowey. Pretty much all of these locomotives had their introduction in 1950, except for the H20-44. The H20-44 started production in 1947, and this version is effectively just a cheaper, more standardized version of it.
