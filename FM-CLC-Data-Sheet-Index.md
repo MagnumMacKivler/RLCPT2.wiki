@@ -12,13 +12,9 @@ Fairbanks Morse, at least in the engine manufacturing form, is still around toda
 
 -----
 
-FM Locomotive designations introduce some problems - because they're based off of the locomotive features, they can conflict. They don't usually have known unique model numbers either. Even worse, FM didn't follow perfect stepped generations - they might build a locomotive following an older design! These facts resulted in FM having something like 30 locomotives, all with conflicting names, in around 5 distinct groups. The list below will attempt to categorize them in some rational matter, and may not be entirely perfect.
+FM Locomotive designations introduce some problems - because they're based off of the locomotive features, they can conflict. They don't usually have known unique model numbers either. Even worse, FM didn't follow perfect stepped generations - they might build a locomotive following an older design! These facts resulted in FM having something like 30 locomotives, all with conflicting names, in around maybe 5 kinda distinct groups. The list below will attempt to categorize them in some rational matter, and may not be entirely perfect. I also tried to make it readable, but the repeating series of identical designations can make it difficult.
 
 Left to add:
-* Early Motor Cars
-* CLC Diesel-hydraulics
-* Potentially remove the generations and just make a sorted-by-date list of locomotives
-* Put the eraless paper locomotives in their own category
 * Redo data sheets
 
 📄 Denotes a "paper" engine: something that was designed and catalogued, but never built.
@@ -35,19 +31,55 @@ Left to add:
 * RDG 97 ⚙️
 #### Cab Units
 * OP800 ⚙️
+* Erie-Built [Specification ALT100.3] ⚙️
+
+###### Note: Erie Built specification may be only for the Milwaukee Road locomotives. Also, saying that it was built either by FM or General Electric isn't exactly correct. It's pretty much entirely FM designed, but manufactured by GE at Erie.
 -----
-### 1st Gen - Reymond Lowey Gets His Paychecks
-Its almost hard to describe this as a "generation". These were just very early FM designs, starting with the H10-44 and the Erie-Built in 1945. They went on to produce the H15-44 and H20-44 starting in 1947.
+### Eraless Paper Locomotives - oh, so cursed
+Locomotives that technically existed on paper - but don't have any semi-concrete dates attached. Do keep in mind that locomotives from FM are basically custom-ordered - if you wanted an FM variant of the H12-64, you could get one. However, the ones listed here are ones that are either:
+1. described in official literature (brochures, manuals)
+2. likely to have existed based off found evidence
 #### Switchers
 * H8-44 📄
-* H10-44
-#### Cab-Units
-* Erie-Built [Specification ALT100.3] ⚙️
 #### Road-Switchers
-* H15-44
-* H20-44
-###### Note: Some advertising literature suggests that an 800hp switcher did exist, although I don't know when it was offered.
-###### Note: Erie Built specification may be only for the Milwaukee Road locomotives. Also, saying that it was built either by FM or General Electric isn't exactly correct. It's pretty much entirely FM designed, but manufactured by GE at Erie.
+* H16-64 📄
+* H20-66 📄 `[end cab]`
+#### Slugs
+H66 📄 `[H24-66 slug, may have been unofficial]`
+#### Train Master styled small export units (75/hp per cylinder)
+* H6-66/64/44 📄
+* H8-66/64/44 📄
+-----
+### Primary Production Era Hood Units - oh god why is there so many
+Locomotives that were: 
+1. made between the mid 40s - mid 50s or so
+2. H units (hood)
+3. Actually produced, or have concrete dates for the paper locomotives
+If there is a question mark with the date, it means I'm not sure about it, or haven't checked.
+#### Switchers
+* H10-44 `[1944] [Casted GSC Frame]`
+* H10-44 `[1945] [Welded Frame]`
+###### .
+* H12-44 `[1950] [First Gen, uprated H10-44]`
+* H12-44 `[1952] [Optimized]`
+* H12-44TS "Terminal Switcher" `[1956]`
+* H12-44 `[1956] [Train Master Variant] [Specification 101]`
+#### Road-Switchers
+* H12-44 🍁 `[?] [Optimized H12-44 variant]`
+* H12-64 🍁 `[?]`
+###### .
+* H15-44 `[1947]`
+* H16-44 `[1950] [First Gen]`
+* H16-44 `[?] [Optimized]`
+* H16-44 `[1953] [Train Master Variant]`
+###### .
+* H16-66 `[1950] [Introductory Model]`
+* H16-66 `[1953] [Train Master Variant]`
+###### .
+* H20-44 `[1947] [Introductory Model]`
+* H20-44 `[?] [Optimized]`
+###### .
+* H24-66 "Train Master" `[1953] [Specification 500, 501, 550]`
 -----
 ### Consolidated Line (C-Liners) - FM you did it too late, morons, this is why you don't strike for 9 months
 Consolidated Line locomotives were a group of _very_ standardized cab units, designed for both passenger and freight service. They started production in early 1950. You could purchase C-Liners all the way up to about 1953-54 or so, when the Train Masters came out. American railroads never even purchased one beyond 1952. If you were looking for high horsepower from FM before 1953 or so, you would get a C-Liner.
@@ -59,58 +91,17 @@ Consolidated Line locomotives were a group of _very_ standardized cab units, des
 ###### Note: C-Liners could also be ordered in CFB/CPB variants, AKA B units. They would come with all the same options either way.
 ###### Note: The passenger 1600hp locomotives could be ordered in either -4 or -5 variants. The difference between the two was most likely steam generator size, and definitely feedwater tank capacity.
 -----
-### 2nd Gen - Give me The Swoop
-Beginning with the Consolidated Line and the new H12-44, this "generation" featured the introduction of slightly higher horsepower road-switchers, along with 6 axle units. Cosmetically, these were still _very_ Reymond Lowey. Pretty much all of these locomotives had their introduction in 1950, except for the H20-44. The H20-44 started production in 1947, and this version is effectively just a cheaper, more standardized version of it.
-#### Switchers
-* H8-44 📄
-* H10-44
-* [H12-44](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-12-44) 
-#### Road-Switchers
-* H16-44
-* H16-64 📄 (? absolutely belongs here, but did they offer it in other generations?)
-* H16-66
-* H20-44
-* H20-66 📄 (? absolutely belongs here, but did they offer it in other generations?)
-###### Note: Some advertising literature suggests that an 800hp switcher did exist, although I don't know when it was offered.
-###### Note: Very early H12-44s were just uprated H10-44s, so the H10 and H12 are effectively the same early in this generation
------
-### 3rd Gen - GET OUT REYMOND LOWEY (but not entirely) a.k.a the most blursed generation
-As is tradition with FM, its hard to actually describe this as a generation. This, lets say "time period", came right before the Train Master, and it shows. FM was clearly planning a big change, and didn't put much effort into standardizing the current line of locomotives. The only major changes done here are removing Reymond Lowey elements, and the introduction of many H12-44 variants. Thus, these units are pretty haphazardly spread around date-wise. You could say these locomotives are what you got if you purchased an FM _right before_ the Train Master locomotives came out.
-#### Switchers
-* H12-44
-* H12-44TS
-#### Road-Switchers
-* H12-44 🍁 (? believe this belongs in this generation)
-* H12-64 🍁
-* H16-44
-* H16-66
-* H20-44
-###### Note: It's difficult to say for the H16-66 and H20-44 whether or not they should count as being part of this generation. They both had very minor changes. They were actually sold during this generation's time period, so who knows.
-###### Note: The H12-44s in this generation actually came out AFTER the Train Master generation, but isn't styled after the Train Master. Later on, however, the H12-44 actually _DID_ get a new design seemingly based off the Train Master, and used Train Master components.
------
-### Train Master - Where Everything starts making Sense
-Starting out, this generation was effectively just the H24-66 in 1953. If you wanted a road-switcher from FM, you got a Train Master. However, as time progressed, railroad's were interested in purchasing lower HP Train Master designs, and FM obliged with effectively smaller, bastardized H24-66s. You can somewhat argue in this case that the H16-44 and H16-66 were not true successors, as they were custom ordered. Also, this is the generation where you could finally purchase GE equipment for your locomotives. A bizarre case of this was very late 1954 CLC C-Liners coming with GE equipment, even though the Train Master was already out. Beyond a certain point, all you could get is GE gear, as Westinghouse left the locomotive business.
-#### Switchers
-* H12-44 [Specification 101]
-#### Road-Switchers
-* H16-44
-* H16-66
-* [H24-66](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-24-66) [Specification 500, 501, 550]
-#### Slugs (Unknown proper designations)
-* H66 📄 [H24-66 Slug] (? may have been official)
-#### Exports (Unknown proper designations)
-* H6-66/64/44 📄
-* H8-66/64/44 📄
------
 ### WHAT FUG FM - Nevermind
-It's not really accurate to call this a "generation". Even during the pitiful production of the P12-42, FM was still selling/offering the previous locomotive designs. These new designs were just very late - late 50s, if not potentially early 60s for the H34-66.
-#### Talgo
-* P12-42
+Wacky stuff that FM had at the very end.
+#### Passenger
+* P12-42 "Speed Merchant"
+* Train Master styled passenger unit 📄 `[late 50s, complete unknown at this time]`
 #### i̴͉̺̖̳͇͊̈́͗̌̇̏͠ṱ̶̟̪̪͚̮͊̅͒͂s̸̱̟̯͕̱̦̹͔̠̳̙̜͙̣̈́ ̵͉̞̼͇̦̓͊͂͋̉̉́̓̀̋̀̍͘ͅH̷̖̮̗͖̩͙̳͍̓́͒̅̎́͑̃̋̄̊̀͋͗̕E̵̤̝͓͙̩̩̥̙̞̜̋̓͜R̶̛̠̭̲̱͈̝̞̊̍͜͜͝E̵̘̻̭̭̠̍͜ͅ
 * [Ḧ̸͈3̵̖̏4̶̖̽-̴̡̆6̷͔̏6̶̟̃ 🛠 📄](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-34-66)
 
 -----
 ### Other stuff, and CLC - fairbanks m'orse didn't know how to do 1 thing so they did _all the things_
+Railroad side products, and CLC happy fun time adventures.
 #### Motor Cars [FM]
 * No. 16
 * Model 40-B | No. 40B
