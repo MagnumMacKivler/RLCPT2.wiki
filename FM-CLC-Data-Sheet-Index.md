@@ -102,6 +102,8 @@ Wacky stuff that FM had at the very end.
 -----
 ### Other stuff, and CLC - fairbanks m'orse didn't know how to do 1 thing so they did _all the things_
 Railroad side products, and CLC happy fun time adventures.
+#### Gasoline Locomotives [FM]
+* No. 1
 #### Motor Cars [FM]
 * No. 14
 * No. 16
