@@ -109,6 +109,7 @@ Railroad side products, and CLC happy fun time adventures.
 * No. 20
 * Model 40-B | No. 40B
 * Model 53
+* Model 57D
 * Model 101
 * Model 757
 #### Itty Bitty Switchers [CLC]
