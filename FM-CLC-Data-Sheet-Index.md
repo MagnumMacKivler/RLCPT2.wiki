@@ -6,7 +6,7 @@ It does say something that just the pure existence of the 2000hp Erie Built (**I
 
 Fairbanks-Morse would eventually run into fatal trouble. Considering the poor sales of the Consolidated Line, they pulled off a seemingly incredible turn-around with the Train Master. They were getting interest from railroads left and right, and even scared the other locomotive manufacturers into making a response, such as Alco's RSD7. However, it was not to be, as a family ownership feud and a hostile takeover by Penn-Texas terminally eroded the railroad's trust in FM. This probably caused the cancellation of a eye-tearing amount of Train Master orders. By the late 1950s, FM was slowly petering out  of the locomotive business, only occasionally selling locomotives. They sold their last in 1963.
 
-They did fight off that takeover though - they played Their Uno Reverse Card (TM) and hostiley takeovered the hostile takoveree, and formed the Fairbanks-Whitney corporation because Pratt & Whitney, but then The Colt, so Colt Industries. Colt Locomotive Division, huh, wouldn't that be COOL, PENN-TEXAS AAAA**AAAAA**
+They did fight off that takeover though - they played Their Uno Reverse Card (TM) and hostiley takeovered the hostile takoveree, and formed the Fairbanks-Whitney corporation because Pratt & Whitney, but then The Colt, so Colt Industries. Colt Locomotive Division, huh, wouldn't that be COOL, PENN-TEXAS AAAA**AAAAA** although that family-ownership ended so it kinda didn't work but it did???
 
 Fairbanks Morse, at least in the engine manufacturing form, is still around today. They still make a variety of historical engines, such as their famous 38D which went in their locomotives, and, ironically, the Alco 251F.
 
