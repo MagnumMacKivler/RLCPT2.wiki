@@ -106,6 +106,7 @@ Railroad side products, and CLC happy fun time adventures.
 * No. 14
 * No. 16
 * No. 19
+* No. 20
 * Model 40-B | No. 40B
 * Model 53
 * Model 101
