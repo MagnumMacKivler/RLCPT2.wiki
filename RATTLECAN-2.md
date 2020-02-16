@@ -1,11 +1,11 @@
 "RATTLECAN 2" is a paint scheme editor designed for locomotives included in MP2. While it may have a learning curve, it massively speeds up making paint schemes. It also has several optimization benefits, as it can replace many of the E2s on your locomotive with one mildly complex chip.
 ### Table of Contents:
-* [The Basics](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#Basics)
-* [Objects](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#Objects)
-* [Prop To Holo](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#Prop-To-Holo)
-* [Commands](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#Commands)
-* [Command List](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#Command-List)
-* [Credits](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#Credits)
+* [The Basics](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#Basics)
+* [Objects](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#Objects)
+* [Prop To Holo](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#Prop-To-Holo)
+* [Commands](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#Commands)
+* [Command List](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#Command-List)
+* [Credits](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#Credits)
 ## The Basics
 #### Configuration Variables
 #### Edit and Operation
@@ -96,7 +96,7 @@ Commands | Takes | Description
 `save` | `nothing` or `filename:string` | Saves a scheme with the specified name. If no filename is specified, it uses the last filename you saved with. If you haven't done that either, it will use the `START_SCHEME` filename.
 `ed,edit` | `nothing` | Switches to `EDIT` mode.
 `op,oper,operation` | `nothing` | Switches to `OPERATION` mode.
-`pth,proptoholo` | Many | Switches to `PTH` mode. See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#Prop-To-Holo)
+`pth,proptoholo` | Many | Switches to `PTH` mode. See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#Prop-To-Holo)
 `ref,refresh` | `nothing` or `type:string` | Refreshes the entire scheme if no type is specified. If a type is specified, it will refresh objects of that type.
 `reset` | `nothing` | Resets and restarts the chip. Same as pressing R on the E2.
 `clear` | `nothing` | Clears and renders an empty scheme.
@@ -110,9 +110,9 @@ Commands | Takes | Description
 ### Edit Commands (Only in `EDIT`)
 Commands | Takes | Description
 :-:|:-:|:-
-`create` | `type:string` | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#The-create-command).
-`sub,submaterial` | Many | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#The-submaterial-command).
-`bg,bodygroup` | Many | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#The-bodygroup-command).
+`create` | `type:string` | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#The-create-command).
+`sub,submaterial` | Many | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#The-submaterial-command).
+`bg,bodygroup` | Many | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#The-bodygroup-command).
 `rn,number,runningnumber` | `number` or `number-number` | Changes the running number or running number range. To insert a range, put a dash between two numbers. You can have leading zeroes and it will preserve them.
 `name` | `name:string` | Sets the formal name of the scheme.
 `offset` | `offset:number` or `offset:vector` | Edit only. Offsets an object's editor component (prop). Number determines amount of offset in units. If you supply a number instead of a vector, it will default to offsetting it up/down.
