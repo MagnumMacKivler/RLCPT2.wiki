@@ -13,4 +13,7 @@
 * [Configuring RLC PT2 Locomotives](https://github.com/MagnumMacKivler/RLCPT2/wiki/Configuring-Locomotives-in-RLC-PT2)
 * [Air Compressor Options](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options)
 
+**Mags Pack 2**
+* [RATTLECAN 2](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2)
+
 
