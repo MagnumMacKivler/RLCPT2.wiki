@@ -44,8 +44,8 @@ Load Ramp Speed | 16 Amps/Tick ⚠
 TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start ⚠
 Air Brake Schedule | 6-SL ⚠
-Compressor CFM | ? ⚠
-Main Reservoir Volume | ? ⚠
+Compressor CFM | 47.8-61.8 (Gardner Denver ADR) ⚠
+Main Reservoir Volume | 35 Cubic Feet ⚠
 ---
 
 ### Notes
