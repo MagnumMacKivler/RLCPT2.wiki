@@ -12,7 +12,8 @@ Model Base Speed | 55 MPH ⚠
 Top Speed | 55 MPH ⚠
 
 ---
-This is all making the assumption that the unit has bogstandard Westinghouse 362 traction motors, which is mostly likely correct.
+This is all making the assumption that the unit has bogstandard Westinghouse 362 traction motors, which is mostly likely correct.  
+
 Electrical System | -
 -|-
 Generator Max Current | 6000 Amps
