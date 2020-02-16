@@ -16,27 +16,30 @@ Let's type `.create section`:
 
 <img src="https://i.imgur.com/7AMr1I5.jpg" width="600">  
 
-Seems like nothing happened! That's because we created a purely white section. The section was automatically selected for us, so let's try changing its color. Type `.color 255,0,0`, which should set it to a pure red.  
+Seems like nothing happened! That's because we created a purely white section. The section was automatically selected for us, so let's try changing its color. Type `.color 255,0,0` which should set it to a pure red.  
 
 <img src="https://i.imgur.com/6uGSLLt.jpg" width="600">   
 
-That's better. However, we must make this two-tone! Let's add a `clip`. Clips can basically isolate/cut off a part of a section. You'll see how it works. Type `.create clip`  
+That's better. However, we must make this two-tone! Let's add a `clip`. Clips effectively isolate/cut off a part of a section. You'll see how it works. Type `.create clip`  
 
 <img src="https://i.imgur.com/7oA1Syq.jpg" width="600">  
 
-You'll notice a prop spawned on the top of the locomotive. You can delete clips by physically deleting this prop. Let's move the clip to the side of the locomotive, then take out our crowbar, and click E on the top of it.  
+You'll notice a prop spawned on the top of the locomotive. This is your `clip`. You can delete objects by physically deleting their prop. Let's move this clip to the side of the locomotive, take out our crowbar, and then press E while looking at one side of the clip.  
 
 <img src="https://i.imgur.com/oyKF12D.jpg" width="600">  
 
 And you'll notice that you just clipped off a bunch of the section! You can move the clip prop around still. You can also press E on the clip again to undo what you just did. You may have noticed that the clip looks a bit different - the green plane inside of it represents the fact that currently selected object is being clipped by that particular clip, and the blue line represents the direction its clipping towards.  
 
-We're still not done making this two tone, we have to add our other tone. Let's type `.create section` again, and then type `.color 0,0,255` to make it pure blue. You'll notice that its zfighting with the other section and is a mess.
-Click E, with your crowbar out, on the bottom side of the clip this time.  
+We're still not done making this two tone, we have to add our other tone. Let's type `.create section` again, and then type `.color 0,0,255` to make it pure blue. You'll notice that its zfighting with the other section and looks like a mess.  
+
+With your crowbar out, press E while looking at the other side of the clip this time.  
 
 <img src="https://i.imgur.com/dGddgZ1.jpg" width="600">  
 
 Viola, two-tone! You can keep adding more clips and more sections to make this more complicated. It should start to click if you've ever made a holo-scheme before.  
-Something to realize now: If you look at the sections with your crowbar out, you realize they're flashing whenever you look at one! You can press E on a section to select it, no chat command required.
+
+Something to realize now: If you look at the sections with your crowbar out, you realize they're flashing whenever you look at one! You can press E on a section to select it, no chat command required.  
+
 #### Adding some objects
 ## Objects
 #### `section`
