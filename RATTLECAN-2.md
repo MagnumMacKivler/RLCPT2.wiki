@@ -1,11 +1,16 @@
-"RATTLECAN 2" is a paint scheme editor designed for locomotives included in MP2.
+"RATTLECAN 2" is a paint scheme editor designed for locomotives included in MP2. While it may have a learning curve, it massively speeds up making paint schemes. It also has several optimization benefits, as it can replace many of the E2s on your locomotive with one mildly complex chip.
 ### Table of Contents:
+* [The Basics](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#Basics)
 * [Objects](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#Objects)
 * [Prop To Holo](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#Prop-To-Holo)
 * [Commands](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#Commands)
 * [Command List](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#Command-List)
 * [Credits](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#Credits)
-
+## The Basics
+#### Configuration Variables
+#### Edit and Operation
+#### Making a simple two-tone scheme
+#### Adding some objects
 ## Objects
 #### `section`
 #### `clip`
