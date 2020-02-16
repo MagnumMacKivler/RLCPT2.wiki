@@ -1,9 +1,19 @@
 "RATTLECAN 2" is a paint scheme editor designed for locomotives included in MP2.
 ### Table of Contents:
-* [Commands](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#Commands)
-* [Command List](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#Command-List)
-* [Credits](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#Credits)
+* [Objects](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#Objects)
+* [Prop To Holo](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#Prop-To-Holo)
+* [Commands](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#Commands)
+* [Command List](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#Command-List)
+* [Credits](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#Credits)
 
+## Objects
+#### `section`
+#### `clip`
+#### `holo`
+#### `decal`
+#### `text2d and text3d`
+#### `mirror`
+## Prop To Holo
 ## Commands
 ### Prefix
 All commands are started with a command prefix, which can be changed in the chip configuration. By default, it is simply the period character. Multi-letter prefixes require a space between it and the command. Whenever this page states "use `x` command" it is expecting this prefix before it.
@@ -78,35 +88,42 @@ Many commands have a shorthand, and their listed from shortest to longest in the
 Commands | Takes | Description
 :-:|:-:|:-
 `load` | `filename:string` | Loads a scheme from the specified filename.
-`save` | `nothing` or `filename:string` | Saves a scheme with the specified name. If no filename is specified, it uses the last filename saved.
-`ed,edit` | `nothing` | Switches to edit mode and loads the scheme in edit mode.
-`op,oper,operation` | `nothing` | Switches to operation mode, and removes editor components.
-`ref,refresh` | `nothing` or `type` | Refreshes the entire scheme if no type is specified. If a type is specified, it will refresh objects of that type.
-`reset` | `nothing` | Resets and restarts the chip.
-`clear` | `nothing` | Edit only. Clears and renders an empty scheme.
-`name` | `name:string` | Edit only. Sets the formal name of the scheme within the scheme table. Shows up when you load a scheme. Otherwise the name will default based off filename.
+`save` | `nothing` or `filename:string` | Saves a scheme with the specified name. If no filename is specified, it uses the last filename you saved with. If you haven't done that either, it will use the `START_SCHEME` filename.
+`ed,edit` | `nothing` | Switches to `EDIT` mode.
+`op,oper,operation` | `nothing` | Switches to `OPERATION` mode.
+`pth,proptoholo` | Many | Switches to `PTH` mode. See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#Prop-To-Holo)
+`ref,refresh` | `nothing` or `type:string` | Refreshes the entire scheme if no type is specified. If a type is specified, it will refresh objects of that type.
+`reset` | `nothing` | Resets and restarts the chip. Same as pressing R on the E2.
+`clear` | `nothing` | Clears and renders an empty scheme.
+`stats` | `nothing` | Compiles statistics and prints them in chat. Shows things like the number of objects.
 
 ### Operation Commands (Only in `OPERATION`)
 Commands | Takes | Description
 :-:|:-:|:-
 `rn,number,runningnumber` | `number` | Changes the running number. Will be reset to the scheme's normal running number if refreshed.
 
-### Manipulation Commands (Only in `EDIT`)
+### Edit Commands (Only in `EDIT`)
 Commands | Takes | Description
 :-:|:-:|:-
-`create` | `type:string` | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#The-create-command).
-`sub,submaterial` | Many | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#The-submaterial-command).
-`bg,bodygroup` | Many | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN#The-bodygroup-command).
+`create` | `type:string` | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#The-create-command).
+`sub,submaterial` | Many | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#The-submaterial-command).
+`bg,bodygroup` | Many | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN2#The-bodygroup-command).
 `rn,number,runningnumber` | `number` or `number-number` | Changes the running number or running number range. To insert a range, put a dash between two numbers. You can have leading zeroes and it will preserve them.
-`col,color` | `r,g,b` | `EDIT` only. Sets the currently selected object's color. You can provide just one number and it will be a greyscale brightness.
+`name` | `name:string` | Sets the formal name of the scheme.
+`offset` | `offset:number` or `offset:vector` | Edit only. Offsets an object's editor component (prop). Number determines amount of offset in units. If you supply a number instead of a vector, it will default to offsetting it up/down.
+`del,delete` | `nothing` | Deletes the selected object. Works only on `section`.
+`ss,sectionselect` | `list` or `index` | Selects a `section` using the specified index. You can see what the indexes are, and in general your current sections, using `list`. Good for selecting sections with no clips.
+`sectionremovenoclips` | `nothing` | Removes all sections with no clips. Can be dangerous!
+`col,color` | `r,g,b` | Sets the currently selected object's color. You can provide just one number and it will be a greyscale brightness.
+`alpha` | `alpha:number` | Sets the currently selected object's alpha (transparency).
+`model` | `modelpath:string` | Changes the model of the selected `holo`.
 `mat,material` | `mat:string` | Sets the currently selected object's material.
 `scale` | `x,y` or `x,y,z` | Sets the selected object's scale. Providing only one number scales the object based off the current aspect ratio.
 `font` | `font:number` or `font:string` | Sets the selected element's font. With Text3D elements, this is 0-3. Text2D elements have many fonts in string form, and more can be manually added.
 `fonts` | `nothing` | Lists the available Text2D fonts.
-`text` | `text:string` | Edit only. Sets the selected object's text. You can insert "\|runningnumber\|" in the text field to automatically replace text with the scheme's running number.
-`offset` | `offset:number` or `offset:vector` | Edit only. Offsets an object's editor component (prop). Number determines amount of offset in units. If you supply a number instead of a vector, it will default to offsetting it up/down.
-`del,delete` | `nothing` | Edit only. Deletes the selected object. Works only on `section`.
-`model` | `modelpath:string` | Edit only. Changes the model of the selected `holo`.
+`kerning` | `kerning:number` | Changes the kerning mul. (space between characters) of the selected text object.
+`text` | `text:string` | Sets the selected object's text. You can insert "\|runningnumber\|" in the text field to automatically replace text with the scheme's running number.
 
 ## Credits:
 * Coded by Monkatraz.
+* Testing help provided by Geordie.
