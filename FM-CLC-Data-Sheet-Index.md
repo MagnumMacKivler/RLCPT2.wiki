@@ -118,6 +118,7 @@ Railroad side products, and CLC happy fun time adventures.
 * 25DE26 [Whitcomb]
 * 30T [unknown]
 * 50T [Whitcomb]
+* 78T [Whitcomb]
 * 40-H4-A1 [Home-grown design]
 * H44A1 | H44A3 (?) | DT-2 [Home-grown design]
 
