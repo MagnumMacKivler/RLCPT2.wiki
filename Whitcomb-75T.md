@@ -27,7 +27,7 @@ Transition Mode | Automatic, no Selector
 Transition Groups | 2, 2
 Transition Shunts | 1, 0.55
 Generator Transition | No
-Traction Control | APR
+Traction Control | None ⚠
 Dynamic Braking (DB) Mode (if used) | N/A
 DB Max Current | N/A
 DB Max Continuous Current | N/A
