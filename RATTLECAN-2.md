@@ -10,9 +10,37 @@
 #### Configuration Variables
 #### Edit and Operation
 #### Making a simple two-tone scheme
+Once you're in `EDIT`, we can get to work.
+First, let's add a `section`. Sections can be thought of as bits of holostripe, or as colored sections of the base prop.
+Let's type `.create section`:  
+
+<img src="https://i.imgur.com/7AMr1I5.jpg" width="600">  
+
+Seems like nothing happened! That's because we created a purely white section. The section was automatically selected for us, so let's try changing its color. Type `.color 255,0,0`, which should set it to a pure red.  
+
+<img src="https://i.imgur.com/6uGSLLt.jpg" width="600">   
+
+That's better. However, we must make this two-tone! Let's add a `clip`. Clips can basically isolate/cut off a part of a section. You'll see how it works. Type `.create clip`  
+
+<img src="https://i.imgur.com/7oA1Syq.jpg" width="600">  
+
+You'll notice a prop spawned on the top of the locomotive. You can delete clips by physically deleting this prop. Let's move the clip to the side of the locomotive, then take out our crowbar, and click E on the top of it.  
+
+<img src="https://i.imgur.com/oyKF12D.jpg" width="600">  
+
+And you'll notice that you just clipped off a bunch of the section! You can move the clip prop around still. You can also press E on the clip again to undo what you just did. You may have noticed that the clip looks a bit different - the green plane inside of it represents the fact that currently selected object is being clipped by that particular clip, and the blue line represents the direction its clipping towards.  
+
+We're still not done making this two tone, we have to add our other tone. Let's type `.create section` again, and then type `.color 0,0,255` to make it pure blue. You'll notice that its zfighting with the other section and is a mess.
+Click E, with your crowbar out, on the bottom side of the clip this time.  
+
+<img src="https://i.imgur.com/dGddgZ1.jpg" width="600">  
+
+Viola, two-tone! You can keep adding more clips and more sections to make this more complicated. It should start to click if you've ever made a holo-scheme before.  
+Something to realize now: If you look at the sections with your crowbar out, you realize they're flashing whenever you look at one! You can press E on a section to select it, no chat command required.
 #### Adding some objects
 ## Objects
 #### `section`
+Sections can also be thought of as "stripes". They are (usually) colored 'sections' of the base prop.
 #### `clip`
 #### `holo`
 #### `decal`
@@ -41,11 +69,11 @@ These created variables are saved into the scheme, so you don't have to remake t
 
 Examples:
 * `var green 0,255,0`
-* `var $acrylic models/proppertextures/acrylic` | You don't have to put a `$`, it will filter it out.
+* `var $acrylic models/proppertextures/acrylic`
 
 Usage examples:
 * `create section $green`
-* `material $acrylic` | But now, you have to put a `$` prefix.
+* `material $acrylic`
 
 ### The `create` Command
 The `create` command is a complex command. It used for creating objects in Rattlecan 2. It has multiple branching paths, depending on what type of object you want to create, like a section or decal.
@@ -79,7 +107,7 @@ The `bodygroup` command is just about as complex as the `submaterial` command. I
 
 Paths:
 * `bodygroup [category] [index]`
-* `bodygroup delete [index]`
+* `bodygroup delete [category]`
 * `bodygroup clear`
 * `bodygroup list` | This will list all bodygroup definitions for the selected object.
 
@@ -108,6 +136,8 @@ Commands | Takes | Description
 `rn,number,runningnumber` | `number` | Changes the running number. Will be reset to the scheme's normal running number if refreshed.
 
 ### Edit Commands (Only in `EDIT`)
+Many of these commands have a third state where if you put in nothing, it will return the current value. If you were to put in `.scale` rather than `.scale x,y,z`, it would print what the current scale of the selected object is.
+
 Commands | Takes | Description
 :-:|:-:|:-
 `create` | `type:string` | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#The-create-command).
@@ -115,7 +145,7 @@ Commands | Takes | Description
 `bg,bodygroup` | Many | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#The-bodygroup-command).
 `rn,number,runningnumber` | `number` or `number-number` | Changes the running number or running number range. To insert a range, put a dash between two numbers. You can have leading zeroes and it will preserve them.
 `name` | `name:string` | Sets the formal name of the scheme.
-`offset` | `offset:number` or `offset:vector` | Edit only. Offsets an object's editor component (prop). Number determines amount of offset in units. If you supply a number instead of a vector, it will default to offsetting it up/down.
+`offset` | `offset:number` or `offset:vector` | Offsets an object's editor component (prop). Prop will be offset in units. If you supply a number instead of a vector, it will default to offsetting it up/down.
 `del,delete` | `nothing` | Deletes the selected object. Works only on `section`.
 `ss,sectionselect` | `list` or `index` | Selects a `section` using the specified index. You can see what the indexes are, and in general your current sections, using `list`. Good for selecting sections with no clips.
 `sectionremovenoclips` | `nothing` | Removes all sections with no clips. Can be dangerous!
