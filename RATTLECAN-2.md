@@ -16,7 +16,13 @@ DISABLE_MULTIPLE_RATTLECAN_HANDLING - if 1, RC2 won't care about other Rattlecan
 BASE_CONSTANTLY_SCAN - Scan constantly for new bodygroups and submaterials? You have to refresh the scheme otherwise.
 IGNORE_COLOR - Color that is ignored when doing autoset colors. Set this to your PA color, usually.
 ```
-#### Edit and Operation
+#### Quick Tips Read This Please
+* You need to use the `.operation` and `.edit` commands to switch modes.
+* You can use `.save`/`.save filename` and `.load filename` for schemes.
+* You NEED to use `.save`.
+* Try not to save the scheme in `EDIT` mode, because if you do you'll have a bunch of useless props floating around.
+* There is a learning curve!
+* If you get a section you can't select or see anymore, use the `.sectionselect` command. It's described below.
 #### Making a simple two-tone scheme
 To start with, we need to enter `EDIT`. Type `.edit` and that will switch modes.  
 
