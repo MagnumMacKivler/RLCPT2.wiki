@@ -10,8 +10,8 @@ Truck Type | Whitcomb Equalized B Truck
 Axles | 4
 Traction Motors | 4
 Weight | 150,000 lbs
-Model Base Speed | 55 MPH ⚠
-Top Speed | 55 MPH ⚠
+Model Base Speed | 48 MPH
+Top Speed | 48 MPH
 
 ---
 This is all making the assumption that the unit has bogstandard Westinghouse 362 traction motors, which is mostly likely correct.  
