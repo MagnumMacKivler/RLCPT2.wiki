@@ -1,7 +1,6 @@
 "RATTLECAN 2" is a paint scheme editor designed for locomotives included in MP2. While it may have a learning curve, it massively speeds up making paint schemes. It also has several optimization benefits, as it can replace many of the E2s on your locomotive with one mildly complex chip.
 ### Table of Contents:
 * [The Basics](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#Basics)
-* [Objects](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#Objects)
 * [Prop To Holo](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#Prop-To-Holo)
 * [Commands](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#Commands)
 * [Command List](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#Command-List)
@@ -51,14 +50,6 @@ Viola, two-tone! You can keep adding more clips and more sections to make this m
 Something to realize now: If you look at the sections with your crowbar out, you realize they're flashing whenever you look at one! You can press E on a section to select it, no chat command required.  
 
 #### Adding some objects
-## Objects
-#### `section`
-Sections can also be thought of as "stripes". They are (usually) colored 'sections' of the base prop.
-#### `clip`
-#### `holo`
-#### `decal`
-#### `text2d and text3d`
-#### `mirror`
 ## Prop To Holo
 ## Commands
 ### Prefix
