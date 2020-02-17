@@ -49,6 +49,8 @@ Viola, two-tone! You can keep adding more clips and more sections to make this m
 
 Something to realize now: If you look at the sections with your crowbar out, you realize they're flashing whenever you look at one! You can press E on a section to select it, no chat command required.  
 
+Make sure you type `.save` after this, so you don't lose your scheme when you reset the chip!  
+
 #### Adding some objects
 ## Prop To Holo
 ## Commands
