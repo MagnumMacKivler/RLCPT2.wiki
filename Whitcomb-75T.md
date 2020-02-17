@@ -40,7 +40,7 @@ Miscellaneous | -
 Head-End Power (HEP) | No 
 HEP Power Consumption | N/A
 HEP Standby/Run Mode | N/A
-Load Ramp Speed | 16 Amps/Tick ⚠
+Load Ramp Speed | 16 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start ⚠
 Air Brake Schedule | 6-SL ⚠
