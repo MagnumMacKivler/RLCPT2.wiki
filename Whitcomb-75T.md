@@ -6,7 +6,7 @@ General Info | -
 -|-
 Prime Mover | Sterling (?) \| Superior 40-BLx ⚠ \| Caterpillar D-397
 Horsepower | 650HP Sterling \| 675HP Superior \| 550HP Caterpillar
-Truck Type | Whitcomb Equalized B Truck
+Truck Type | Whitcomb Equalized B Switcher Truck
 Axles | 4
 Traction Motors | 4
 Weight | 150,000 lbs
