@@ -8,11 +8,21 @@
 * [Credits](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#Credits)
 ## The Basics
 #### Configuration Variables
+```
+START_SCHEME - File that will be loaded when chip first starts.
+PREFIX - Command prefix, like .create or .save. You could use say, ".rc" for ".rc create", ".rc save"
+SOUNDS - Enables or disables sounds.
+AUTOSAVE_INTERVAL - How often the chip autosaves, in seconds.
+DISABLE_MULTIPLE_RATTLECAN_HANDLING - if 1, RC2 won't care about other Rattlecan chips being out
+BASE_CONSTANTLY_SCAN - Scan constantly for new bodygroups and submaterials? You have to refresh the scheme otherwise.
+IGNORE_COLOR - Color that is ignored when doing autoset colors. Set this to your PA color, usually.
+```
 #### Edit and Operation
 #### Making a simple two-tone scheme
-Once you're in `EDIT`, we can get to work.
-First, let's add a `section`. Sections can be thought of as bits of holostripe, or as colored sections of the base prop.
-Let's type `.create section`:  
+To start with, we need to enter `EDIT`. Type `.edit` and that will switch modes.  
+
+Let's add a `section`. Sections can be thought of as bits of holostripe, or as colored sections of the base prop.
+Type `.create section`:  
 
 <img src="https://i.imgur.com/7AMr1I5.jpg" width="600">  
 
