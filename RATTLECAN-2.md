@@ -14,7 +14,6 @@ SOUNDS - Enables or disables sounds.
 AUTOSAVE_INTERVAL - How often the chip autosaves, in seconds.
 DISABLE_MULTIPLE_RATTLECAN_HANDLING - if 1, RC2 won't care about other Rattlecan chips being out
 BASE_CONSTANTLY_SCAN - Scan constantly for new bodygroups and submaterials? You have to refresh the scheme otherwise.
-IGNORE_COLOR - Color that is ignored when doing autoset colors. Set this to your PA color, usually.
 ```
 #### Quick Tips Read This Please
 * You need to use the `.operation` and `.edit` commands to switch modes.
