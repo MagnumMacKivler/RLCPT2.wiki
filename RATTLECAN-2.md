@@ -22,7 +22,7 @@ BASE_CONSTANTLY_SCAN - Scan constantly for new bodygroups and submaterials? You 
 * Try not to adv. duplicate the contraption in `EDIT` mode, because if you do you'll have a bunch of useless props floating around.
 * There is a learning curve!
 * If you get a section you can't select or see anymore, use the `.sectionselect` command. It's described below.
-* If the chip crashes, or you lose progress for whatever reason, you should know the chip autosaves. You can find these autosaves in `expression2/e2shared/rattlecan2/autosaves/`
+* If the chip crashes, or you lose progress for whatever reason, you should know the chip autosaves. You can find these autosaves in `expression2/e2shared/rattlecan2/autosave/`
 #### Making a simple two-tone scheme
 To start with, we need to enter `EDIT`. Type `.edit` and that will switch modes.  
 
