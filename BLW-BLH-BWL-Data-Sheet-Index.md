@@ -94,7 +94,7 @@ As luck would have it, "Something Better" proved to manifest itself in 1947 with
 
 **Switchers**
 * S8 `[1951] Replaced the DS-4-4-750. Used a 606 engine. Includes B units.`
-* S12 `[1950] Used the 606SC. Some could be had with GE electricals. Made through 1956.`
+* S12 `[1950] Used the 606A. Some could be had with GE electricals. Made through 1956.`
 
 **Roadswitchers**
 * [AS-16](https://github.com/MagnumMacKivler/RLCPT2/wiki/AS-16) `[1950] B truck replacement for the DRS series. The only survivor moved to Argentina. All used the 608A.`
