@@ -83,6 +83,7 @@ Baldwin realized that the VO series, while promising, had some serious limitatio
 * DR-4-4-1500 `[1947] Freight babyface. Hilariously terrible. Included B units.`
 * DR-6-4-1500 `[1948] Passenger babyface. Also hilariously terrible. Included B units.`
 * DR-4-4-1500 `[1949] Freight sharknose. Marginally more popular than the babyface equivalent. Included B units.`
+* DR-4-4-1600 `[1950] Freight sharknose. Proto-RF-16 before the post-BLH model rename.` 
 
 608NA power: 
 
@@ -90,7 +91,7 @@ Baldwin realized that the VO series, while promising, had some serious limitatio
 * DR-6-4-2000 `[1947] Dual-engine single cab passenger babyface. Equally horrible as the above. Included B units.`
 
 ### Third Gen Equipment
-As luck would have it, "Something Better" proved to manifest itself in 1947 with the development of the 2000 series engine, a powerplant roughly analogous to the Alco 244 in power ratings and rated speed but with a reliable alternative already out allowing for a reasonably-paced development cycle - not unlike the 251. Unfortunately, it wasn't to be - the Westinghouse VP takeover led to the cancellation of the 2000 series, the unsuccessful dead-end development of an opposed piston known as the 547, and the merger of Lima-Hamilton. Designations changed and Baldwin implemented the Standard series featuring post-steam era simplified model designations. All models not otherwise indicated use the 600A, with the exception of the S8, which omitted the A to indicate naturally-aspirated. 
+As luck would have it, "Something Better" proved to manifest itself in 1947 with the development of the 2000 series engine, a powerplant roughly analogous to the Alco 244 in power ratings and rated speed but with a reliable alternative already out allowing for a reasonably-paced development cycle - not unlike the 251. Unfortunately, it wasn't to be - the Westinghouse VP takeover led to the cancellation of the 2000 series, the unsuccessful dead-end development of an opposed piston known as the 547, and the merger of Lima-Hamilton. Also following the merger, model designations changed and Baldwin implemented the Standard series featuring post-steam era simplified model designations. All models not otherwise indicated use the 600A, with the exception of the S8, which omitted the A to indicate naturally-aspirated. 
 
 **Switchers**
 * S8 `[1951] Replaced the DS-4-4-750. Used a 606 engine. Includes B units.`
@@ -108,6 +109,6 @@ As luck would have it, "Something Better" proved to manifest itself in 1947 with
 * RT-624 `[1951] Replaced the DT-6 in the lineup.` 
 
 **Road Locomotives**
-* RF-16 `[1950] Updated, uprated, de-horribled freight cab. Actually sold decently for once. Includes B units.`
+* RF-16 `[1951] Updated, uprated, de-horribled freight cab. Actually sold decently for once. Includes B units.`
 * RF-615E `[1953] Export cab unit. Slightly derated to 1500hp.`
 * RP-210 `[1956] Used a german-built engine. Diesel-hydraulic shitpost passenger power built for the NYC.`
