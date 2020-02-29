@@ -39,9 +39,9 @@ Top Speed | 74, 80, 86, and 92 MPH ⚠
  
 Electrical System | -
 -|-
-Generator Max Current | 4530 Amps
-Max Traction Motor (TM) Current | 755 Amps
-Max Continuous TM Current | 755 Amps
+Generator Max Current | 4530 Amps (1)
+Max Traction Motor (TM) Current | 755 Amps (1)
+Max Continuous TM Current | 755 Amps (1)
 Traction Motor Type | AC
 Factor of Adhesion | 32%
 Transition Mode | Automatic, no Selector
@@ -71,3 +71,5 @@ Main Reservoir Volume | 33.8 Cubic Feet ⚠
 ###Notes:
 
 ⚠: Not verified or educated guess
+
+(1): AC electrical gear is *three-phase.* Value shown here is for a single phase; the value used by RLC PT2 should be **3 times** the value shown.
