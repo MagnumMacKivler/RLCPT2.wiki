@@ -25,9 +25,9 @@ Top Speed | 75 or 80 MPH
  
 Electrical System | -
 -|-
-Generator Max Current | 4530 Amps
-Max Traction Motor (TM) Current | 755 Amps
-Max Continuous TM Current | 755 Amps
+Generator Max Current | 4530 Amps (2)
+Max Traction Motor (TM) Current | 755 Amps (2)
+Max Continuous TM Current | 755 Amps (2)
 Traction Motor Type | AC
 Factor of Adhesion | 35%
 Transition Mode | Automatic, no Selector
@@ -55,6 +55,9 @@ Compressor CFM | 295 (Gardner Denver [WBO](https://github.com/MagnumMacKivler/RL
 Main Reservoir Volume | 33.8 Cubic Feet ⚠
 ---
 ###Notes:
-(1) SD90MAC IIs weighed 425,000. The minimum weight is an assumption because of so few purchasing railroads.
 
 ⚠: Not verified or educated guess
+
+(1) SD90MAC IIs weighed 425,000. The minimum weight is an assumption because of so few purchasing railroads.
+
+(2) AC electrical gear is *three-phase.* Value shown here is for a single phase; the value used by RLC PT2 should be **3 times** the value shown.
