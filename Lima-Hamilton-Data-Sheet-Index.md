@@ -1,6 +1,9 @@
 ![lima waz here](https://i.imgur.com/zlJhoM4.gif)
 
 
+For a complete guide to Lima model construction as well as prop selection, see [here](https://github.com/MagnumMacKivler/RLCPT2/wiki/Laz's-Guide-To-Limaisms)
+
+
 Lima was a late and reluctant entrant to the diesel locomotive market, only starting construction in 1949 once steam engine orders ran dry with the king of all crash programs. Choosing between a bid from F-M for manufacturing their bodies and an inquiry from General Machinery Corp of Hamilton, OH, Lima decided to make their own locomotives and took on the name Lima-Hamilton and operated under that name from 1947 to 1949, when they "merged" with Baldwin. Lima-Hamilton diesels were typically available with six or eight cylinder inline engines, all featuring turbocharging and intercooling. Westinghouse electrical gear led to fairly dependable units, with a reputation for incredible lugging capacity. 
 To their favor, their relatively late entrance to the market and decision to completely ignore power to weight ratio on their prime mover led to reliable diesels in an era where snapping conrods was commonplace; perhaps the only weak point were mediocre-capacity turbos. Four survive from a production run of 174.
    
