@@ -31,9 +31,11 @@ Westinghouse, of course, was the provider of choice. Switchers universally used 
 All units used a Westinghouse 499 series generator. Curiously, all units also had fully electrical accessories - a dedicated generator off the traction generator assembly provided power for the radiator fans, the traction motor blowers and, on the two transfer units that featured them, the dynamic brake grid blowers. 
 
 
-## Section 1: First Gen & Early Second Gen Switchers
-### Grouped as such due to the common features of the cabs - all used a floor-mounted gauge cluster. 
-Refer to [here](https://imgur.com/a/yShpxKX) for cabin pictures and a description of instrumentation components. 
+## Section 1: Switchers
+
+Refer to [here](https://imgur.com/a/yShpxKX) for cabin pictures and a description of switcher cabins, and early floor-mounted instrumentation. 
+Refer to about halfway down [here](http://www.rr-fallenflags.org/manual/lima-800hp.html) for the wall-mount manual location and gauge information. Another photo of the wall mount stand (albeit in an RS-12 - still Lima purchased equipment however) can be seen [here.](https://i.imgur.com/kusc2RI.png) Sorry, there's not a lot of material on these - they were late late production only. 
+
 
 ### LS-660 
 A semi-fictional unit. See [LS-660](https://github.com/MagnumMacKivler/RLCPT2/wiki/LS-660) - refer to the LS-750 chart for modelling information.
@@ -59,7 +61,7 @@ Engine sounds | The 8-251B is theoretically close but is a Vee engine. The BLW 6
 Gauge cluster | All LS-750s use the floor stand.
 Control Stand | XM-781 with 6SL brake equipment
 
-### Early LS-800
+### LS-800
 No survivors - the third and four Lima survivors are another LS-1000 and an LS-1200, which is being used for parts. Early production LS-800s used the floor stand instrumentation. See Late Production Switchers for the wall mount stand.
 
 Component | Model Equivalent
@@ -67,17 +69,62 @@ Component | Model Equivalent
 Base Model | Use the LS-800 model in Laz's pack.
 Trucks | AAR A in Monk's pack. Bolster shared with Blunt truck, but not offered. 
 Engine Sounds | Any turbocharged inline six. The 539T and 606SC (when available) is valid but the 6-251 is recommended.
-Gauge cluster | Early production LS-800s continued to use the floor stand. 
+Gauge cluster | Early and mid production LS-800s continued to use the floor stand. Late used the wall stand.
 Control Stand | XM-781 with 6SL brake equipment
 
-### Early LS-1200
+### LS-1200
 One survives... strangely enough, it's on Blunt trucks. Why? Well, I called John Hillman who owns it and lo and behold, "that's how it was when i got it". Good stuff. Turns out the bolsters are interchangeable. 
 
 Component | Model Equivalent 
 -|-
-Base Model | LS-1000 model, in Laz's pack/
+Base Model | LS-1000 model, in Laz's pack
 Trucks | AAR A in Monk's pack. Blunt truck fits but wasn't offered. 
-Engine Sounds | Any turbocharged 8 cylinder - 8-251F or the 608A. Take your pick.. 
-Gauge cluster | Early production LS-1200s used the floor stand - the survivor has a floor stand, in fact.
+Engine Sounds | Any turbocharged 8 cylinder - 8-251F or the 608A. Take your pick. 
+Gauge cluster | Early production and mid production LS-1200s used the floor stand - the survivor has a floor stand, in fact. Late was wall-mounted.
 Control Stand | XM-781 with 6SL brake equipment.
 
+
+## Section 2: Roadswitchers
+Refer to [here](https://imgur.com/a/nMT095u) for cabin information. 
+
+### LRS-800
+A curiosity - none were ordered before Baldwin took over. Functionally identical to the LRS-1200 but with an I6 instead of an I8. Same carbody.
+
+### LRS-1200
+hoh boy the NYC loved these things apparently - they were in revenue service well into the PC days. 
+
+Component | Model Equivalent 
+-|-
+Base Model | LRS-1200 model in Laz's pack.
+Trucks | AAR B, specifically the Westinghouse version in Laz's pack.
+Engine Sounds | Any turbocharged 8 cylinder - 8-251F or the 608A. Take your pick.
+Gauge cluster | All produced LRSes used the floor stand - however Lima, purchased wall stands for the second batch NYC ordered that Baldwin used for RS-12s. 
+Control Stand | XM-781 with 6SL brake equipment.
+
+
+## Section 3: Transfers
+Refer to [here](https://imgur.com/a/fnphehZ) for cab interior information. 
+
+the biggus chungus... the magnus bungus... big Beautiful baby... big baby boy... 
+
+### LT-1600 
+We don't have a model yet - the carbody is modified, and the traction motor blowers are mounted forward of the radiator compartments with discreet filtered intakes. Offered with Commonwealth C or A-1-A trucks. 
+
+### LT-2400/LT-2500/LS-25/LS-25M
+theyre all the same locomotive don't worry
+no really theyre literally the exact same thing. LS-25M was PRR's designation for LS-25's equipped with MU. 
+
+Component | Model Equivalent
+-|-
+Base Model | LS-25, in Laz's pack
+Trucks | Either the Commonwealth C or Commonwealth A-1-A - whenever the latter releases. 
+Engine Sounds | Any turbocharged 8 cylinder - 8-251F or the 608A. Dual prime mover. 
+Gauge cluster | Transfer wall stand - it has it's own model due to the DPU nature.
+Control Stand | XM-781 with 24RL brake equipment, mounted Baldwin style - use the 6SL stand until the 24RL is available.
+
+
+## Section 4: Other Stuff I Probably Forgot
+
+### MU Socketry
+Lima exclusively used the Pyle National angled socket for all of their MU applications, as far as I'm aware.
+Refer to [here](https://imgur.com/a/SUoiW49) for a sorta-kinda-mostly comprehensive guide to MU locations and styles. 
