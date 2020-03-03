@@ -58,7 +58,7 @@ If there is a question mark with the date, it means I'm not sure about it, or ha
 * H10-44 `[1944] [Casted GSC Frame]`
 * H10-44 `[1945] [Welded Frame]`
 ###### .
-* H12-44 `[1950] [First Gen, uprated H10-44]`
+* [H12-44 `[1950] [First Gen, uprated H10-44]`](https://github.com/MagnumMacKivler/RLCPT2/wiki/H-12-44)
 * H12-44 `[1952] [Optimized]`
 * H12-44TS "Terminal Switcher" `[1956]`
 * H12-44 `[1956] [Train Master Variant] [Specification 101]`
