@@ -155,6 +155,7 @@ Commands | Takes | Description
 `create` | `type:string` | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#The-create-command).
 `sub,submaterial` | Many | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#The-submaterial-command).
 `bg,bodygroup` | Many | See [above](https://github.com/MagnumMacKivler/RLCPT2/wiki/RATTLECAN-2#The-bodygroup-command).
+`dup,dupe,duplicate` | `nothing` | Duplicates the currently selected object. The duplicated objection will spawn at the standard spawn position with no clips or mirrors applied. Doesn't work on sections.
 `rn,number,runningnumber` | `number` or `number-number` | Changes the running number or running number range. To insert a range, put a dash between two numbers. You can have leading zeroes and it will preserve them.
 `name` | `name:string` | Sets the formal name of the scheme.
 `offset` | `offset:number` or `offset:vector` | Offsets an object's editor component (prop). Prop will be offset in units. If you supply a number instead of a vector, it will default to offsetting it up/down.
