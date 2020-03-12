@@ -5,7 +5,7 @@ The SD80MAC is a higher horsepower evolution of the popular [SD70MAC](https://gi
 
 While many railroads were interested in the 5,000 horsepower locomotive for coal drags and large unit trains requiring slow lugs, the 1990s for many railroads was around the time of consolidations; Chicago and Northwestern had wanted to order them for their Powder River Basin coal trains, however they merged with Union Pacific around the time that the SD80MAC became viable in 1995. Canadian Pacific too had considered purchasing these locomotives, however they had later cancelled for anticipation of the higher horsepower [SD90MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD90MAC)
 
-Conrail was the only purchaser of this locomotive, with 30 locomotives made between November of 1995 to July of 1996. More had been anticipated, however Conrail too was split between Norfolk Southern and CSX, with [SD70](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70)s and [SD70MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70MAC)s being changed in their place by each railroad respectively. 
+Conrail was the only purchaser of this locomotive, with 30 locomotives made between November of 1995 to July of 1996. More had been anticipated, however Conrail too was split between Norfolk Southern and CSX, with [SD70](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70)s and [SD70MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70MAC)s being changed in their place by each railroad respectively. One has been scrapped by CSX for frame damage, and the other 29 have been retired from NS (as CSX sold theirs to NS in 2011) as of February of 2020, facing an uncertain future in the used locomotive market. 
 
 General Info | -
 -|-
