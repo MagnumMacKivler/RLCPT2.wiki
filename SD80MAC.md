@@ -1,11 +1,11 @@
 ![](http://crcyc.railfan.net/locos/emd/sd80mac/cr4100cf.jpg)
 _A 4 month old SD80MAC hauls an intermodal train through Berea, Ohio in March of 1996. These usually were on coal trains around the time. Photo credit Jay Brown._
 
-The SD80MAC is a higher horsepower version of the popular [SD70MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70MAC) locomotive. Equipped with a 20 cylinder 710 series engine, this locomotive's power-plant is unique to American railroading (the only other locomotive to use this was an export to India, called the GT50AC). It is also the only locomotive to be equipped with a 20 cylinder engine since the [SD45-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD45-2) was 21 years ago, and has been the only one to do so ever since. 
+The SD80MAC is a higher horsepower version of the popular [SD70MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70MAC) locomotive. Equipped with a 20 cylinder 710 series engine, this locomotive's power-plant is unique to American railroading (the only other locomotive to use this was two exports; SD80ACes and GT50ACs). It is also the only locomotive to be equipped with a 20 cylinder engine since the [SD45-2](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD45-2) was 21 years ago, and has been the only one to do so ever since. 
 
 While many railroads were interested in the 5,000 horsepower locomotive for coal drags and large unit trains requiring slow lugs, the 1990s for many railroads was around the time of consolidations; Chicago and Northwestern had wanted to order them for their Powder River Basin coal trains, however they merged with Union Pacific around the time that the SD80MAC became viable in 1995. Canadian Pacific too had considered purchasing these locomotives, however they had later cancelled for anticipation of the higher horsepower [SD90MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD90MAC)
 
-Conrail was the only purchaser of this locomotive, with 30 locomotives made between November of 1995 to July of 1996. More had been anticipated, however Conrail too was merging with Norfolk Southern and CSX, with [SD70](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70)s and [SD70MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70MAC)s being changed in their place by each railroad respectively. 
+Conrail was the only purchaser of this locomotive, with 30 locomotives made between November of 1995 to July of 1996. More had been anticipated, however Conrail too was split between Norfolk Southern and CSX, with [SD70](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70)s and [SD70MAC](https://github.com/MagnumMacKivler/RLCPT2/wiki/SD70MAC)s being changed in their place by each railroad respectively. 
 
 General Info | -
 -|-
