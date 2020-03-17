@@ -41,6 +41,7 @@ Locomotives that technically existed on paper - but don't have any semi-concrete
 2. likely to have existed based off found evidence
 #### Switchers
 * H8-44 📄
+* Cow-calf articulated H12-44 set (three trucks) 📄
 #### Road-Switchers
 * H16-64 📄
 * H20-66 📄 `[end cab]`
