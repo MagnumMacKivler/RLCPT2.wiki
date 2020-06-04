@@ -102,7 +102,7 @@ Paths:
 * `create text2d [text]`
 
 ### The `submaterial` command
-The `submaterial` command is also complex. It used for editing, and adjusting submaterials of various objects in Rattlecan. `holo` and `section` can have their bodygroups changed.
+The `submaterial` command is also complex. It used for editing, and adjusting submaterials of various objects in Rattlecan. `holo` and `section` can have their submaterials changed.
 
 Paths:
 * `submaterial [index] [material]`
