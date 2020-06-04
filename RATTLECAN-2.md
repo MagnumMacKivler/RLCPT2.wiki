@@ -80,7 +80,7 @@ Variables are a method of storing information to be used later. A frequent examp
 These created variables are saved into the scheme, so you don't have to remake them again. You can also overwrite variables just by defining them again. Note: Variables are a one-time operation when used in a command, and won't automatically change anything they were used in.
 
 Examples:
-* `var green 0,255,0`
+* `var $green 0,255,0`
 * `var $acrylic models/proppertextures/acrylic`
 
 Usage examples:
