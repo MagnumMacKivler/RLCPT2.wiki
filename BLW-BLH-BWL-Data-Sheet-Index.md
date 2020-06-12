@@ -44,7 +44,7 @@ Baldwin realized that the VO series, while promising, had some serious limitatio
 **Switchers** 
 * DS-4-4-660 `[1946] Replaced the VO-660. Used a 606NA.`
 * DS-4-4-750 `[1949] Replaced the DS-4-4-660.`
-* DS-4-4-1000 `[1946] Used the 608NA engine. Naturally aspirated. Eight stacks!`
+* DS-4-4-1000 `[1946] Used the 608NA engine. Naturally aspirated. Four stacks!`
 * DS-4-4-1000 `[1948] Used the 606SC engine. Turbocharged.`
 
 **Road Switchers** 
