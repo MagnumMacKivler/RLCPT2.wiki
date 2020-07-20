@@ -59,6 +59,17 @@ Make sure you type `.save` after this, so you don't lose your scheme when you re
 
 #### Adding some objects
 ## Prop To Holo
+
+this is temporary so bear with me
+
+use is as follows:
+
+* `.pth` to start the prop-to-holo tool
+* use your crowbar, and hit `E` on props you wish to holoficate
+* when you are satisfied with a selection (you can pick multiple entities in one go) type `.pth save` and the E2 will convert the selection to holos.
+* To exit prop-to-holo mode, type `.pth` again.
+
+
 ## Commands
 ### Prefix
 All commands are started with a command prefix, which can be changed in the chip configuration. By default, it is simply the period character. Multi-letter prefixes require a space between it and the command. Whenever this page states "use `x` command" it is expecting this prefix before it.
