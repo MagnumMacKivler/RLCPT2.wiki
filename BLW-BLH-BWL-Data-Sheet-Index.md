@@ -112,3 +112,11 @@ As luck would have it, "Something Better" proved to manifest itself in 1947 with
 * RF-16 `[1951] Updated, uprated, de-horribled freight cab. Actually sold decently for once. Includes B units.`
 * RF-615E `[1953] Export cab unit. Slightly derated to 1500hp.`
 * RP-210 `[1956] Used a german-built engine. Diesel-hydraulic shitpost passenger power built for the NYC.`
+
+
+sources:
+Kirkland, J F. (1983). _Dawn of the Diesel Age: The History of the Diesel Locomotive in America._ Interurban Press.
+lots of stuff from http://baldwindiesels.railfan.net/ - includes its own sources if youre really curious
+various discussions with Will Davis, who possesses an extensive catalogue of manuals and literature on the matter
+_Dimensions and Classification of Electric and Diesel-Electric Locomotives Hump and Steam Heat Trailers of the New York Central System._ 1957. New York Central.
+more that ill dig up as i think of them
