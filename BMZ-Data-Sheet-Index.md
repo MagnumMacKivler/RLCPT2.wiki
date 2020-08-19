@@ -32,7 +32,7 @@ The main products of the current enterprise are shunting and mainline diesel loc
 * TEM1/TEM2/TEM2T (Tropical)
 * TEM2M
 * TEM2T (Upgraded with better brakes)
-* TEM2U/TEM2US/TEM2/TEM2UM
+* TEM2U/TEM2US/TEM2UM
 
 **Modern Times:**
 * TEM18DM
@@ -47,3 +47,5 @@ The main products of the current enterprise are shunting and mainline diesel loc
 
 **Modern Times:**
 * 2TE25
+* 2TE25A/2TE25KM
+* 3TE25K2M
