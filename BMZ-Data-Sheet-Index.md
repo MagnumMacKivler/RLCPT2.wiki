@@ -25,16 +25,25 @@ The BMZ started to work on the first Russian (non-soviet) mainline diesel, and t
 The main products of the current enterprise are shunting and mainline diesel locomotives, spare parts for railway transport, and some other random products/consumer goods that don't need to be mentioned.
 
 
+### Shunting Locomotives:
 
-this page is extremely temporary if that much is not obvious. its a template until i can get shit sorted out/updated proper further on. thank you for undersanding because it is a preventative measure, not a corrective one.
+**Soviet Times:**
 
-### diesels? maybe. maybe not. we dont know
+* TEM1/TEM2/TEM2T (Tropical)
+* TEM2M
+* TEM2T (Upgraded with better brakes)
+* TEM2U/TEM2US/TEM2/TEM2UM
 
-* [locomotive name](link to wikipage)
-* locomotive they probably made but we dont have a sheet for
+**Modern Times:**
+* TEM18DM
+* TEM19
+* TEM28
+* TEM-TMH
 
-### different generation diesels auh
+### Mainline Locomotives:
 
-* more that we dont have wikipages for
-* no really what
-* huh
+**Soviet Times:**
+* N/A
+
+**Modern Times:**
+* 2TE25
