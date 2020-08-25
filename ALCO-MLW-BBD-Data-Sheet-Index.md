@@ -80,10 +80,10 @@ Light, Rapid, Comfortable/Léger, Rapide, et Confortable (LRC)
 * LRC-1/LRC-2/LRC-3
 
 HRC Line (High Revenue Capacity)
-* [HR-406](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR406) 📄
-* [HR-412](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR412)
-* [HR-416](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR416) 📄
-* [HR-616](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR616)/[HR-618](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR618) 📄
+* [HR-406](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR-406) 📄
+* [HR-412](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR-412)
+* [HR-416](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR-416) 📄
+* [HR-616](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR-616)/[HR-618](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR-618) 📄
 
 Miscellaneous
 * Alco 300 HP 66 ton
