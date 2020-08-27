@@ -131,6 +131,6 @@ Refer to [here](https://imgur.com/a/SUoiW49) for a sorta-kinda-mostly comprehens
 
 For the switchers, options were available to interface with both ALCo-GE or EMD equipment. Plugs could be mounted on either just the rear or on both sides if the customer chose to equip a unit so. 
 
-For the road switchers, all units were only equipped with MU on the rear from the factory according to the NYC roster book. A number received retrofits for front MU ability, going off photos. 
+For the road switchers, all units were only equipped with MU on the rear from the factory according to the NYC roster book. A number received retrofits for front MU ability, going off photos. However, it stands to reason that units could be ordered without it entirely or with sockets at both ends.
 
 For the transfers, the above album makes a mention of 74v accessory sockets; this is incorrect. Those are the loop cable receptacles for the dynamic brakes. All LS-25s produced with MU received receptacles at both ends. 
