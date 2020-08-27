@@ -44,7 +44,7 @@ The only currently running survivor and, ironically, Lima's lowest production di
 
 Component | Model Equivalent
 -|-
-Base model | Use the LS-1000 model in Laz's pack; all LS-750s rode on the LS-1000 frame.
+Base model | Use the LS-1000 model in Grove's pack; all LS-750s rode on the LS-1000 frame.
 Trucks | Use the AAR A in Monk's pack. The Blunt truck is interchangeable, but was not offered.
 Engine sounds | Any turbocharged inline six. The 539T and 606SC (when available) is valid but the 6-251 is recommended.
 Gauge cluster | All LS-750s use the floor stand. 
@@ -66,7 +66,7 @@ No survivors - the third and fourth Lima survivors are another LS-1000 and an LS
 
 Component | Model Equivalent
 -|-
-Base Model | Use the LS-800 model in Laz's pack.
+Base Model | Use the LS-800 model in Grove's pack
 Trucks | AAR A in Monk's pack. Bolster shared with Blunt truck, but not offered. 
 Engine Sounds | Any turbocharged inline six. The 539T and 606SC (when available) is valid but the 6-251 is recommended.
 Gauge cluster | Early and mid production LS-800s continued to use the floor stand. Late used the wall stand.
@@ -77,7 +77,7 @@ One survives... strangely enough, it's on Blunt trucks. Why? Well, I called John
 
 Component | Model Equivalent 
 -|-
-Base Model | LS-1000 model, in Laz's pack
+Base Model | LS-1000 model, in Grove's pack
 Trucks | AAR A in Monk's pack. Blunt truck fits but wasn't offered. 
 Engine Sounds | Any turbocharged 8 cylinder - 8-251F or the 608A. Take your pick. 
 Gauge cluster | Early production and mid production LS-1200s used the floor stand - the survivor has a floor stand, in fact. Late was wall-mounted.
@@ -95,11 +95,11 @@ hoh boy the NYC loved these things apparently - they were in revenue service wel
 
 Component | Model Equivalent 
 -|-
-Base Model | LRS-1200 model in Laz's pack.
+Base Model | LRS-1200 model, Grove's pack
 Trucks | AAR B, specifically the Westinghouse version in Laz's pack.
-Engine Sounds | Any turbocharged 8 cylinder - 8-251F or the 608A. Take your pick.
+Engine Sounds | Any turbocharged 8 cylinder - 8-251F or the 608A. Take your pick. Some units were repowered with 12-567C engines.
 Gauge cluster | All produced LRSes used the floor stand - however Lima-purchased wall stands for the second batch NYC ordered which Baldwin used for RS-12s and shutting down Lima locomotive production.
-Control Stand | XM-781 with 6SL brake equipment.
+Control Stand | XM-781 with 6SL brake equipment. Repowered units received an EMD Composite stand.
 
 
 ## Section 3: Transfers
@@ -116,7 +116,7 @@ no really theyre literally the exact same thing. LS-25M was PRR's designation fo
 
 Component | Model Equivalent
 -|-
-Base Model | LS-25, in Laz's pack
+Base Model | LS-25, Grove's pack
 Trucks | Either the Commonwealth C or Commonwealth A-1-A - whenever the latter releases. 
 Engine Sounds | Any turbocharged 8 cylinder - 8-251F or the 608A. Dual prime mover. 
 Gauge cluster | Transfer wall stand - it has it's own model due to the DPU nature.
