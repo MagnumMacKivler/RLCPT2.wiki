@@ -128,3 +128,9 @@ Control Stand | XM-781 with 24RL brake equipment, mounted Baldwin style - use th
 ### MU Socketry
 Lima exclusively used the Pyle National angled socket for all of their MU applications, as far as I'm aware. This angled plug is available in Grove's Propper Trains Parts Pack.
 Refer to [here](https://imgur.com/a/SUoiW49) for a sorta-kinda-mostly comprehensive guide to MU locations and styles. 
+
+For the switchers, options were available to interface with both ALCo-GE or EMD equipment. Plugs could be mounted on either just the rear or on both sides if the customer chose to equip a unit so. 
+
+For the road switchers, all units were only equipped with MU on the rear from the factory according to the NYC roster book. A number received retrofits for front MU ability, going off photos. 
+
+For the transfers, the above album makes a mention of 74v accessory sockets; this is incorrect. Those are the loop cable receptacles for the dynamic brakes. All LS-25s produced with MU received receptacles at both ends. 
