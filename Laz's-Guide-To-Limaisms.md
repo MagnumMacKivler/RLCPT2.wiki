@@ -58,7 +58,7 @@ Component | Model Equivalent
 Base model | Use the LS-1000 model in Laz's pack.
 Trucks | Use the AAR A in Monk's pack. Bolster shared with Blunt truck, but not offered.
 Engine sounds | The 8-251B is theoretically close but is a Vee engine. The BLW 608A is close as well, despite the difference in engine speeds. Use either.
-Gauge cluster | All LS-750s use the floor stand.
+Gauge cluster | All LS-1000s use the floor stand.
 Control Stand | XM-781 with 6SL brake equipment
 
 ### LS-800
