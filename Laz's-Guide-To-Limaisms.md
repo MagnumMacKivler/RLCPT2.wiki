@@ -96,7 +96,7 @@ hoh boy the NYC loved these things apparently - they were in revenue service wel
 Component | Model Equivalent 
 -|-
 Base Model | LRS-1200 model, Grove's pack
-Trucks | AAR B, specifically the Westinghouse version in Laz's pack.
+Trucks | AAR B, specifically the Westinghouse version in Grove's pack.
 Engine Sounds | Any turbocharged 8 cylinder - 8-251F or the 608A. Take your pick. Some units were repowered with 12-567C engines.
 Gauge cluster | All produced LRSes used the floor stand - however Lima-purchased wall stands for the second batch NYC ordered which Baldwin used for RS-12s and shutting down Lima locomotive production.
 Control Stand | XM-781 with 6SL brake equipment. Repowered units received an EMD Composite stand.
@@ -117,7 +117,7 @@ no really theyre literally the exact same thing. LS-25M was PRR's designation fo
 Component | Model Equivalent
 -|-
 Base Model | LS-25, Grove's pack
-Trucks | Either the Commonwealth C or Commonwealth A-1-A - whenever the latter releases. 
+Trucks | Either the Commonwealth C or Commonwealth A-1-A. Likely would use the Long variant. Grove's pack.
 Engine Sounds | Any turbocharged 8 cylinder - 8-251F or the 608A. Dual prime mover. 
 Gauge cluster | Transfer wall stand - it has it's own model due to the DPU nature.
 Control Stand | XM-781 with 24RL brake equipment, mounted Baldwin style - use the 6SL stand until the 24RL is available.
