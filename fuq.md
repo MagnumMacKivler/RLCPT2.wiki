@@ -1,7 +1,7 @@
-@name Magnums Intermodal Randomizer
+@name Magnums Intermodal Randomizer (Metaladon Hack)
 @inputs Units:array
 @outputs Flat89s:array
-@persist O:entity Automatic CarLength Brackets [BaseChance Flat89TypeChance Flat89Chance TwentyChance FortyChance FortyEightChance FiftyThreeChance SkinOverride]:table
+@persist O:entity Automatic CarLength Brackets [BaseChance Flat89TypeChance Flat89Chance TwentyChance FortyChance FortyEightChance FiftyThreeChance SkinOverride SpecInstr]:table
 @persist Height BaseSum Flat89TypeSum Flat89Sum TwentySum FortySum FortyEightSum FiftyThreeSum [Bottoms Bottoms2 Wells Flat89s FlatType F89L1]:array H Iteration E:entity ShortOverLongChance TripleHitchChance
 @trigger none
 
@@ -37,13 +37,13 @@ if(first() | dupefinished() | clk("reload")){
     #Container Length Probability Distributions. Each number represents the likelihood of picking a particular car length.
     #Actual Probability depends on the total sum of the numbers below. ("Marbles in a bag...")
     
-    BaseChance["Empty",number] = 1
-    BaseChance["1x20",number] = 2
-    BaseChance["2x20",number] = 8
-    BaseChance["40",number] = 8
-    BaseChance["45",number] = 2
-    BaseChance["48",number] = 8
-    BaseChance["53",number] = 8
+    BaseChance["Empty",number] = 0
+    BaseChance["1x20",number] = 0
+    BaseChance["2x20",number] = 30
+    BaseChance["40",number] = 0
+    BaseChance["45",number] = 0
+    BaseChance["48",number] = 0
+    BaseChance["53",number] = 0
     
     #Car Type Probabilities for 89' Flatcars
     
@@ -57,32 +57,32 @@ if(first() | dupefinished() | clk("reload")){
     
     #Load Probabilities for 89' Flatcars
     
-    Flat89Chance["Empty",number] = 1
-    Flat89Chance["1x20",number] = 1
-    Flat89Chance["2x20",number] = 4
-    Flat89Chance["1x40",number] = 4
-    Flat89Chance["48T",number] = 8
-    Flat89Chance["53T",number] = 8
+    Flat89Chance["Empty",number] = 0
+    Flat89Chance["1x20",number] = 0
+    Flat89Chance["2x20",number] = 20
+    Flat89Chance["1x40",number] = 0
+    Flat89Chance["48T",number] = 1
+    Flat89Chance["53T",number] = 1
     
     #Individual Container Types, works the same as the Length Probability Config
     
     #20'
     TwentyChance["Dryvan",number] = 16
-    TwentyChance["Opentop",number] = 1
-    TwentyChance["Flatrack",number] = 1
-    TwentyChance["Drybulk",number] = 2
-    TwentyChance["Tanker",number] = 4
-    #40'
+    TwentyChance["Opentop",number] = 0
+    TwentyChance["Flatrack",number] = 0
+    TwentyChance["Drybulk",number] = 0
+    TwentyChance["Tanker",number] = 0
+    #40
     FortyChance["Dryvan",number] = 16
-    FortyChance["Hicube",number] = 16
-    FortyChance["Opentop",number] = 1
-    FortyChance["Flatrack",number] = 1
+    FortyChance["Hicube",number] = 0
+    FortyChance["Opentop",number] = 0
+    FortyChance["Flatrack",number] = 0
     #48'
     FortyEightChance["Ribbed",number] = 1
-    FortyEightChance["Smooth",number] = 1
+    FortyEightChance["Smooth",number] = 0
     #53'
     FiftyThreeChance["Ribbed",number] = 1
-    FiftyThreeChance["Smooth",number] = 1
+    FiftyThreeChance["Smooth",number] = 0
     
     #Skin Overrides: Set to 0 to pick a random skin, otherwise forces the skin of all containers of that type to the specified number.
     
@@ -97,6 +97,30 @@ if(first() | dupefinished() | clk("reload")){
     SkinOverride["models/magtrains/intermodal/container_48_hc_smooth.mdl",number] = 0
     SkinOverride["models/magtrains/intermodal/container_53_hc.mdl",number] = 0
     SkinOverride["models/magtrains/intermodal/container_53_hc_smooth.mdl",number] = 0
+    
+    
+    #Additions by Met
+    
+    SpecInstr["models/magtrains/intermodal/container_20.mdl",table] = table(
+    array(1,"models/apl_base",6,"models/one_base",7,"models/msc_base",8,"models/safmarine_base"))
+    
+    function augSkin(ID, MDL:string){
+        
+        if(SkinOverride[MDL,number] != 0){
+            holoSkin(ID,SkinOverride[MDL,number])
+        }else{
+            R = randint(1,holoEntity(ID):getSkinCount() - 1 + SpecInstr[MDL,table]:count())
+            if(R <= holoEntity(ID):getSkinCount() - 1){
+                holoSkin(ID,R)
+            }else{
+                for(X = 1, SpecInstr[MDL,table][R-(holoEntity(ID):getSkinCount() - 1),array]:count()/2){
+                    holoEntity(ID):setSubMaterial(SpecInstr[MDL,table][R-(holoEntity(ID):getSkinCount() - 1),array][X*2-1,number],SpecInstr[MDL,table][R-(holoEntity(ID):getSkinCount() - 1),array][X*2,string])
+                }
+            }
+        }
+        
+    }
+    
     
     #Probability that, if needed, the randomizer will put a shorter container on top of a longer one.
     #Value is expressed as a Percent (%)!
@@ -246,11 +270,7 @@ if(clk("singlestack")){
                 Car = Wells[Iteration,entity]
                 Holo = holoCreate(H,Car:toWorld(vec(0,((random()>0.5)*2 - 1)*120,-24)),vec(1),(random()>0.5) ? Car:angles() : Car:toWorld(ang(0,180,0)),Color,CType)
                 holoParent(H,Car)
-                if(SkinOverride[Holo:model(),number]!=0){
-                    holoSkin(H,SkinOverride[Holo:model(),number])
-                }else{
-                    holoSkin(H,randint(1,Holo:getSkinCount() - 1))
-                }
+                augSkin(H,holoEntity(H):model())
                 holoBodygroup(H,1,1)
                 Bottoms[Iteration,entity] = Holo
                 H++
@@ -290,11 +310,7 @@ if(clk("singlestack")){
                 Car = Wells[Iteration,entity]
                 Holo = holoCreate(H,Car:toWorld(vec(0,120,-24)),vec(1),(random()>0.5) ? Car:angles() : Car:toWorld(ang(0,180,0)),Color,CType)
                 holoParent(H,Car)
-                if(SkinOverride[Holo:model(),number]!=0){
-                    holoSkin(H,SkinOverride[Holo:model(),number])
-                }else{
-                    holoSkin(H,randint(1,Holo:getSkinCount() - 1))
-                }
+                augSkin(H,holoEntity(H):model())
                 holoBodygroup(H,1,1)
                 Bottoms[Iteration,entity] = Holo
                 H++
@@ -329,11 +345,7 @@ if(clk("singlestack")){
                 Car = Wells[Iteration,entity]
                 Holo = holoCreate(H,Car:toWorld(vec(0,-120,-24)),vec(1),(random()>0.5) ? Car:angles() : Car:toWorld(ang(0,180,0)),Color,CType)
                 holoParent(H,Car)
-                if(SkinOverride[Holo:model(),number]!=0){
-                    holoSkin(H,SkinOverride[Holo:model(),number])
-                }else{
-                    holoSkin(H,randint(1,Holo:getSkinCount() - 1))
-                }
+                augSkin(H,holoEntity(H):model())
                 holoBodygroup(H,1,1)
                 Bottoms2[Iteration,entity] = Holo
                 H++
@@ -362,11 +374,7 @@ if(clk("singlestack")){
                 Car = Wells[Iteration,entity]
                 Holo = holoCreate(H,Car:toWorld(vec(0,0,-24)),vec(1),(random()>0.5) ? Car:angles() : Car:toWorld(ang(0,180,0)),Color,CType)
                 holoParent(H,Car)
-                if(SkinOverride[Holo:model(),number]!=0){
-                    holoSkin(H,SkinOverride[Holo:model(),number])
-                }else{
-                    holoSkin(H,randint(1,Holo:getSkinCount() - 1))
-                }
+                augSkin(H,holoEntity(H):model())
                 holoBodygroup(H,1,1)
                 Bottoms[Iteration,entity] = Holo
                 H++
@@ -376,11 +384,7 @@ if(clk("singlestack")){
                 Car = Wells[Iteration,entity]
                 Holo = holoCreate(H,Car:toWorld(vec(0,0,-24)),vec(1),(random()>0.5) ? Car:angles() : Car:toWorld(ang(0,180,0)),Color,"models/magtrains/intermodal/container_45_hc.mdl")
                 holoParent(H,Car)
-                if(SkinOverride[Holo:model(),number]!=0){
-                    holoSkin(H,SkinOverride[Holo:model(),number])
-                }else{
-                    holoSkin(H,randint(1,Holo:getSkinCount() - 1))
-                }
+                augSkin(H,holoEntity(H):model())
                 holoBodygroup(H,1,1)
                 Bottoms[Iteration,entity] = Holo
                 H++
@@ -395,11 +399,7 @@ if(clk("singlestack")){
                 Car = Wells[Iteration,entity]
                 Holo = holoCreate(H,Car:toWorld(vec(0,0,-24)),vec(1),(random()>0.5) ? Car:angles() : Car:toWorld(ang(0,180,0)),vec(255),CType)
                 holoParent(H,Car)
-                if(SkinOverride[Holo:model(),number]!=0){
-                    holoSkin(H,SkinOverride[Holo:model(),number])
-                }else{
-                    holoSkin(H,randint(1,Holo:getSkinCount() - 1))
-                }
+                augSkin(H,holoEntity(H):model())
                 holoBodygroup(H,1,1)
                 Bottoms[Iteration,entity] = Holo
                 H++
@@ -414,11 +414,7 @@ if(clk("singlestack")){
                 Car = Wells[Iteration,entity]
                 Holo = holoCreate(H,Car:toWorld(vec(0,0,-24)),vec(1),(random()>0.5) ? Car:angles() : Car:toWorld(ang(0,180,0)),vec(255),CType)
                 holoParent(H,Car)
-                if(SkinOverride[Holo:model(),number]!=0){
-                    holoSkin(H,SkinOverride[Holo:model(),number])
-                }else{
-                    holoSkin(H,randint(1,Holo:getSkinCount() - 1))
-                }
+                augSkin(H,holoEntity(H):model())
                 holoBodygroup(H,1,1)
                 Bottoms[Iteration,entity] = Holo
                 H++
@@ -525,11 +521,7 @@ if(clk("singlestack")){
                 Car = Wells[Iteration,entity]
                 Holo = holoCreate(H,Car:toWorld(vec(0,0,-24+Bottoms[Iteration,entity]:boxSize():z() - 0.5)),vec(1),(random()>0.5) ? Car:angles() : Car:toWorld(ang(0,180,0)),Color,CType)
                 holoParent(H,Car)
-                if(SkinOverride[Holo:model(),number]!=0){
-                    holoSkin(H,SkinOverride[Holo:model(),number])
-                }else{
-                    holoSkin(H,randint(1,Holo:getSkinCount() - 1))
-                }
+                augSkin(H,holoEntity(H):model())
                 holoBodygroup(H,1,1)
                 H++
                 
@@ -538,11 +530,7 @@ if(clk("singlestack")){
                 Car = Wells[Iteration,entity]
                 Holo = holoCreate(H,Car:toWorld(vec(0,0,-24+Bottoms[Iteration,entity]:boxSize():z() - 0.5)),vec(1),(random()>0.5) ? Car:angles() : Car:toWorld(ang(0,180,0)),Color,"models/magtrains/intermodal/container_45_hc.mdl")
                 holoParent(H,Car)
-                if(SkinOverride[Holo:model(),number]!=0){
-                    holoSkin(H,SkinOverride[Holo:model(),number])
-                }else{
-                    holoSkin(H,randint(1,Holo:getSkinCount() - 1))
-                }
+                augSkin(H,holoEntity(H):model())
                 holoBodygroup(H,1,1)
                 Bottoms[Iteration,entity] = Holo
                 H++
@@ -561,11 +549,7 @@ if(clk("singlestack")){
                 Car = Wells[Iteration,entity]
                 Holo = holoCreate(H,Car:toWorld(vec(0,0,-24+Bottoms[Iteration,entity]:boxSize():z() - 0.5)),vec(1),(random()>0.5) ? Car:angles() : Car:toWorld(ang(0,180,0)),vec(255),CType)
                 holoParent(H,Car)
-                if(SkinOverride[Holo:model(),number]!=0){
-                    holoSkin(H,SkinOverride[Holo:model(),number])
-                }else{
-                    holoSkin(H,randint(1,Holo:getSkinCount() - 1))
-                }
+                augSkin(H,holoEntity(H):model())
                 holoBodygroup(H,1,1)
                 H++
                 break
@@ -583,11 +567,7 @@ if(clk("singlestack")){
                 Car = Wells[Iteration,entity]
                 Holo = holoCreate(H,Car:toWorld(vec(0,0,-24+Bottoms[Iteration,entity]:boxSize():z() - 0.5)),vec(1),(random()>0.5) ? Car:angles() : Car:toWorld(ang(0,180,0)),vec(255),CType)
                 holoParent(H,Car)
-                if(SkinOverride[Holo:model(),number]!=0){
-                    holoSkin(H,SkinOverride[Holo:model(),number])
-                }else{
-                    holoSkin(H,randint(1,Holo:getSkinCount() - 1))
-                }
+                augSkin(H,holoEntity(H):model())
                 holoBodygroup(H,1,1)
                 H++
                 break
@@ -723,11 +703,7 @@ if(clk("singlestack")){
                 Car = Flat89s[Iteration,entity]
                 Holo = holoCreate(H,Car:toWorld(vec(0,-260-132,11)),vec(1),(random()>0.5) ? Car:angles() : Car:toWorld(ang(0,180,0)),Color,CType)
                 holoParent(H,Car)
-                if(SkinOverride[Holo:model(),number]!=0){
-                    holoSkin(H,SkinOverride[Holo:model(),number])
-                }else{
-                    holoSkin(H,randint(1,Holo:getSkinCount() - 1))
-                }
+                augSkin(H,holoEntity(H):model())
                 holoBodygroup(H,1,1)
                 H++
                 break
@@ -762,11 +738,7 @@ if(clk("singlestack")){
                 Car = Flat89s[Iteration,entity]
                 Holo = holoCreate(H,Car:toWorld(vec(0,-260+132,11)),vec(1),(random()>0.5) ? Car:angles() : Car:toWorld(ang(0,180,0)),Color,CType)
                 holoParent(H,Car)
-                if(SkinOverride[Holo:model(),number]!=0){
-                    holoSkin(H,SkinOverride[Holo:model(),number])
-                }else{
-                    holoSkin(H,randint(1,Holo:getSkinCount() - 1))
-                }
+                augSkin(H,holoEntity(H):model())
                 holoBodygroup(H,1,1)
                 #Bottoms[Iteration,entity] = Holo
                 H++
@@ -801,11 +773,7 @@ if(clk("singlestack")){
                 Car = Flat89s[Iteration,entity]
                 Holo = holoCreate(H,Car:toWorld(vec(0,-260-132,11)),vec(1),(random()>0.5) ? Car:angles() : Car:toWorld(ang(0,180,0)),Color,CType)
                 holoParent(H,Car)
-                if(SkinOverride[Holo:model(),number]!=0){
-                    holoSkin(H,SkinOverride[Holo:model(),number])
-                }else{
-                    holoSkin(H,randint(1,Holo:getSkinCount() - 1))
-                }
+                augSkin(H,holoEntity(H):model())
                 holoBodygroup(H,1,1)
                 #Bottoms2[Iteration,entity] = Holo
                 H++
@@ -834,11 +802,7 @@ if(clk("singlestack")){
                 Car = Flat89s[Iteration,entity]
                 Holo = holoCreate(H,Car:toWorld(vec(0,-272,11)),vec(1),(random()>0.5) ? Car:angles() : Car:toWorld(ang(0,180,0)),Color,CType)
                 holoParent(H,Car)
-                if(SkinOverride[Holo:model(),number]!=0){
-                    holoSkin(H,SkinOverride[Holo:model(),number])
-                }else{
-                    holoSkin(H,randint(1,Holo:getSkinCount() - 1))
-                }
+                augSkin(H,holoEntity(H):model())
                 holoBodygroup(H,1,1)
                 #Bottoms[Iteration,entity] = Holo
                 H++
@@ -994,11 +958,7 @@ if(clk("singlestack")){
                 Car = Flat89s[Iteration,entity]
                 Holo = holoCreate(H,Car:toWorld(vec(0,260+132,11)),vec(1),(random()>0.5) ? Car:angles() : Car:toWorld(ang(0,180,0)),Color,CType)
                 holoParent(H,Car)
-                if(SkinOverride[Holo:model(),number]!=0){
-                    holoSkin(H,SkinOverride[Holo:model(),number])
-                }else{
-                    holoSkin(H,randint(1,Holo:getSkinCount() - 1))
-                }
+                augSkin(H,holoEntity(H):model())
                 holoBodygroup(H,1,1)
                 #Bottoms[Iteration,entity] = Holo
                 H++
@@ -1034,11 +994,7 @@ if(clk("singlestack")){
                 Car = Flat89s[Iteration,entity]
                 Holo = holoCreate(H,Car:toWorld(vec(0,260+132,11)),vec(1),(random()>0.5) ? Car:angles() : Car:toWorld(ang(0,180,0)),Color,CType)
                 holoParent(H,Car)
-                if(SkinOverride[Holo:model(),number]!=0){
-                    holoSkin(H,SkinOverride[Holo:model(),number])
-                }else{
-                    holoSkin(H,randint(1,Holo:getSkinCount() - 1))
-                }
+                augSkin(H,holoEntity(H):model())
                 holoBodygroup(H,1,1)
                 #Bottoms[Iteration,entity] = Holo
                 H++
@@ -1073,11 +1029,7 @@ if(clk("singlestack")){
                 Car = Flat89s[Iteration,entity]
                 Holo = holoCreate(H,Car:toWorld(vec(0,260-132,11)),vec(1),(random()>0.5) ? Car:angles() : Car:toWorld(ang(0,180,0)),Color,CType)
                 holoParent(H,Car)
-                if(SkinOverride[Holo:model(),number]!=0){
-                    holoSkin(H,SkinOverride[Holo:model(),number])
-                }else{
-                    holoSkin(H,randint(1,Holo:getSkinCount() - 1))
-                }
+                augSkin(H,holoEntity(H):model())
                 holoBodygroup(H,1,1)
                 #Bottoms2[Iteration,entity] = Holo
                 H++
@@ -1106,11 +1058,7 @@ if(clk("singlestack")){
                 Car = Flat89s[Iteration,entity]
                 Holo = holoCreate(H,Car:toWorld(vec(0,272,11)),vec(1),(random()>0.5) ? Car:angles() : Car:toWorld(ang(0,180,0)),Color,CType)
                 holoParent(H,Car)
-                if(SkinOverride[Holo:model(),number]!=0){
-                    holoSkin(H,SkinOverride[Holo:model(),number])
-                }else{
-                    holoSkin(H,randint(1,Holo:getSkinCount() - 1))
-                }
+                augSkin(H,holoEntity(H):model())
                 holoBodygroup(H,1,1)
                 #Bottoms[Iteration,entity] = Holo
                 H++
