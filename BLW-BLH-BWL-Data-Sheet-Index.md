@@ -88,7 +88,7 @@ Baldwin realized that the VO series, while promising, had some serious limitatio
 608NA power: 
 
 * DRX-6-4-2000 ("Janus") `[1946] Extremely cursed passenger babyface. Single-handledly ruined dual cabs in the US forever.`
-* DR-6-4-2000 `[1947] Dual-engine single cab passenger babyface. Equally horrible as the above. Included B units.`
+* DR-6-4-2000 `[1947] Dual-engine single cab passenger babyface. Equally horrible as the above.`
 
 ### Third Gen Equipment
 As luck would have it, "Something Better" proved to manifest itself in 1947 with the development of the 2000 series engine, a powerplant roughly analogous to the Alco 244 in power ratings and rated speed but with a reliable alternative already out allowing for a reasonably-paced development cycle - not unlike the 251. Unfortunately, it wasn't to be - the Westinghouse VP takeover led to the cancellation of the 2000 series, the unsuccessful dead-end development of an opposed piston known as the 547, and the merger of Lima-Hamilton. Also following the merger, model designations changed and Baldwin implemented the Standard series featuring post-steam era simplified model designations. All models not otherwise indicated use the 600A, with the exception of the S8, which omitted the A to indicate naturally-aspirated. 
