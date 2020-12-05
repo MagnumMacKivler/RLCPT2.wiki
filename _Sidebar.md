@@ -3,7 +3,7 @@
 * [ALCO & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/ALCO-MLW-BBD-Data-Sheet-Index)
 * [Baldwin & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/BLW-BLH-BWL-Data-Sheet-Index)
 * Brookville
-* [Bryansk Machine-Building Plant (БМЗ)](https://github.com/MagnumMacKivler/RLCPT2/wiki/BMZ-Data-Sheet-Index)
+* [БМЗ](https://github.com/MagnumMacKivler/RLCPT2/wiki/BMZ-Data-Sheet-Index)
 * [EMD & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/EMC-EMD-GMDD-EMC-Data-Sheet-Index)
 * [FM & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/FM-CLC-Data-Sheet-Index)
 * [General Electric](https://github.com/MagnumMacKivler/RLCPT2/wiki/General-Electric-Data-Sheets)
