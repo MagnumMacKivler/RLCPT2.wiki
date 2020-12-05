@@ -29,7 +29,7 @@ The main products of the current enterprise are shunting and mainline diesel loc
 
 **Soviet Times:**
 
-* TEM1/TEM2/TEM2T (Tropical)
+* TEM1/[TEM2A](https://github.com/MagnumMacKivler/RLCPT2/wiki/TEM2A)/TEM2T (Tropical)
 * TEM2M
 * TEM2T (Upgraded with better brakes)
 * TEM2U/TEM2US/TEM2UM
