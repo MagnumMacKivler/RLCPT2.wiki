@@ -1,13 +1,13 @@
 ![BN 375 Sits Empty](http://s3.amazonaws.com/rrpa_photos/121092/BN%20375.jpg)
 BN SW1000 #375 Sits alone in Lincoln, Nebraska, Sept 7th 1975. Photo by Ron Hawkins.
 
-The SW1000 is the 1000-Horsepower cousin to the popular SW1500.
+The SW1000 is the 1000-Horsepower cousin to the popular [SW1500](https://github.com/MagnumMacKivler/RLCPT2/wiki/SW1500).
 
 ## PT-Specific Information 
 
 General Info | -
 -|-
-Prime Mover | 8-Cylinder EMD 645E
+Prime Mover | EMD 8-645E
 Horsepower | 1,000
 Truck Type | AAR Type A
 Axles | 4
@@ -15,7 +15,7 @@ Traction Motors | 4
 Minimum Weight | 230,000 lbs 
 Maximum Weight | 255,000 lbs ⚠
 Model Base Speed | 45 MPH 
-Top Speed | 45(1) MPH 
+Top Speed | 45 MPH (1)
 
 ---
 
