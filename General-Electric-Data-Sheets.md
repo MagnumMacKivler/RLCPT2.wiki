@@ -52,7 +52,7 @@ Dash 8 Series
 Dash 9 Series/AC Series
 * Dash 9-40B (B40-9) 📄
 * Dash 9-40C/Dash 9-40CW (C40-9/C40-9W)
-* Dash 9-44C/Dash 9-44CW (C44-9📄/C44-9W)
+* [Dash 9-44C/Dash 9-44CW (C44-9📄/C44-9W)](https://github.com/MagnumMacKivler/RLCPT2/wiki/DASH-9-44C)
 * [AC4400CW](https://github.com/MagnumMacKivler/RLCPT2/wiki/AC4400CW)
 * AC6000CW
 
