@@ -47,7 +47,7 @@ Load Ramp Speed | 2 Amps/Tick ⚠
 TM Overload Protection | No
 Starter Mode | Manual Primer, Manual Start
 Air Brake Schedule | 26NL
-Compressor CFM | 255 (Gardner Denver WXO @ 800 RPM )
+Compressor CFM | 255 (Gardner Denver WBO @ 800 RPM )
 Main Reservoir Volume | 28 Cu.Ft ⚠
 ---
 
