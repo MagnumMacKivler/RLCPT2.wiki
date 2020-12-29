@@ -54,7 +54,7 @@ Main Reservoir Volume | 35 Cu.Ft ⚠
 
 ⚠: Not Verified or Educated Guess
 
-(1) GE lists the GEVO-12's HP for traction at 4365 as of 2016, earlier manuals list it at 4390. Gross HP is 4500. A data sheet I found rates the ES44AH's HP ratings as this: 4595 gross, 4445 for traction, and 4178 at the rail.
+(1) GE lists the GEVO-12's HP for traction at 4365 as of 2016, earlier manuals list it at 4390. Other sources describe the ES44AH's HP ratings as 4445 for traction and 4178 at the rail.
 
 (2) Could be ordered with GE's High Adhesion truck.
 
