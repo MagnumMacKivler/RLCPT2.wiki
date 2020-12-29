@@ -59,7 +59,7 @@ Dash 9 Series/AC Series
 Evolution Series (Gevo)
 * ES40DC
 * ES44DC
-* ES44AC
+* [ES44AC](https://github.com/MagnumMacKivler/RLCPT2/wiki/ES44AC)
 * ES44C4
 * ET44AC
 * ET44C4
