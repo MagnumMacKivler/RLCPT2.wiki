@@ -1,0 +1,67 @@
+The GE Evolution series is GE's answer to EPA's Tier 2 emissions standards, and the locomotives that make up it need no introduction. They are the most successful freight locomotives in U.S. history. As of 2019, over 5000 units in the series have been made for railroads worldwide. 
+ 
+The ET44AC is a Tier 4 compliant ES44AC.
+
+## PT-Specific Information 
+
+General Info | -
+-|-
+Prime Mover | GE-GEVO-12
+Horsepower | 4400 (1)
+Truck Type | GE High Adhesion (2)
+Axles | 6
+Traction Motors | 6
+Minimum Weight | 410,000 lbs
+Maximum Weight | 432,000 lbs
+Model Base Speed | 75 MPH
+Top Speed | 75 MPH 
+
+---
+
+Electrical System | -
+-|-
+Generator Max Current | 6676.3 Amps (3)(4) ⚠
+Max Traction Motor (TM) Current | 1380 (3)(5) Amps
+Max Continuous TM Current | 1120 (3)(5) Amps
+Traction Motor Type | AC
+Factor of Adhesion | 43.62% ⚠
+Transition Mode | Automatic, no selector 
+Transition Groups | 1 
+Transition Shunts | 1
+Generator Transition | Yes
+Traction Control | Electronic Traction Control
+Dynamic Braking (DB) Mode (if used) | Electrical Blowers
+DB Max Current | 1120 Amps ⚠
+DB Max Continuous Current | 1120 Amps ⚠
+Blended Braking | No
+
+---
+
+Miscellaneous | -
+-|-
+Head-End Power (HEP) | No 
+HEP Power Consumption | N/A
+HEP Standby/Run Mode | N/A
+Load Ramp Speed | 3 Amps/Tick ⚠
+TM Overload Protection | Yes
+Starter Mode | Automatic Start
+Air Brake Schedule | 26-L
+Compressor CFM | 202.5 (Wabco [3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 900 RPM) (6)
+Main Reservoir Volume | 35 Cu.Ft ⚠
+---
+
+### Notes
+
+⚠: Not Verified or Educated Guess
+
+(1) GE lists the GEVO-12's HP for traction at 4365 as of 2016, earlier manuals list it at 4390.
+
+(2) Could also be ordered with a Self-Steering truck, which would supposedly reduce wear on the wheels.
+
+(3) Current listings are an approximation of the AC4400CW's GMG192 alternator. The Evolution series uses the 5GMG206A alternator instead.
+
+(4) AC electrical gear is three-phase. Values shown here is for a single phase; the value used by RLC PT2 should be 3 times the value shown.
+
+(5) The ET44AC uses 5GEB132B traction motors, which are a modified version of the AC4400CW's 5GEB13 traciton motors. Listed ratings are for the GE 5GEB22, which is similar.
+
+(6) GE lists the ET44AC's max engine RPM at 900.
