@@ -54,7 +54,7 @@ Main Reservoir Volume | 35 Cu.Ft ⚠
 
 ⚠: Not Verified or Educated Guess
 
-(1) Listed horsepower for traction is 3990, earlier it was listed at 3965. Gross HP is 4100.
+(1) Listed horsepower for traction is 3990, earlier it was listed at 3965.
 
 (2) Could also be ordered with a Self-Steering truck, which would supposedly reduce wear on the wheels.
 
