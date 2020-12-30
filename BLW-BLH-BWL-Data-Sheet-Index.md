@@ -3,7 +3,9 @@
 ## BLW/BLH Corporate "History"
 baldwin locomotive works made locomotives from the mid 1800s to the mid 1900s, competing primarily with alco, lima, fairbanks-m'orse, general motors oldsmobile division and, curiously, baldwin locomotive works. they ate lima, pranked fm, promptly got dunked on by alco and then when they went to make their own high-speed v12/v16 high horsepower vee engine, westinghouse bought a 20% stake, installed new VPs and told engineering that if they didn't support New And Cool opposed piston engines they would, and i quote, "come down with a mysterious and crippling case of nojobitis." as it would so turn out this was actually a ploy by FM to erase competition, however this caused baldwin to implode _so_ hard it brought down westinghouse overnight and nearly killed FM from the resulting sinkhole. 
 
-while the vast majority of baldwin corporate history is Bland and/or Boring, in the late 1920s they made eddystone which for its entire unfortunate and miserably expensive existance was the largest factory in the world. however something baldwin man didnt plan for is that keeping the lights on in an indoors version of rhode island is expensive to the point of freaking out and trying to buy companies just to fill up the floor space, and that GE is a time travelling goon who stole all the good luck and thus baldwin was poised to have the most production capacity out of any locomotive builder _ever_ literally right before the great depression hit and ruined Everything. ergo despite eventually debugging the only engine they managed to put out after 1945 and respectable sales and production numbers, they couldn't pull off a lima via low-volume high-efficiency and became unable to justify the continued existance of the locomotive department. they exited the gmod trainbuild market in 1956 when their computer couldnt run source sdk 2007 anymore and westinghouse had Freaked Out(tm) leaving only GE, who was Uncool and Expensive at this time, and baldwin imploded proper circa 1960 after burning all of their records out of spite for future locomotive modellers. various outfits continued to sell spare parts until 1991.
+baldwin history more or less got started when matthais baldwin stole the idea of steam engines from god himself. his facilities eventually managed to produce more locomotives than everyone else forever, and in the first decade of the 1900s his company decided to buy a shitload of land and move a significant fraction of pennsylvania indoors so they could make even _more_ locomotives just to flex on alco harder. this became known as Eddystone, as it was in Eddystone. it was completed and opened with the old shops shut down right on schedule for the entire us economy to explode in the late 20s. after going bankrupt then going unbankrupt throughout the 30s, it became readily apparent that keeping the lights on in indoors rhode island is expensive to the point of freaking out and trying to buy companies just to fill up the floor space. things that also didnt help: the WPB locking in the VO design when it was only halfway debugged, questionable combustion chamber theory, a president who was so god damned lazy he sold out and fucked over blw's future, misguided mergers, westinghouse freaking out and trying to copy fm, westinghouse freaking out and trying to leave, incompatible mu equipment and several big-ticket wunderwaffen innovations instead of focusing on making a Genuinely Good Product. ergo despite eventually debugging the only engine they managed to put out after 1945 (thanks westinghouse :^) ) and respectable sales and production numbers, they couldn't pull off a lima via low-volume high-efficiency and became unable to justify the continued existance of the locomotive department, even in the face of continued orders. they exited the gmod trainbuild market in 1956 when their computer couldnt run source sdk 2007 anymore, and baldwin imploded proper circa 1960 after burning all of their records out of spite for future locomotive modellers. 
+
+ironically the acquisition of Lima gave baldwin one Mr Rentschler, who did his best despite everything and after blw/blhs inevitable explosion continued to sell renewal parts until 1991 as the baldwin-hamilton company. 
 
 spellcheck/autocorrecting my articles instead of making a Proper Description makes you gay. wrong photos makes you double gay. 
 reformatted 2/21/20 because i dont want to work on the commonwealth passenger A-1-A and to update to other page standards. 
@@ -80,18 +82,18 @@ Baldwin realized that the VO series, while promising, had some serious limitatio
 608SC power: 
 
 * [DR-12-8-3000 ("Centipede")](https://github.com/MagnumMacKivler/RLCPT2/wiki/DR-12-8-1500-2) `[1945] Like a BLW-6000 but with 2 608SCs instead of 8 408s`
-* DR-4-4-1500 `[1947] Freight babyface. Hilariously terrible. Included B units.`
+* DR-4-4-1500 `[1947] Freight babyface. Hilariously terrible - the prototypes were electrical fire nightmares. Included B units.`
 * [DR-6-4-1500](https://github.com/MagnumMacKivler/RLCPT2/wiki/DR-6-4-1500) `[1947] Passenger babyface. Also hilariously terrible. Included B units.`
 * DR-4-4-1500 `[1949] Freight sharknose. Marginally more popular than the babyface equivalent. Included B units.`
 * DR-4-4-1600 `[1950] Freight sharknose. Proto-RF-16 before the post-BLH model rename.` 
 
 608NA power: 
 
-* DRX-6-4-2000 ("Janus") `[1946] Extremely cursed passenger babyface. Single-handledly ruined dual cabs in the US forever.`
+* DRX-6-4-2000 ("Janus") `[1946] Extremely cursed passenger babyface. Single-handledly ruined dual cabs in the US forever. DPM.`
 * DR-6-4-2000 `[1947] Dual-engine single cab passenger babyface. Equally horrible as the above.`
 
 ### Third Gen Equipment
-As luck would have it, "Something Better" proved to manifest itself in 1947 with the development of the 2000 series engine, a powerplant roughly analogous to the Alco 244 in power ratings and rated speed but with a reliable alternative already out allowing for a reasonably-paced development cycle - not unlike the 251. Unfortunately, it wasn't to be - the Westinghouse VP takeover led to the cancellation of the 2000 series, the unsuccessful dead-end development of an opposed piston known as the 547, and the merger of Lima-Hamilton. Also following the merger, model designations changed and Baldwin implemented the Standard series featuring post-steam era simplified model designations. All models not otherwise indicated use the 600A, with the exception of the S8, which omitted the A to indicate naturally-aspirated. 
+As luck would have it, "Something Better" proved to manifest itself in 1947 with the development of the 2000 series engine, a powerplant roughly analogous to the Alco 244 in power ratings and rated speed but with a reliable alternative already out allowing for a reasonably-paced development cycle - not unlike the 251. Unfortunately, it wasn't to be - the Westinghouse VP ""takeover"" led to the cancellation of the 2000 series, the unsuccessful dead-end development of an opposed piston known as the 547, and the merger of Lima-Hamilton. BLH would attempt to procure higher horsepower engines from MAN in Germany in 1952, with power ratings of 3500/1750 for V16/I8 variants, however these orders were cancelled in 1954 when the deteriorating production situation became clear. Also following the merger, model designations changed and Baldwin implemented the Standard series featuring post-steam era simplified model designations. All models not otherwise indicated use the 600A, with the exception of the S8, which omitted the A to indicate naturally-aspirated. 
 
 **Switchers**
 * S8 `[1951] Replaced the DS-4-4-750. Used a 606 engine. Includes B units.`
@@ -110,13 +112,15 @@ As luck would have it, "Something Better" proved to manifest itself in 1947 with
 
 **Road Locomotives**
 * RF-16 `[1951] Updated, uprated, de-horribled freight cab. Actually sold decently for once. Includes B units.`
-* RF-615E `[1953] Export cab unit. Slightly derated to 1500hp.`
-* RP-210 `[1956] Used a german-built engine. Diesel-hydraulic shitpost passenger power built for the NYC.`
+* RF-615E `[1953] Export cab unit. Slightly derated to 1500hp by request.`
+* RP-210 `[1956] Used a German-built engine. Diesel-hydraulic passenger power built for the NYC and NH.`
 
 
 sources:
 
 Kirkland, J F. (1983). _Dawn of the Diesel Age: The History of the Diesel Locomotive in America._ Interurban Press.
+
+Dolzall, Gary W and Stephen F. (1984). _Diesels from Eddystone: The Story of Baldwin Diesel Locomotives_ Kalmbach Books. 
 
 lots of stuff from http://baldwindiesels.railfan.net/ - includes its own sources if youre really curious
 
