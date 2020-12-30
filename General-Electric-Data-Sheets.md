@@ -50,19 +50,19 @@ Dash 8 Series
 * Dash 8-44C📄/Dash 8-44CW (C44-8📄/C44-8W)
 
 Dash 9 Series/AC Series
-* Dash 9-40B (B40-9) 📄
-* Dash 9-40C/Dash 9-40CW (C40-9/C40-9W)
+* [Dash 9-40B (B40-9) 📄](https://github.com/MagnumMacKivler/RLCPT2/wiki/DASH-9-40B)
+* [Dash 9-40C/Dash 9-40CW (C40-9/C40-9W)](https://github.com/MagnumMacKivler/RLCPT2/wiki/DASH-9-40C)
 * [Dash 9-44C/Dash 9-44CW (C44-9📄/C44-9W)](https://github.com/MagnumMacKivler/RLCPT2/wiki/DASH-9-44CW)
 * [AC4400CW](https://github.com/MagnumMacKivler/RLCPT2/wiki/AC4400CW)
-* AC6000CW
+* [AC6000CW](https://github.com/MagnumMacKivler/RLCPT2/wiki/AC6000CW)
 
 Evolution Series (Gevo)
-* ES40DC
+* [ES40DC](https://github.com/MagnumMacKivler/RLCPT2/wiki/ES40DC)
 * [ES44DC](https://github.com/MagnumMacKivler/RLCPT2/wiki/ES44DC)
 * [ES44AC](https://github.com/MagnumMacKivler/RLCPT2/wiki/ES44AC) and [ES44AH](https://github.com/MagnumMacKivler/RLCPT2/wiki/ES44AH)
 * [ES44C4](https://github.com/MagnumMacKivler/RLCPT2/wiki/ES44C4)
 * [ET44AC](https://github.com/MagnumMacKivler/RLCPT2/wiki/ET44AC)
-* ET44C4
+* [ET44C4](https://github.com/MagnumMacKivler/RLCPT2/wiki/ET44C4)
 
 Export Universal Series
 * UD18
