@@ -1,4 +1,4 @@
-The B40-9 is a 4000 horsepower mainline freight locomotive catalogued by GE Transportation. There were no examples built for this locomotive. However the data available allows for an accurate depiction of what its specifications would have been.
+The DASH 9-40B (B40-9) is a 4000 horsepower mainline freight locomotive catalogued by GE Transportation. There were no examples built for this locomotive. However the data available allows for an accurate depiction of what its specifications would have been.
 
 ## PT-Specific Information 
 
