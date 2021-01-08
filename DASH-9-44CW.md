@@ -9,7 +9,7 @@ In appearance, it is nearly identical to the AC4400CW, with the main difference 
 
 The C44-9W was produced from 1993 until 2004 when it was outlawed by Tier 2 emissions and replaced by the [ES44DC](https://github.com/MagnumMacKivler/RLCPT2/wiki/ES44DC). Notable purchasers of the C44-9W were BNSF (with nearly half of all locomotives built at 1,697), Canadian National (203), Chicago & North Western (130), Southern Pacific (101), Santa Fe (100), and the Australian iron ore hauler Pilbara Rail (72). 
 
-BC Rail and Canadian National had purchased 4 and 22 locomotives respectively that were called C44-9WLs. The C44-9WL locomotives had a different shaped, 4 window Canadian style safety cab similar to the [C40-8M](https://github.com/MagnumMacKivler/RLCPT2/wiki/DASH 8-40C) with a high mounted bell; there are no other cosmetic, nor mechanical or electrical differences from a normal C44-9W. 
+BC Rail and Canadian National had purchased 4 and 22 locomotives respectively that were called C44-9WLs. The C44-9WL locomotives had a different shaped, 4 window Canadian style safety cab similar to the [C40-8M](https://github.com/MagnumMacKivler/RLCPT2/wiki/DASH-8-40C) with a high mounted bell; there are no other cosmetic, nor mechanical or electrical differences from a normal C44-9W. 
 
 ![C44-9WL](https://i.imgur.com/Y1TQGBf.jpg)
 _A friendly engineer says hi onboard BC Rail (now owned by Canadian National) 4644 on March 4th, 2018 in Tolono, IL. The features of the C44-9WL are prevalent compared to a normal Dash 9 widecab. Photo credit Jackson Vandeventer_
