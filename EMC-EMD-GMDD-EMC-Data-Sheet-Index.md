@@ -13,7 +13,7 @@ Switchers (Incomplete)
 * SW7
 * SW8
 * SW9
-* SW1200
+* [SW1200](https://github.com/MagnumMacKivler/RLCPT2/wiki/SW1200)
 * [SW900](https://github.com/MagnumMacKivler/RLCPT2/wiki/SW900)
 * [SW1500](https://github.com/MagnumMacKivler/RLCPT2/wiki/SW1500)
 * [SW1000](https://github.com/MagnumMacKivler/RLCPT2/wiki/EMD-SW1000)
