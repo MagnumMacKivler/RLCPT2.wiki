@@ -1,6 +1,8 @@
-The DASH 9-44CW is another 4400 horsepower mainline freight locomotive built by GE Transportation. Like it's AC alternative, the AC4400CW, it has seen a successful run, with 3,668 units being produced for railroad usage.
+The DASH 9-44CW is another 4400 horsepower mainline freight locomotive built by GE Transportation. Like it's AC alternative, the [AC4400CW](https://github.com/MagnumMacKivler/RLCPT2/wiki/AC4400CW), it has seen a successful run, with 3,668 units being produced for railroad usage.
 
 In appearance, it is nearly identical to the AC4400CW, with the main difference being the location of the air conditioner. Instead of being located underneath the cab of the locomotive, it's placed behind it. It also features a modified version of GE's 752 traction motor, the 752AH.
+
+A 4,000hp sibling, the [C40-9/C40-9W](https://github.com/MagnumMacKivler/RLCPT2/wiki/DASH-9-40C), was also offered at the time. 
 
 ## PT-Specific Information 
 
