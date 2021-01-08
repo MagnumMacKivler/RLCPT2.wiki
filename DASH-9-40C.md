@@ -4,7 +4,9 @@ _An NS C40-9 leads a Roadrailer train through Mableton, GA on May 21st, 2014; it
 
 The DASH 9-40C (C40-9) and its widecab variant, the DASH 9-40CW (C40-9W), is a 4000 horsepower mainline freight locomotive built by GE Transportation. It's a derated version of the [DASH 9-44CW (C44-9W)](https://github.com/MagnumMacKivler/RLCPT2/wiki/DASH-9-44CW) with an optional standard cab or comfort cab. All models were purchased by Norfolk Southern and totaled 125 standard cab builds and 1,090 widecab builds.
 
-The C40-9W is visually identical to the C44-9W; the only differences lie within the electrical system and the optional standard cab. 
+The C40-9W is visually identical to the C44-9W; the only differences lie within the computer controls for output. 
+
+Norfolk Southern believed at the time of purchase that a derated locomotive would be more reliable and fuel efficient; NS has since changed their philosophy, and have changed the computer controls on all wide cabs to output 4400 horsepower, citing no significant difference from a normal Dash 9. Standard cabs C40-9s have since been rebuilt between 2016-2018 into AC traction wide cabs with improved emissions compliance. 
 
 ## PT-Specific Information 
 
