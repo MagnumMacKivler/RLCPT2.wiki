@@ -1,4 +1,6 @@
-*INSERT PICTURE HERE!!! :)*
+![Cucked out of 400 horses]([img]https://i.imgur.com/D4cd0h0.jpg[/img])
+
+_A fairly new Norfolk Southern ES40DC pauses for a moment on a sunny, 2004 October day in Enola, PA. Photo credit Warren Calloway_
 
 The ES40DC is the 4,000 horsepower cousin to the more popular ES44DC. This locomotive type, a direct replacement for the C40-9W, was offered for meeting the United States Environmental Protection Agency's Tier 2 diesel engine emissions standards. The ES40DC is identical to the ES44DC except for a software modification that reduces the maximum power output to 4,000 HP. The purpose of this computer change is to reduce fuel consumption and stress on the engine blocks, allowing less time in the shops and more time on the road.
 
