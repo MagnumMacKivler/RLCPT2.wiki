@@ -1,3 +1,7 @@
+![ES44DC with a switcher KoolKat probably used](https://i.imgur.com/50R0DwE.jpg)
+
+_A fresh-looking Canadian National ES44DC sits in a cold January morning in 2006 in CN's MacMillan yard. Photo credit Joe Zika._
+
 The ES44DC is a **DC** powered, **44**00HP **E**volution **S**eries locomotive created by General Electric in the early 2000s. This locomotive type a direct replacement for the [C44-9W](https://github.com/MagnumMacKivler/RLCPT2/wiki/DASH-9-44CW), was offered for meeting the United States Environmental Protection Agency's Tier 2 diesel engine emissions standards. 
 
 The ES44DC also has a subvariant, the ES44DCi, which has extra radiator cooling (similar to an [AC6000CW](https://github.com/MagnumMacKivler/RLCPT2/wiki/AC6000CW)) for desert conditions in the Australian outback. These locomotives were exclusively made for Rio Tinto mining company in Western Australia. 
