@@ -1,6 +1,14 @@
-The GE Evolution series is GE's answer to EPA's Tier 2 emissions standards, and the locomotives that make up it need no introduction. They are the most successful freight locomotives in U.S. history. As of 2019, over 5000 units in the series have been made for railroads worldwide. 
- 
-The ES44DC uses the GE 752AH traction motor, which is also used on the C44-9W.
+The ES44DC is a **DC** powered, **44**00HP **E**volution **S**eries locomotive created by General Electric in the early 2000s. This locomotive type a direct replacement for the [C44-9W](https://github.com/MagnumMacKivler/RLCPT2/wiki/DASH-9-44CW), was offered for meeting the United States Environmental Protection Agency's Tier 2 diesel engine emissions standards. 
+
+The ES44DC also has a subvariant, the ES44DCi, which has extra radiator cooling (similar to an [AC6000CW](https://github.com/MagnumMacKivler/RLCPT2/wiki/AC6000CW)) for desert conditions in the Australian outback. These locomotives were exclusively made for Rio Tinto mining company in Western Australia. 
+
+![ES44DCi](https://i.imgur.com/CO3yp8O.jpg)
+
+_An 6 month old Australian ES44DCi, which is an ES44DC that has an enhanced radiator for more effective cooling in the hotter Australian outback, waits at 7 Mile Yard in Dampier, Western Australia in November of 2008. Photo credit Bruce Kellett._
+
+The ES44DC was purchased by a variety of railroads from April of 2003 to October of 2010, when the final order was purchased by Canadian National. A total of 1248 ES44DC types were made for various railroads from North America and Australia; from greatest to least, the purchasers were Burlington Northern Santa Fe (721), CSX Transportation (302), Canadian National (125), and Australian iron ore hauler Rio Tinto's ES44DCis (100)
+
+As a whole, DC traction soon began to fall out of favor anyways for railroads in the 2010s, as railroads turned towards AC locomotives like the [ES44AC](https://github.com/MagnumMacKivler/RLCPT2/wiki/ES44AC) and later [ET44AC](https://github.com/MagnumMacKivler/RLCPT2/wiki/ET44AC) for their better ability to handle heavy trains at lower speeds. The A-1-A trucked, four motored, AC powered [ES44C4](https://github.com/MagnumMacKivler/RLCPT2/wiki/ES44C4) (and eventually the Tier 4 [ET44C4](https://github.com/MagnumMacKivler/RLCPT2/wiki/ET44C4)) was later used to replace the ES44DC. 
 
 ## PT-Specific Information 
 
