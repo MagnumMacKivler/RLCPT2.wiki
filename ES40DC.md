@@ -1,12 +1,12 @@
 *INSERT PICTURE HERE!!! :)*
 
-The ES40DC is the 4,000 horsepower cousin to the more popular ES44DC. This locomotive type, a direct replacement for the C40-9W, was offered for meeting the United States Environmental Protection Agency's Tier 2 diesel engine emissions standards. These 4,000 HP locomotives had their software modified to have the output power be reduced by 400HP to reduce fuel consumption and stress on the engine blocks (the latter increasing less time the engines were in the shops, and more time on the road.)
+The ES40DC is the 4,000 horsepower cousin to the more popular ES44DC. This locomotive type, a direct replacement for the C40-9W, was offered for meeting the United States Environmental Protection Agency's Tier 2 diesel engine emissions standards. The ES40DC is identical to the ES44DC except for a software modification that reduces the maximum power output to 4,000 HP. The purpose of this is to reduce fuel consumption and stress on the engine blocks, allowing less time in the shops and more time on the road.
 
-Like their Dash 9 cousins, the only purchasers of the 4,000 HP version of the Evolution Series locomotive was Norfolk Southern. NS purchased 220 locomotives, and they were built from March of 2004 to February of 2008. After these were complete, the ES40DC was no longer considered an active locomotive type by General Electric, and has since been taken off of the catalog (it is unlikely that they were more than just a replacement specifically for Norfolk Southern anyways.) 
+Like its DASH 9 series counterpart, the DASH 9-40CW, the only purchaser of this 4,000 HP Evolution Series locomotive was Norfolk Southern. NS purchased 220 locomotives, and they were built from March of 2004 to February of 2008. After these were complete, the ES40DC was no longer considered an active locomotive type by General Electric, and has since been taken off of the catalog, meaning the ES40DC was likely a special order by NS. 
 
 As a whole, DC traction soon began to fall out of favor anyways for railroads, as the A-1-A trucked, AC powered ES44C4 was later used to replace the ES44DC, and by extension, the ES40DC. 
 
-Norfolk Southern, much like their C40-9/C40-9W fleet, has since reprogrammed the computer controls to increase the locomotives to 4,400 HP. CSX, however, has made an "ES40DC" out of the 2005 batch of ES44DC locomotives made redundant by their ES44AC and ET44AC orders, likely for the same reasons Norfolk Southern did it to theirs (to reduce stress on the engine blocks after 16+ years of work, and to increase fuel economy)
+Norfolk Southern, much like their C40-9/C40-9W fleet, has since reprogrammed the computer controls to increase the locomotives to 4,400 HP. CSX, however, has made an "ES40DC" out of the 2005 batch of ES44DC locomotives made redundant by their ES44AC and ET44AC orders, likely for the same reasons Norfolk Southern did originally (reduce fuel consumption and mechanical stress on the aging engines).
 
 ## PT-Specific Information 
 
