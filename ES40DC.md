@@ -1,6 +1,6 @@
 *INSERT PICTURE HERE!!! :)*
 
-The ES40DC is the 4,000 horsepower cousin to the more popular ES44DC. This locomotive type, a direct replacement for the C40-9W, was offered for meeting the United States Environmental Protection Agency's Tier 2 diesel engine emissions standards. The ES40DC is identical to the ES44DC except for a software modification that reduces the maximum power output to 4,000 HP. The purpose of this is to reduce fuel consumption and stress on the engine blocks, allowing less time in the shops and more time on the road.
+The ES40DC is the 4,000 horsepower cousin to the more popular ES44DC. This locomotive type, a direct replacement for the C40-9W, was offered for meeting the United States Environmental Protection Agency's Tier 2 diesel engine emissions standards. The ES40DC is identical to the ES44DC except for a software modification that reduces the maximum power output to 4,000 HP. The purpose of this computer change is to reduce fuel consumption and stress on the engine blocks, allowing less time in the shops and more time on the road.
 
 Like its DASH 9 series counterpart, the DASH 9-40CW, the only purchaser of this 4,000 HP Evolution Series locomotive was Norfolk Southern. NS purchased 220 locomotives, and they were built from March of 2004 to February of 2008. After these were complete, the ES40DC was no longer considered an active locomotive type by General Electric, and has since been taken off of the catalog, meaning the ES40DC was likely a special order by NS. 
 
