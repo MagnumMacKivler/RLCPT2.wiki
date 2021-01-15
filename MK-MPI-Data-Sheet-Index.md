@@ -10,7 +10,7 @@
 * PA-4 🛠
 * [C420M](https://github.com/MagnumMacKivler/RLCPT2/wiki/HornellCentury)/[C424M](https://github.com/MagnumMacKivler/RLCPT2/wiki/HornellCentury)/[C425M](https://github.com/MagnumMacKivler/RLCPT2/wiki/HornellCentury)
 
-##EMD Rebuilds
+## EMD Rebuilds
 
 * SD40M-2 🛠
 
