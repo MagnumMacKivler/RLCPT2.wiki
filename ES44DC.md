@@ -4,7 +4,7 @@ _A fresh-looking Canadian National ES44DC sits in a cold January morning in 2006
 
 The ES44DC is a **DC** powered, **44**00HP **E**volution **S**eries locomotive created by General Electric in the early 2000s. This locomotive type a direct replacement for the [C44-9W](https://github.com/MagnumMacKivler/RLCPT2/wiki/DASH-9-44CW), was offered for meeting the United States Environmental Protection Agency's Tier 2 diesel engine emissions standards. 
 
-The ES44DC also has two subvariants, the ES44DCi and the [https://github.com/MagnumMacKivler/RLCPT2/wiki/ES40DC](ES40DC). The ES44DCi has extra radiator cooling (similar to an [AC6000CW](https://github.com/MagnumMacKivler/RLCPT2/wiki/AC6000CW)) for desert conditions in the Australian outback. These locomotives were exclusively made for Rio Tinto mining company in Western Australia. The ES40DC (which has a second wiki page [**here**](https://github.com/MagnumMacKivler/RLCPT2/wiki/ES40DC) for different data) is a 4,000 HP cousin to the ES44DC, and was made exclusively for Norfolk Southern. 
+The ES44DC also has two subvariants, the ES44DCi and the [ES40DC](https://github.com/MagnumMacKivler/RLCPT2/wiki/ES40DC). The ES44DCi has extra radiator cooling (similar to an [AC6000CW](https://github.com/MagnumMacKivler/RLCPT2/wiki/AC6000CW)) for desert conditions in the Australian outback. These locomotives were exclusively made for Rio Tinto mining company in Western Australia. The ES40DC (which has a second wiki page [**here**](https://github.com/MagnumMacKivler/RLCPT2/wiki/ES40DC) for different data) is a 4,000 HP cousin to the ES44DC, and was made exclusively for Norfolk Southern. 
 
 ![ES44DCi](https://i.imgur.com/CO3yp8O.jpg)
 
