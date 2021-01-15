@@ -1,4 +1,4 @@
-![Cucked out of 400 horses]([img]https://i.imgur.com/D4cd0h0.jpg[/img])
+![Cucked out of 400 horses](https://i.imgur.com/D4cd0h0.jpg)
 
 _A fairly new Norfolk Southern ES40DC pauses for a moment on a sunny, 2004 October day in Enola, PA. Photo credit Warren Calloway_
 
