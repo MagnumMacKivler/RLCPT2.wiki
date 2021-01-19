@@ -1,6 +1,19 @@
-The GE Evolution series is GE's answer to EPA's Tier 2 emissions standards, and the locomotives that make up it need no introduction. They are the most successful freight locomotives in U.S. history. As of 2019, over 5000 units in the series have been made for railroads worldwide. 
- 
-The ES44AC features AC traction motors unlike its DC counterpart, the ES44DC.
+![A modern hard to see around road unit as a switcher? Yes please!](https://i.imgur.com/OTTJy5W.jpg)
+
+_A lone purchased Cemex ES44AC stands by from switching duty in New Braunfels, TX. Photo credit Tim Zatto._
+
+The ES44AC is an **AC** powered, **44**00HP **E**volution **S**eries locomotive created by General Electric in the early 2000s. This locomotive type a direct replacement for the [AC4400CW](https://github.com/MagnumMacKivler/RLCPT2/wiki/AC4400CW), was offered for meeting the United States Environmental Protection Agency's Tier 2 diesel engine emissions standards. 
+
+The ES44AC also has two subvariants, the ES44DCi and the [ES44AH](https://github.com/MagnumMacKivler/RLCPT2/wiki/ES44AH). The ES44ACi has extra radiator cooling (similar to an [AC6000CW](https://github.com/MagnumMacKivler/RLCPT2/wiki/AC6000CW)) for desert conditions in the Australian outback. These locomotives were exclusively made for Rio Tinto mining company in Western Australia. The ES44AH (which has a second wiki page [**here**](https://github.com/MagnumMacKivler/RLCPT2/wiki/ES44AH) for different data) is a heavier version of the normal locomotive that is equipped with high-adhesion software to better grip the rails. 
+
+![ES44ACi](https://i.imgur.com/b6azWjy.jpg)
+
+_An ES44ACi shows off it's unique cooling radiators for the tough desert conditions in Green Pool, WA. Photo credit "pilbararailways.com.au"_
+
+One unique locomotive that was a spinoff from the ES44AC is the A-1-A trucked, four motored, AC powered [ES44C4](https://github.com/MagnumMacKivler/RLCPT2/wiki/ES44C4) (and eventually the Tier 4 [ET44C4](https://github.com/MagnumMacKivler/RLCPT2/wiki/ET44C4)). These two locomotive types were later used to replace the ES44DC, as there was less motors to maintain with AC motors' better ability to handle heavy trains at lower speeds. 
+
+The ES44AC is considered one of the best-selling locomotive lines of all time, and were produced from October of 2003 until they were replaced by the Tier 4 emissions standards [ET44AC](https://github.com/MagnumMacKivler/RLCPT2/wiki/ET44AC) by December of 2014 (as January 1st, 2015 was the date Tier 4 emissions would go into effect). In total, 3048 units were made, with major purchasers including Union Pacific (943), BNSF (715), Canadian National (313), Canadian Pacific (291), and Kansas City Southern (160). Notably, ES44AC production also expanded away from class 1 railroads as well, showing up at class 2 railroad Iowa Interstate, mining producers Cartier/ArcelorMittal and Rio Tinto (with the latter's ES44ACi variant), locomotive leaser CitiRail, and one unusual example going to the Cemex rock quarry in New Braunfels, TX as an aggregate car string switcher.   
+
 
 ## PT-Specific Information 
 
