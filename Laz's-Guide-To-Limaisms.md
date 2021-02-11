@@ -27,8 +27,8 @@ Hamilton made other engines - however the turbocharged versions were more expens
 
 ### Electricals
 
-Westinghouse, of course, was the provider of choice. Switchers universally used the 362 series traction motors, and the road-capable units, i.e. the LRS and LT, were fitted with the 370 series traction motors. Instrumentation, throttle equipment and control were also westinghouse-provided; the governor was a Woodward unit, and Lima offered the ability to MU with either ALCo-GE or EMD as an option - there's a nonzero chance that provisions for both could be had. 
-All units used a Westinghouse 499 series generator. Curiously, all units also had fully electrical accessories - a dedicated generator off the traction generator assembly provided power for the radiator fans, the traction motor blowers and, on the two transfer units that featured them, the dynamic brake grid blowers. 
+Westinghouse, of course, was the provider of choice. Switchers universally used the 362 series traction motors, and the road-capable units above 250hp per motor i.e. the LT, were fitted with the 370 series traction motors. Instrumentation, throttle equipment and control were also westinghouse-provided; the governor was a Woodward unit, and Lima offered the ability to MU with either ALCo-GE or EMD as an option - there's a nonzero chance that provisions for both could be had. 
+All units used a Westinghouse 499 series generator with an integrated blower. Curiously, all units also had fully electrical accessories - a dedicated generator off the traction generator assembly provided power for the radiator fans, the traction motor blowers and, on the two transfer units that featured them, the dynamic brake grid blowers. 
 
 
 ## Section 1: Switchers
@@ -46,7 +46,7 @@ Component | Model Equivalent
 -|-
 Base model | Use the LS-1000 model in Grove's pack; all LS-750s rode on the LS-1000 frame.
 Trucks | Use the AAR A in Monk's pack. The Blunt truck is interchangeable, but was not offered.
-Engine sounds | Any turbocharged inline six. The 539T and 606SC (when available) is valid but the 6-251 is recommended.
+Engine sounds | Any turbocharged inline six. The 539T and 606SC are valid but the 6-251 is recommended.
 Gauge cluster | All LS-750s use the floor stand. 
 Control Stand | XM-781 with 6SL brake equipment
 
@@ -57,7 +57,7 @@ Component | Model Equivalent
 -|-
 Base model | Use the LS-1000 model in Laz's pack.
 Trucks | Use the AAR A in Monk's pack. Bolster shared with Blunt truck, but not offered.
-Engine sounds | The 8-251B is theoretically close but is a Vee engine. The BLW 608A is close as well, despite the difference in engine speeds. Use either.
+Engine sounds | The current main suggestion is the Cigelski A8C22, as it is a high speed eight cylinder of similar characteristics. The 8-251B is theoretically close as well but conflits with ALCo power sounds. The BLW 608A is another available option, but ran at much slower speeds.
 Gauge cluster | All LS-1000s use the floor stand.
 Control Stand | XM-781 with 6SL brake equipment
 
@@ -68,7 +68,7 @@ Component | Model Equivalent
 -|-
 Base Model | Use the LS-800 model in Grove's pack
 Trucks | AAR A in Monk's pack. Bolster shared with Blunt truck, but not offered. 
-Engine Sounds | Any turbocharged inline six. The 539T and 606SC (when available) is valid but the 6-251 is recommended.
+Engine Sounds | Any turbocharged inline six. The 539T and 606SC are valid but the 6-251 is recommended.
 Gauge cluster | Early and mid production LS-800s continued to use the floor stand. Late used the wall stand.
 Control Stand | XM-781 with 6SL brake equipment
 
@@ -79,7 +79,7 @@ Component | Model Equivalent
 -|-
 Base Model | LS-1000 model, in Grove's pack
 Trucks | AAR A in Monk's pack. Blunt truck fits but wasn't offered. 
-Engine Sounds | Any turbocharged 8 cylinder - 8-251F or the 608A. Take your pick. 
+Engine Sounds | The current main suggestion is the Cigelski A8C22, as it is a high speed eight cylinder of similar characteristics. The 8-251B is theoretically close as well but conflits with ALCo power sounds. The BLW 608A is another available option, but ran at much slower speeds.
 Gauge cluster | Early production and mid production LS-1200s used the floor stand - the survivor has a floor stand, in fact. Late was wall-mounted.
 Control Stand | XM-781 with 6SL brake equipment.
 
@@ -96,8 +96,8 @@ hoh boy the NYC loved these things apparently - they were in revenue service wel
 Component | Model Equivalent 
 -|-
 Base Model | LRS-1200 model, Grove's pack
-Trucks | AAR B, specifically the Westinghouse version in Grove's pack.
-Engine Sounds | Any turbocharged 8 cylinder - 8-251F or the 608A. Take your pick. Some units were repowered with 12-567C engines.
+Trucks | AAR B Westinghouse 40inch - as these used 40 inch wheels driven by 362 motors. 
+Engine Sounds | The current main suggestion is the Cigelski A8C22. The 8-251 or 608A are also valid picks. Some units were repowered with 12-567C engines.
 Gauge cluster | All produced LRSes used the floor stand - however Lima-purchased wall stands for the second batch NYC ordered which Baldwin used for RS-12s and shutting down Lima locomotive production.
 Control Stand | XM-781 with 6SL brake equipment. Repowered units received an EMD Composite stand.
 
@@ -118,9 +118,9 @@ Component | Model Equivalent
 -|-
 Base Model | LS-25, Grove's pack
 Trucks | Either the Commonwealth C or Commonwealth A-1-A. Likely would use the Long variant. Grove's pack.
-Engine Sounds | Any turbocharged 8 cylinder - 8-251F or the 608A. Dual prime mover. 
+Engine Sounds | The current main suggestion is the Cigelski A8C22. The 8-251 or 608A are also valid picks. Dual prime mover. 
 Gauge cluster | Transfer wall stand - it has it's own model due to the DPU nature.
-Control Stand | XM-781 with 24RL brake equipment, mounted Baldwin style - use the 6SL stand until the 24RL is available.
+Control Stand | XM-781 with 24RL brake equipment, mounted to the front of the operator - use the 6SL stand until the 24RL is available.
 
 
 ## Section 4: Other Stuff I Probably Forgot
