@@ -80,7 +80,7 @@ Baldwin realized that the VO series, while promising, had some serious limitatio
 
 608SC power: 
 
-* [DR-12-8-3000 ("Centipede")](https://github.com/MagnumMacKivler/RLCPT2/wiki/DR-12-8-1500-2) `[1945] Like a BLW-6000 but with 2 608SCs instead of 8 408s`
+* [DR-12-8-3000 ("Centipede")](https://github.com/MagnumMacKivler/RLCPT2/wiki/DR-12-8-1500-2) `[1945] "Baldwin, have you made a road unit yet?"`
 * DR-4-4-1500 `[1947] Freight babyface. Hilariously terrible - the prototypes were electrical fire nightmares. Included B units.`
 * [DR-6-4-1500](https://github.com/MagnumMacKivler/RLCPT2/wiki/DR-6-4-1500) `[1947] Passenger babyface. Also hilariously terrible. Included B units.`
 * DR-4-4-1500 `[1949] Freight sharknose. Marginally more popular than the babyface equivalent. Included B units.`
