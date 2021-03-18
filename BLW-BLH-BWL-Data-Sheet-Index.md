@@ -104,7 +104,7 @@ As luck would have it, "Something Better" proved to manifest itself in 1947 with
 * AS-616 `[1950] C truck DRS replacement. Includes B units.`
 * RS-12 `[1951] A light road switcher to replace the DRS-4-4-1000; essentially a switcher that could do the fast and fit a steam gen.`
 * AS-412E 📄 `[?] Offered export A1A all-service locomotive, presumably using a 606A.`
-* AS-616E `[1952] Basically an export AS-616 but with other-than-standard-gauge trucks.`
+* AS-616E `[1952] Export AS-616 built to non-American loading gauges.`
  
 **Tranfers** 
 * RT-624 `[1951] Replaced the DT-6 in the lineup. Only sold to two railroads.` 
