@@ -1,7 +1,7 @@
 ![BN 375 Sits Empty](http://s3.amazonaws.com/rrpa_photos/121092/BN%20375.jpg)
-BN SW1000 #375 Sits alone in Lincoln, Nebraska, Sept 7th 1975. Photo by Ron Hawkins.
+_BN SW1000 #375 sits alone in Lincoln, Nebraska, Sept 7th 1975. Photo by Ron Hawkins._
 
-The SW1000 is the 1000-Horsepower cousin to the popular [SW1500](https://github.com/MagnumMacKivler/RLCPT2/wiki/SW1500).
+The SW1000 is the V8-645E equipped cousin to the [SW1500](https://github.com/MagnumMacKivler/RLCPT2/wiki/SW1500). It was also available with a 567 switcher cab, changing the model name to SW1001.
 
 ## PT-Specific Information 
 
