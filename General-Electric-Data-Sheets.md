@@ -46,7 +46,7 @@ Dash 8 Series
 * Dash 8-39B (B39-8)
 * Dash 8-39C (C39-8)
 * Dash 8-40B/Dash 8-40BW (B40-8/B40-8W)
-* Dash 8-40C/Dash 8-40CW/Dash 8-40CM (C40-8/C40-8W/C40-8M)
+* [Dash 8-40C/Dash 8-40CW/Dash 8-40CM (C40-8/C40-8W/C40-8M)](https://github.com/MagnumMacKivler/RLCPT2/wiki/C40-8)
 * Dash 8-44C📄/Dash 8-44CW (C44-8📄/C44-8W)
 
 Dash 9 Series/AC Series
