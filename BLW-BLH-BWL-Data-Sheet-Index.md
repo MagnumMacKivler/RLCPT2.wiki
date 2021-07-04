@@ -110,7 +110,7 @@ As luck would have it, "Something Better" proved to manifest itself in 1947 with
 * RT-624 `[1951] Replaced the DT-6 in the lineup. Only sold to two railroads.` 
 
 **Road Locomotives**
-* RF-16 `[1951] Updated, uprated freight cab. Sold decently for once. Includes B units.`
+* [RF-16](https://github.com/MagnumMacKivler/RLCPT2/wiki/RF-16) `[1951] Updated, uprated freight cab. Sold decently for once. Includes B units.`
 * RF-615E `[1953] Export cab unit. Slightly derated to 1500hp by request.`
 * RP-210 `[1956] Used German-built engines. Diesel-hydraulic passenger power built for the NYC and NH as a hail mary.`
 
