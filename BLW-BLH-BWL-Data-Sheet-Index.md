@@ -1,4 +1,4 @@
-![bladwonmangood](https://i.imgur.com/B7o48QK.png)![bladwonmanbad](https://i.imgur.com/J1bnIYX.png)
+![Mister Electric! Send him to the principal's office and have him EXPELLED!](https://cdn.discordapp.com/attachments/802327729374363667/907162623513067580/unknown.png)
 
 ## BLW/BLH Corporate "History"
 baldwin locomotive works made locomotives from the mid 1800s to the mid 1900s, competing primarily with alco, lima, fairbanks-m'orse, general motors oldsmobile division and, curiously, baldwin locomotive works. they ate lima, pranked fm, promptly got dunked on by alco and then when they went to make their own high-speed v12/v16 high horsepower vee engine, westinghouse was handed a 20% stake who _immediately_ installed new VPs and told engineering that if they didn't support New And Cool opposed piston engines they would, and i quote, "come down with a mysterious and crippling case of nojobitis." as it would so turn out this was actually a ploy by FM to erase competition, however this caused baldwin to implode _so_ hard it brought down westinghouse overnight and nearly killed FM from the resulting sinkhole. 
@@ -128,3 +128,5 @@ various discussions with Will Davis, who possesses an extensive catalogue of man
 _Dimensions and Classification of Electric and Diesel-Electric Locomotives Hump and Steam Heat Trailers of the New York Central System._ 1957. New York Central.
 
 more that ill dig up as i think of them
+
+![bladwonmangood](https://i.imgur.com/B7o48QK.png)![bladwonmanbad](https://i.imgur.com/J1bnIYX.png)
