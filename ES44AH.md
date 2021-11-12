@@ -1,6 +1,9 @@
- The GE Evolution series is GE's answer to EPA's Tier 2 emissions standards, and the locomotives that make up it need no introduction. They are the most successful freight locomotives in U.S. history. As of 2019, over 5000 units in the series have been made for railroads worldwide. 
  
- The ES44AH are ES44ACs ordered by CSX in 2007. They feature GE's HTE adhesion-management software in order to increase its tractive effort. All ES44AH's are ballasted to 432,000 pounds. CSX's units use the self steering truck.
+![Camo ES44AH CSX ](https://imgur.com/ZpYigg2)
+
+_CSX ES44AH 1776, painted in a special tribute scheme to the U.S. military, moves a train as a middle DPU. Photo credit Kyle Edwards._
+
+The ES44AH sub-variant is based off of the [ES44AC](https://github.com/MagnumMacKivler/RLCPT2/wiki/ES44AC), and was solely ordered by CSX in 2007. They feature GE's HTE adhesion-management software in order to increase its tractive effort, which increased their tractive effort from 30,000 lbf to 33,000 lbf. All ES44AH's are ballasted to 432,000 pounds, have air nozzles in front the 4 corners of the locomotive trucks to increase a cleaner rail surface to grip, and use the self steering truck (radial steering) truck design. 
 
 ## PT-Specific Information 
 
