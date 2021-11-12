@@ -1,5 +1,5 @@
  
-![Camo ES44AH CSX ](https://imgur.com/ZpYigg2)
+![Camo CSX Heritable unit](https://i.imgur.com/ZpYigg2.jpg)
 
 _CSX ES44AH 1776, painted in a special tribute scheme to the U.S. military, moves a train as a middle DPU. Photo credit Kyle Edwards._
 
