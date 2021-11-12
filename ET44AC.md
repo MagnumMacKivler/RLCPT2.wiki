@@ -1,6 +1,4 @@
-The GE Evolution series is GE's answer to EPA's Tier 2 emissions standards, and the locomotives that make up it need no introduction. They are the most successful freight locomotives in U.S. history. As of 2019, over 5000 units in the series have been made for railroads worldwide. 
- 
-The ET44AC is a Tier 4 compliant ES44AC.
+The ET44AC is a Tier 4 compliant ES44AC. It has a Toblerone radiator and urea. Pretty much the only differences. 
 
 ## PT-Specific Information 
 
