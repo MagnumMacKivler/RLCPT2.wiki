@@ -1,4 +1,4 @@
-![Mister Electric! Send him to the principal's office and have him EXPELLED!](https://cdn.discordapp.com/attachments/802327729374363667/907162623513067580/unknown.png)
+![Mister Electric! KILL HIM](https://cdn.discordapp.com/attachments/802327729374363667/907162623513067580/unknown.png)
 
 ## BLW/BLH Corporate "History"
 baldwin locomotive works made locomotives from the mid 1800s to the mid 1900s, competing primarily with alco, lima, fairbanks-m'orse, general motors oldsmobile division and, curiously, baldwin locomotive works. they ate lima, pranked fm, promptly got dunked on by alco and then when they went to make their own high-speed v12/v16 high horsepower vee engine, westinghouse was handed a 20% stake who _immediately_ installed new VPs and told engineering that if they didn't support New And Cool opposed piston engines they would, and i quote, "come down with a mysterious and crippling case of nojobitis." as it would so turn out this was actually a ploy by FM to erase competition, however this caused baldwin to implode _so_ hard it brought down westinghouse overnight and nearly killed FM from the resulting sinkhole. 
