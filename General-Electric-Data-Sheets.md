@@ -23,7 +23,7 @@ Universal Series (U-Boats)
 * U18B
 * U18C 📄
 * U23B/U30B/U33B/U36B
-* U23C/[U30C](https://github.com/MagnumMacKivler/RLCPT2/wiki/U30C)/[U33C](https://github.com/MagnumMacKivler/RLCPT2/wiki/U33C)/[U36C](https://github.com/MagnumMacKivler/RLCPT2/wiki/U36C)/U34CH
+* U23C/[U30C](https://github.com/MagnumMacKivler/RLCPT2/wiki/U30C)/[U33C](https://github.com/MagnumMacKivler/RLCPT2/wiki/U33C)/[U36C](https://github.com/MagnumMacKivler/RLCPT2/wiki/U36C)/[U34CH](https://github.com/MagnumMacKivler/RLCPT2/wiki/U34CH)
 * U23CG 📄/U30CG 📄/U33CG 📄/U36CG
 * [U25B](https://github.com/MagnumMacKivler/RLCPT2/wiki/U25B)/U28B
 * U25C/[U28C](https://github.com/MagnumMacKivler/RLCPT2/wiki/U28C)
