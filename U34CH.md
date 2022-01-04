@@ -26,7 +26,7 @@ Max Traction Motor (TM) Current | 1800 Amps
 Max Continuous TM Current | 1195 Amps
 Traction Motor Type | DC
 Factor of Adhesion | 29% ⚠
-Transition Mode | Automatic, no selector 
+Transition Mode | Automatic, no selector (2)
 Transition Groups | 2, 1
 Transition Shunts | 1, 1
 Generator Transition | No
@@ -46,7 +46,7 @@ HEP Standby/Run Mode | N0, N7
 Load Ramp Speed | 3 Amps/Tick 
 TM Overload Protection | No
 Starter Mode | Manual Primer, Manual Start 
-Air Brake Schedule | 34EP (2)
+Air Brake Schedule | 34EP (3)
 Compressor CFM | 236.25 (Wabco [3CDCBL](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 1050 RPM)
 Main Reservoir Volume | 32.4 Cubic Feet 
 ---
@@ -57,4 +57,6 @@ Main Reservoir Volume | 32.4 Cubic Feet
 
 (1): Very very late standard Universals were offered with CHEC excitation, and classed as 7FDL-16G. 
 
-(2): 34EP is 24RL with fully electric trainline brakes (among other things).
+(2): The U34CH was (apparently) equipped with a manual transition lever that was optionally turned on/off. This lever would have made the unit act like it was Automatic with Selector.
+
+(3): 34EP is 24RL with fully electric trainline brakes (among other things).
