@@ -13,11 +13,11 @@ Switchers (Incomplete)
 * SW7
 * SW8
 * SW9
-* [SW1200](https://github.com/MagnumMacKivler/RLCPT2/wiki/SW1200)
+* [SW600](https://github.com/MagnumMacKivler/RLCPT2/wiki/SW600)
 * [SW900](https://github.com/MagnumMacKivler/RLCPT2/wiki/SW900)
-* [SW1500](https://github.com/MagnumMacKivler/RLCPT2/wiki/SW1500)
+* [SW1200](https://github.com/MagnumMacKivler/RLCPT2/wiki/SW1200)
 * [SW1000](https://github.com/MagnumMacKivler/RLCPT2/wiki/EMD-SW1000)
-* SW1001
+* [SW1500](https://github.com/MagnumMacKivler/RLCPT2/wiki/SW1500)
 * MP15DC
 * MP15AC
 * MP15T
