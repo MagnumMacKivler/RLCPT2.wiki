@@ -9,10 +9,10 @@
 ## Locomotives by type
 
 Switchers (Incomplete)
-* [NW2/TR2](https://github.com/MagnumMacKivler/RLCPT2/wiki/NW2)
-* SW7
-* SW8
-* SW9
+* [NW2/TR2/TR3](https://github.com/MagnumMacKivler/RLCPT2/wiki/NW2)
+* SW7/TR4
+* SW8/TR6
+* SW9/TR5
 * [SW600](https://github.com/MagnumMacKivler/RLCPT2/wiki/SW600)
 * [SW900](https://github.com/MagnumMacKivler/RLCPT2/wiki/SW900)
 * [SW1200](https://github.com/MagnumMacKivler/RLCPT2/wiki/SW1200)
