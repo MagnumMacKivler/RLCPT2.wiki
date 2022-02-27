@@ -16,7 +16,7 @@ Truck Type | AAR Type A
 Axles | 4
 Traction Motors | 4
 Minimum Weight | 220,000 lbs ⚠
-Maximum Weight | 239,000 lbs 
+Maximum Weight | 250,000 lbs 
 Model Base Speed | 45 MPH
 Top Speed | 45 MPH
 
@@ -24,7 +24,7 @@ Top Speed | 45 MPH
 
 Electrical System | -
 -|-
-Generator Max Current | 1000 Amps 
+Generator Max Current | 1491 Amps (2)
 Max Traction Motor (TM) Current | 1000 Amps 
 Max Continuous TM Current | 700 Amps 
 Traction Motor Type | DC
@@ -49,9 +49,9 @@ HEP Standby/Run Mode | N/A
 Load Ramp Speed | 2 Amps/Tick ⚠
 TM Overload Protection | No
 Starter Mode | Manual Primer, Manual Start
-Air Brake Schedule | Number 6 (2)
+Air Brake Schedule | Number 6 (3)
 Compressor CFM | 230 (Gardner Denver [WBO](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 835 RPM )
-Main Reservoir Volume | 28 Cu.Ft ⚠
+Main Reservoir Volume | 34 Cu.Ft 
 ---
 
 ### Notes
@@ -60,4 +60,6 @@ Main Reservoir Volume | 28 Cu.Ft ⚠
 
 (1): The V12-567A was introduced later in production. HP is the same.
 
-(2): 14EL was also an option.
+(2): [fart](https://www.youtube.com/watch?v=vTIIMJ9tUc8)
+
+(3): 14EL was also an option.
