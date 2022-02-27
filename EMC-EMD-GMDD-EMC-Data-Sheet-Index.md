@@ -9,7 +9,7 @@
 ## Locomotives by type
 
 Switchers (Incomplete)
-* NW2/TR2
+* [NW2/TR2](https://github.com/MagnumMacKivler/RLCPT2/wiki/NW2)
 * SW7
 * SW8
 * SW9
