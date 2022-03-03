@@ -9,6 +9,9 @@
 ## Locomotives by type
 
 Switchers (Incomplete)
+* SC/SW
+* SW1
+* NC/NW
 * [NW2/TR2/TR3](https://github.com/MagnumMacKivler/RLCPT2/wiki/NW2)
 * SW7/TR4
 * SW8/TR6
