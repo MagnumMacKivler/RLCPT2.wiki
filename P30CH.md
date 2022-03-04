@@ -1,6 +1,3 @@
-![Pooch](http://www.trainweb.org/screamingeagle/gallery/amtrak/j_glenewinkel/AMTK265/AMTK704.jpg)
-_A P30CH in Phase 3 paint sits at San Antonio's Amtrak Station. Photo credit Steve Rude. Used with written permission_
-
 ![fat gluggo? real?](https://live.staticflickr.com/65535/51766371327_e6e5a925ac_3k.jpg)
 _A power-hungry SP leased 15 of Amtrak's P30CH's for commute service on the San Francisco peninsula. Pooch #702 leads a commute train on a picturesque California day in 1978. Photo credit Steve Sloan_
 
