@@ -26,7 +26,7 @@ Generally 1936 to 1945. By now steam production was falling off *hard* and Baldw
 * 8-0E-660/1 E ("BLW-62000"). `[1936] One built. Baldwin man's first non-boxcab.`
 * 8DM 500/1 1/4 C-1 📄 `[1939] Potentially to use the DeLaVergne 12LV engine. Parts were reused on a VO-660.`
 * VO-660 `[1940] Lower power switcher offered after VO-1000 production started. Used the 6-VO engine.`
-* VO-1000 `[1939] Popular switcher with over 500 units built. Used the 8-VO engine.`
+* [VO-1000](https://github.com/MagnumMacKivler/RLCPT2/wiki/VO1000) `[1939] Popular switcher with over 500 units built. Used the 8-VO engine.`
 * 660/1 DE 91 📄 `[1940] Switcher planned to use the 400 series engine. Cancelled in '42 due to WPB fuckery.`
 * 750/2 DE 1 📄 `[1940] Center cab that was to use two 408s. Paused '42, cancelled '44 due to the 600 series coming online.`
 * 1000/1 DE 158 📄 `[1943] End cab(?) switcher that was to use a 412. Abandoned '42, probably due to the WPB again.`
