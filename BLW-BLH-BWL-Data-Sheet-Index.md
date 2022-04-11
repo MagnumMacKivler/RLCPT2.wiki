@@ -95,29 +95,43 @@ Baldwin realized that the VO series, while promising, had some serious limitatio
 As luck would have it, "Something Better" proved to manifest itself in 1947 with the development of the 2000 series engine, a powerplant roughly analogous to the Alco 244 in power ratings and rated speed but with a reliable alternative already out allowing for a reasonably-paced development cycle - not unlike the 251. Unfortunately, it wasn't to be - the Westinghouse VP ""takeover"" led to the cancellation of the 2000 series, the unsuccessful dead-end development of an opposed piston known as the 547, and the merger of Lima-Hamilton. Baldwin would later attempt to procure higher horsepower engines from MAN in Germany in 1952, with power ratings of 3500/1750 for V16/I8 variants. However these orders were cancelled in 1954 when the deteriorating market share situation became clear, and the reports of the dieselization rush ending. Following the mergers, BLW became BLH and managed to claw back enough stock ownership from Westinghouse by dilution shenanigans to regain some more autonomy. Model designations changed and Baldwin implemented the Standard series featuring post-steam era simplified model designations, featuring a series of manufacturing doctrinal improvements as well as upgrades to the 600 series; this netted a larger turbocharger (H704 for the 608A, H504 for the 606A), larger main bearings along with other more subtle improvements. Few additional changes were made from 1951 to the end of 600 series production.
 
 **Switchers**
+* S3 `[1952] Export offering, 300 horsepower switcher. Available from Meter gauge to 66" gauge. Used a Caterpillar 8 cyl.`
 * S8 `[1951] Replaced the DS-4-4-750. Used a 606 engine. Includes B units.`
 * S12 `[1950] Used the 606A. Some could be had with GE electricals. Made through 1956.`
 
 **Roadswitchers**
+Domestic:
 * [AS-16](https://github.com/MagnumMacKivler/RLCPT2/wiki/AS-16) `[1950] B truck replacement for the DRS series. The only survivor moved to Argentina. All used the 608A.`
-* AS-416 `[1950] A-1-A DRS replacement. Two were built with GE electrical gear, the only 608As to receive such.`
+* AS-416 `[1950] A-1-A DRS replacement. Two were built with GE electrical gear.`
 * AS-616 `[1950] C truck DRS replacement. Includes B units.`
-* RS-12 `[1951] A light road switcher to replace the DRS-4-4-1000; essentially a switcher that could do the fast and fit a steam gen.`
-* AS-412E 📄 `[?] Offered export A1A all-service locomotive, presumably using a 606A.`
-* AS-616E `[1952] Export AS-616 built to non-American loading gauges.`
+* RS-12 `[1951] A light duty road switcher to replace the DRS-4-4-1000; essentially a switcher that could do the fast and fit a steam gen.`
  
+Export:
+* RS-4.5E `[1952] 50-ton B-B 450hp end cab. Used a Caterpillar 12 cyl.`  
+* RS-6E `[1952] 66 ton 600hp B-B end cab available either with smaller traction motors for Meter gauge to 66", or with larger TMs for standard to 66". Used a Superior 6 cyl.`
+* RS-66E `[1952] 75 ton 600hp C-C end cab available in any gauge between Meter and Cape inclusive. Used a Superior 6 cyl.`
+* RS-68E `[1952] 86 ton 800hp C-C end cab available in any gauge between Meter and 66" Used a Superior 8 cyl. 
+* RS-48E `[1952] 81 ton 800hp A1A-A1A end cab available from Meter gauge to 66" gauge. Used a Superior 8 cyl.
+* AS-412E `[1953] Export all-service locomotive, using a 606A. A1A trucks. 606A.`
+* AS-616E `[1952] Export-exclusive, offered in two variants covering both Meter and Cape gauges, and anything between 56.5" to 66" gauge. 608A. 
+* AS-816E `[1952] Export-exclusive, narrow-gauge-only AS-616 with a C-2-C wheel arrangement for very low axle loading. 608A.`
+
+NB: i have no idea how many, if any, of the above were ever actually made and sold. Most exports to Europe were categorized under domestic deignations; SNCF for example received normal AS-416s but with a heavily modified and reversed cab.
+
+
 **Tranfers** 
 * RT-624 `[1951] Replaced the DT-6 in the lineup. Only sold to two railroads.` 
 
 **Road Locomotives**
 * [RF-16](https://github.com/MagnumMacKivler/RLCPT2/wiki/RF-16) `[1951] Updated, uprated freight cab. Sold decently for once. Includes B units.`
-* RF-615E `[1953] Export cab unit. Slightly derated to 1500hp by request.`
+* RF-615E `[1953] Export cab unit. Slightly derated to 1500hp by request; normal sales offering was R-616E and marketed as dual service.`
 * RP-210 `[1956] Used German-built engines. Diesel-hydraulic passenger power built for the NYC and NH as a hail mary.`
 
 
 sources:
 
 Kirkland, J F. (1983). _Dawn of the Diesel Age: The History of the Diesel Locomotive in America._ Interurban Press.
+Kirkland, J F. (1994). _The Diesel Builders, Volume Three, Baldwin Locomotive Works_. Interurban Press.
 
 Dolzall, Gary W and Stephen F. (1984). _Diesels from Eddystone: The Story of Baldwin Diesel Locomotives_ Kalmbach Books. 
 
@@ -126,6 +140,9 @@ lots of stuff from http://baldwindiesels.railfan.net/ - includes its own sources
 various discussions with Will Davis, who possesses an extensive catalogue of manuals and literature on the matter
 
 _Dimensions and Classification of Electric and Diesel-Electric Locomotives Hump and Steam Heat Trailers of the New York Central System._ 1957. New York Central.
+
+Baldwin Sales publication DE-100 1-52
+Baldwin Sales publication DE-101 5-53 
 
 more that ill dig up as i think of them
 
