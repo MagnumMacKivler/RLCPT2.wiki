@@ -110,10 +110,10 @@ Export:
 * RS-4.5E `[1952] 50-ton B-B 450hp end cab. Used a Caterpillar 12 cyl.`  
 * RS-6E `[1952] 66 ton 600hp B-B end cab available either with smaller traction motors for Meter gauge to 66", or with larger TMs for standard to 66". Used a Superior 6 cyl.`
 * RS-66E `[1952] 75 ton 600hp C-C end cab available in any gauge between Meter and Cape inclusive. Used a Superior 6 cyl.`
-* RS-68E `[1952] 86 ton 800hp C-C end cab available in any gauge between Meter and 66" Used a Superior 8 cyl. 
-* RS-48E `[1952] 81 ton 800hp A1A-A1A end cab available from Meter gauge to 66" gauge. Used a Superior 8 cyl.
+* RS-68E `[1952] 86 ton 800hp C-C end cab available in any gauge between Meter and 66" Used a Superior 8 cyl. `
+* RS-48E `[1952] 81 ton 800hp A1A-A1A end cab available from Meter gauge to 66" gauge. Used a Superior 8 cyl.`
 * AS-412E `[1953] Export all-service locomotive, using a 606A. A1A trucks. 606A.`
-* AS-616E `[1952] Export-exclusive, offered in two variants covering both Meter and Cape gauges, and anything between 56.5" to 66" gauge. 608A. 
+* AS-616E `[1952] Export-exclusive, offered in two variants covering both Meter and Cape gauges, and anything between 56.5" to 66" gauge. 608A. `
 * AS-816E `[1952] Export-exclusive, narrow-gauge-only AS-616 with a C-2-C wheel arrangement for very low axle loading. 608A.`
 
 NB: i have no idea how many, if any, of the above were ever actually made and sold. Most exports to Europe were categorized under domestic deignations; SNCF for example received normal AS-416s but with a heavily modified and reversed cab.
