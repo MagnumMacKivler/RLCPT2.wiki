@@ -13,7 +13,7 @@ Switchers (Incomplete)
 * SW1
 * NC/NW
 * [NW2/TR2/TR3](https://github.com/MagnumMacKivler/RLCPT2/wiki/NW2)
-* SW7/TR4
+* [SW7/TR4](https://github.com/MagnumMacKivler/RLCPT2/wiki/SW7)
 * SW8/TR6
 * SW9/TR5
 * [SW600](https://github.com/MagnumMacKivler/RLCPT2/wiki/SW600)
