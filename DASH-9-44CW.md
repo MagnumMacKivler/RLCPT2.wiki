@@ -22,7 +22,7 @@ General Info | -
 -|-
 Prime Mover | GE-7FDL16
 Horsepower | 4400 (1)
-Truck Type | GE High Adhesion (2)
+Truck Type | GE High Adhesion
 Axles | 6
 Traction Motors | 6
 Minimum Weight | 400,139 lbs
@@ -45,8 +45,8 @@ Transition Shunts | 1
 Generator Transition | Yes
 Traction Control | Electronic Traction Control
 Dynamic Braking (DB) Mode (if used) | Electrical Blowers
-DB Max Current | 920 Amps (3)
-DB Max Continuous Current | 910 Amps (3)
+DB Max Current | 920 Amps (2)
+DB Max Continuous Current | 910 Amps (2)
 Blended Braking | No
 
 ---
@@ -58,7 +58,7 @@ HEP Power Consumption | N/A
 HEP Standby/Run Mode | N/A
 Load Ramp Speed | 3 Amps/Tick ⚠
 TM Overload Protection | Yes
-Starter Mode | Manual Primer, Manual Start (4)
+Starter Mode | Manual Primer, Manual Start (3)
 Air Brake Schedule | 26-L
 Compressor CFM | 236 (Wabco [3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 1050 RPM)
 Main Reservoir Volume | 35 Cu.Ft ⚠
@@ -70,8 +70,6 @@ Main Reservoir Volume | 35 Cu.Ft ⚠
 
 (1) GE lists the 7FDL16's HP for traction at 4365 as of 2016, earlier manuals list it at 4390.
 
-(2) Could also be ordered with a Self-Steering truck, which would supposedly reduce wear on the wheels.
+(2) Ratings from an ES44DC. They both share 752AH traction motors.
 
-(3) Ratings from an ES44DC. They both share 752AH traction motors.
-
-(4) All locomotives also feature an automatic starter inside the cab.
+(3) All locomotives also feature an automatic starter inside the cab.
