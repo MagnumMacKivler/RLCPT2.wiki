@@ -5,7 +5,7 @@ do what you want im not your dad
 General Info | -
 -|-
 Prime Mover | EMD 16-710-G3 
-Horsepower | 4300
+Horsepower | 4350
 Truck Type | EMD HTC-R
 Axles | 6
 Traction Motors | 6
@@ -19,8 +19,8 @@ Top Speed | 70 MPH
 Electrical System | -
 -|-
 Generator Max Current | 5730 Amps ⚠
-Max Traction Motor (TM) Current | 755 Amps ⚠
-Max Continuous TM Current | 755 Amps ⚠
+Max Traction Motor (TM) Current | 2190 Amps 
+Max Continuous TM Current | 2190 Amps 
 Traction Motor Type | AC
 Factor of Adhesion | 40% ⚠
 Transition Mode | Automatic, no Selector
@@ -51,4 +51,5 @@ Main Reservoir Volume | 35 Cubic Feet
 ### Notes
 
 ⚠: Not Verified or Educated Guess
+
 as an aside this thing is three phase. multiplying current by 3 is not at all how it works, because it's an induction motor (current is at best tangentially related to torque here hence VVVF drives) but hey do what you want
