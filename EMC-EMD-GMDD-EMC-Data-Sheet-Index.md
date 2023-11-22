@@ -29,7 +29,7 @@ Carbody Units (Passenger)
 * EA
 * E1/E2
 * E3/E4/E5/E6
-* E7/E8/E9
+* E7/[E8](https://github.com/MagnumMacKivler/RLCPT2/wiki/E8)/E9
 * FL9
 * FP7/FP9
 
