@@ -1,5 +1,5 @@
 ![SP GP40X with elephant ears and HTB](http://espee.railfan.net/nonindex/gp40x_photos/7200e_sp-gp40x-rob_sarberenyi.jpg)
-_A builders photo of Southern Pacific GP40X #7200. Note the HTB trucks and elephant ears_
+_A builders photo of Southern Pacific GP40X #7200. Note the HTB trucks and elephant ears. Photo credit to EMD, to which this photo is a part of the Rob Sarberenyi collection._
 
 The GP40X was a **G**eneral **P**urpose **40** series (turbocharged 16 cyl 645 cu.in. engine equipped) e**_X_**perimental locomotive produced by Electro Motive division between 1977 to 1978. The GP40X was the test bed for the new 16-645F engine, which increased horsepower from the existing [GP40-2](https://github.com/MagnumMacKivler/RLCPT2/GP40-2), and was also the testing ground for other experimental EMD tech, like the HTB 4 axle high adhesion truck and Locotrol (An early version of radio controllers for unmanned distributed power units). Upon testing finishing with the experimental locomotive, the [GP50](https://github.com/MagnumMacKivler/RLCPT2/GP50)
 
