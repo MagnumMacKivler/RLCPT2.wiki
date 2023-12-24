@@ -5,7 +5,7 @@ The GP40X was a **G**eneral **P**urpose **40** series (turbocharged 16 cyl 645 c
 
 Upon ordering of these units for testing, only 23 were made: 10 for the Santa Fe, 4 for Southern Pacific, 3 for Southern Railway, and 6 for Union Pacific. UP and SPs' order featured the experimental HTB truck, while SOU and ATSFs' units had the standard Blomberg M that was popular at the time (and ended up being the standard truck for units to come after them). Southern ended up being the only purchaser of the high hood variant. 
 
-One notable feature on Southern Pacific's units was the featuring of "elephant ears"; these fins (pictured above) were to test for heat issues in the long tunnels of California by drafting colder air from the bottom of the locomotive instead of hot, exhaust filled air. These GP40Xs later removed their fins, and the SD40T-2 (a variant of the [SD40-2](https://github.com/MagnumMacKivler/RLCPT2/SD40-2) and SD45T-2 (a variant of the [SD45-2] (https://github.com/MagnumMacKivler/RLCPT2/SD45-2)) fixed these heat issues with a large intake on the bottom. 
+One notable feature on Southern Pacific's units was the featuring of "elephant ears"; these fins (pictured above) were to test for heat issues in the long tunnels of California by drafting colder air from the bottom of the locomotive instead of hot, exhaust filled air. These GP40Xs later removed their fins, and the SD40T-2 (a variant of the [SD40-2](https://github.com/MagnumMacKivler/RLCPT2/SD40-2) and SD45T-2 (a variant of the [SD45-2](https://github.com/MagnumMacKivler/RLCPT2/SD45-2)) fixed these heat issues with a large intake on the bottom. 
 
 ## PT-Specific Information
 
