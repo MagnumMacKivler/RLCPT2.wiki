@@ -26,7 +26,7 @@ Traction Motors | 8
 Minimum Weight | 519,000 lbs ⚠
 Maximum Weight | 563,000 lbs ⚠
 Model Base Speed | 65 MPH
-Top Speed | 65, 70, 76, 82, or 90 MPH (1)
+Top Speed | 65, 70, 76, 82, or 90 MPH (2)
  
 ---
  
@@ -63,8 +63,8 @@ Main Reservoir Volume | 33.8 Cubic Feet ⚠
 ---
 ###Notes:
 
-(1): The first three units were delivered as 7000 horsepower, they were later derated to 6600 horsepower and all future units were built as such.
+(1): The first three units were delivered as 7000 horsepower; these were later derated to 6600 horsepower and all future units were built as such.
 
-(2): Union Pacific DDA40X engines were geared for 90 MPH for faster trains. 
+(2): Union Pacific DDA40X engines were geared for 90 MPH for faster trains, however they likely were geared down as they entered normal freight service. 
 
 ⚠: Not verified or educated guess
