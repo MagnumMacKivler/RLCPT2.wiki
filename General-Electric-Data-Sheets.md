@@ -34,7 +34,7 @@ Dash 7 Series
 * B18-7 📄
 * [BQ23-7](https://github.com/MagnumMacKivler/RLCPT2/wiki/B23-7)
 * [B23-7](https://github.com/MagnumMacKivler/RLCPT2/wiki/B23-7)/B28-7 📄/[B30-7A](https://github.com/MagnumMacKivler/RLCPT2/wiki/B30%E2%80%907A)
-* [B30-7](https://github.com/MagnumMacKivler/RLCPT2/wiki/B30-7)/B33-7 📄/B36-7
+* [B30-7](https://github.com/MagnumMacKivler/RLCPT2/wiki/B30-7)/B33-7 📄/[B36-7](https://github.com/MagnumMacKivler/RLCPT2/wiki/b36-7)
 * C23-7 📄/C28-7 📄/[C30-7A](https://github.com/MagnumMacKivler/RLCPT2/wiki/C30-7A)
 * [C30-7](https://github.com/MagnumMacKivler/RLCPT2/wiki/C30-7)/[C33-7 📄](https://github.com/MagnumMacKivler/RLCPT2/wiki/C33-7)/[C36-7](https://github.com/MagnumMacKivler/RLCPT2/wiki/C36-7)
 
@@ -44,7 +44,7 @@ Dash 8 Series
 * Dash 8-32C (C32-8)
 * Dash 8-39B (B39-8)
 * Dash 8-39C (C39-8)
-* Dash 8-40B/Dash 8-40BW (B40-8/B40-8W)
+* [Dash 8-40B/Dash 8-40BW (B40-8/B40-8W)](https://github.com/MagnumMacKivler/RLCPT2/wiki/B40-8)
 * [Dash 8-40C/Dash 8-40CW/Dash 8-40CM (C40-8/C40-8W/C40-8M)](https://github.com/MagnumMacKivler/RLCPT2/wiki/C40-8)
 * Dash 8-44C📄/Dash 8-44CW (C44-8📄/C44-8W)
 
