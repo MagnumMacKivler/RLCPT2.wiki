@@ -59,7 +59,7 @@ TM Overload Protection | No
 Starter Mode | Manual Primer, Manual Start
 Air Brake Schedule | 26L
 Compressor CFM | 254 (WBO @ 900 RPM)
-Main Reservoir Volume | 33.8 Cubic Feet ⚠
+Main Reservoir Volume | 50.7 Cubic Feet ⚠
 ---
 ###Notes:
 
