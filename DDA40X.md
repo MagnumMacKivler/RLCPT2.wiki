@@ -6,7 +6,13 @@ The DDA40X was a dual engine locomotive exclusively made for Union Pacific by El
 
 These locomotives, made in time for the 100 year anniversary of the 1869 completion of the Transcontinental Railroad, were nicknamed "Centennials" among railfans. 
 
-47 examples were made; 34 were scrapped (some for their cabs by Morrison Knudsen passenger [GP40](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP40) rebuilds), 11 were preserved in museums, and 1 is used as a parts locomotive for one more locomotive: UP 6939, the sole operating DDA40X locomotive in the world, for Union Pacific as a part of their heritage fleet. 
+47 examples were made; 34 were scrapped (some for their cabs by Morrison Knudsen passenger [GP40](https://github.com/MagnumMacKivler/RLCPT2/wiki/GP40) rebuilds), 13 were preserved in museums (with a unit for parts actually being donated in as recent as 2024), with a noteable one in preservation being UP 6936: Union Pacific originally had this unit as a part of their Heritage Fleet for officer car specials/PR trains, and parked it around 2016 because of purported engine issues. 
+
+6936 was then donated in 2022 to the Railroading Heritage of Midwest America msueum (Known for having the UP challenger, UP 5511, and BNSF [B40-8W](https://github.com/MagnumMacKivler/RLCPT2/wiki/B40-8) 537) in a special equipment move along with the Challenger 3985 and other UP equipment out to their Silvis Illinois  (Former National Railway Equipment and Rock Island engine shops). RRHA has since gotten the engine back to operating condition as of mid 2023. 
+
+![RRHA 6936 post resto](https://railfan.com/wp-content/uploads/2023/08/rfr-unionpacific6936-wrinn-800.jpg)
+
+_A newly repaired UP 6936 runs sans UP wings outside of the Silvis shops on August 19th of 2023. Photo credit Cate Kratville-Wrinn._
 
 ## PT-Specific Information
 
