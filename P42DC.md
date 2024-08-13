@@ -1,4 +1,6 @@
-# Page is not done please do not consult this just yet as it is still under construction and needs to be peer reviewed
+![P42 in funny phase 5](https://www.hebners.net/Amtrak/amtGEN42_123_132/amt130dL.jpg)
+
+_A P42DC in as delivered Phase 5 Amtrak paint is sitting in Chicago, Illinois waiting on be assigned to a train in July of 2001. The striping of this paint scheme would later be modified to fit the bottom of the carbody. Photo credit  Marty Simane_
 
 The GE P42DC is a **P**assenger, **42**00 horsepower (before HEP), **DC**-motored locomotive used for high speed passenger service with HEP. This locomotive, along with it's [P40DC](https://github.com/MagnumMacKivler/RLCPT2/wiki/P40DC) and [P32AC-DM](https://github.com/MagnumMacKivler/RLCPT2/wiki/P32AC-DM) cousins, is a monocoque-designed single shell engine that is streamlined for passenger service throughout North America. 
 
