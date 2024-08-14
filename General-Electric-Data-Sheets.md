@@ -17,7 +17,7 @@ Passenger Cowl Units
 * [P30CH](https://github.com/MagnumMacKivler/RLCPT2/wiki/P30CH)
 * [P40DC](https://github.com/MagnumMacKivler/RLCPT2/wiki/P40DC)
 * [P32AC-DM](https://github.com/MagnumMacKivler/RLCPT2/wiki/P32AC-DM)
-* P42DC
+* [P42DC](https://github.com/MagnumMacKivler/RLCPT2/wiki/P42DC)
 
 Universal Series (U-Boats)
 * U18B
