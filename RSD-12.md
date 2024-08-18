@@ -1,3 +1,7 @@
+![RSD12 LSI](https://i.pinimg.com/736x/fa/2e/52/fa2e52fcf7d7fa7a32b1dc87f11cac9e.jpg)
+
+_Photo credit Mick Dagger_
+
 The RSD12 is a 6 axle, 1800 hp locomotive for road switching. While very similar to its [RSD-15](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-15) cousin, the RSD-12 has a 12 cylinder prime mover compared to the 15's 16 cylinder prime mover. The RSD-12 is also shorter as well compared to the RSD-15. This locomotive was a slight improvement from the previously offered [RSD-7](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-7). 
 
 Production on this locomotive ran from April 1956 to March 1963, with orders from the Chesapeake and Ohio (10), Lake Superior and Ishpeming (4), Nickel Plate (9), and the Pennsylvania Railroad (25). In addition, two Mexican railroads ordered from Alco as well: Ferrocarril del Pacifico (19), and Ferrocarriles Nacionales de Mexico (73). Finally, there was one ordered built by the Montreal Locomotive Works (MLW, the Canadian arm of ALCo) for Brazilian railway Companhia Siderúrgica Nacional (10) in 1.6m/5'3" broad gauge. In total, 171 units were built.
