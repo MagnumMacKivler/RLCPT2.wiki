@@ -1,8 +1,21 @@
+The RSD12 is a 6 axle, 1800 hp locomotive for road switching. While very similar to its [RSD-15](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-15) cousin, the RSD-12 has a 12 cylinder prime mover compared to the 15's 16 cylinder prime mover. The RSD-12 is also shorter as well compared to the RSD-15. This locomotive was a slight improvement from the previously offered [RSD-7](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-7). 
+
+Production on this locomotive ran from April 1956 to March 1963, with orders from the Chesapeake and Ohio (10), Lake Superior and Ishpeming (4), Nickel Plate (9), and the Pennsylvania Railroad (25). In addition, two Mexican railroads ordered from Alco as well: Ferrocarril del Pacifico (19), and Ferrocarriles Nacionales de Mexico (73). Finally, there was one ordered built by the Montreal Locomotive Works (MLW, the Canadian arm of ALCo) for Brazilian railway Companhia Siderúrgica Nacional (10) in 1.6m/5'3" broad gauge. In total, 171 units were built.
+
+One notable railroad order for RSD12s was from the Southern Pacific; they sent in 21 [RSD-5](https://github.com/MagnumMacKivler/RLCPT2/wiki/RSD-5) locomotives that were converted/rebuilt from the frame up with a new carbody, cab, and engine. 
+
+Like a lot of first generation power, as well as ALCo products in general once all ALCo product support started to dry up around the 1970s, units soon started to be retired around the late 70s and early 80s. Some of the Pennsylvania Railroads, along with some of their RSD-15s, were turned into Conrail's MT6 yard slug units and are still in active service with later inheritors CSX and NS. Others were scrapped either by their parent companies or by further inheritors. There are at least 4 that are (somewhat) preserved:
+
+* Nickel Plate's 329 is preserved at the Mad River & NKP Railroad Museum in Bellevue, Ohio
+* Southern Pacifics' 2954 and 2958 (ex SP 7004 and 7008 respectively) are preserved at the Southern California Railway Museum / Orange Empire Museum in Perris, CA. 
+* Paperton Junction Southern (Ex Southern Pacific 7012) is on display at the Arkansas Railroad Museum in Pine Bluff, AR. 
+* Lake Superior and Ishpeming 1804 is in a shipyard with no prime mover in Escanaba, MI. There is not really an active preservation for this unit, but it still survives in shell form at Basic Marine Inc shipyard; the owners have hung around to it, but it is unknown for how long. 
+
 ## PT-Specific Information 
 
 General Info | -
 -|-
-Prime Mover | ALCO 
+Prime Mover | ALCO 12 cyl 251B
 Horsepower | 1800
 Truck Type | Alco Trimount C
 Axles | 6
