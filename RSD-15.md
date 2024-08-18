@@ -59,7 +59,7 @@ HEP Standby/Run Mode | N/A
 Load Ramp Speed | 10 Amps/Tick
 TM Overload Protection | No
 Starter Mode | Latched Primer, Manual Start
-Air Brake Schedule | 24-RL
+Air Brake Schedule | 24-RL or 26L
 Compressor CFM | 306 (Wabco [3CDB](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 1000 RPM)
 Main Reservoir Volume | 35.2 Cubic Feet
 ---
