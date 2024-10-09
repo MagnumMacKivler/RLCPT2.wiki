@@ -1,6 +1,6 @@
 ![GO Transit F59PH](https://lh3.googleusercontent.com/proxy/gZk76yHoImbus1Fm3F4AP_g7LvA95fyHCwuL6Ij-L7o8WJWGhb78tUG9gEEcbOyX-_F1QPzufIxiB6ap5c6PBD7kja1EWieTaSP0VrlNHEozChiFn8M6Z3EyJg2jpscl7nIC5Q)
 
-A GO Transit F59PH sits in the yard for a moment at an unknown area in Toronto. Photo credit Peter McLaughlin
+_A GO Transit F59PH sits in the yard for a moment at an unknown area in Toronto. Photo credit Peter McLaughlin_
 
 The F59PH is a commuter/passenger locomotive (some would say in sucession to the [F40PH](https://github.com/MagnumMacKivler/RLCPT2/wiki/F40PH)) that is equippped with a 12 cylinder 710 engine. However, unlike the F40PH, this locomotive utilizes an external HEP generator (as far as can be seen, this HEP generator is a Caterpillar 3412)
 
