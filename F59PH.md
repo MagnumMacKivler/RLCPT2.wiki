@@ -19,10 +19,10 @@ Horsepower | 3000 HP
 Truck Type | EMD "Blomberg" M
 Axles | 4
 Traction Motors | 4
-Minimum Weight | 260,000 lbs ⚠
-Maximum Weight | 290,000 lbs ⚠
+Minimum Weight | 250,000 lbs ⚠
+Maximum Weight | 270,000 lbs ⚠
 Model Base Speed | 70 MPH
-Top Speed | 70, 76, 82 or 88 MPH
+Top Speed | 110 MPH
  
 ---
  
