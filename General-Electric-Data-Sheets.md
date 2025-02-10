@@ -1,4 +1,4 @@
-![the fourth word on the general electric wikipedia page](https://upload.wikimedia.org/wikipedia/commons/9/9a/GE_Transportation_a_Wabtec_Company.png)
+![the fourth word on the general electric wikipedia page](https://static.wikia.nocookie.net/logopedia/images/2/23/Old_GE_Transportation_Logo.png)
 
 GE Transportation was a corporation that specialized in producing heavy industrial equipment. Originally founded in 1907 as an offshoot of American General Electric, GE Transportation became a titanic mega corporation producing wind turbines, stationary generators, energy storage systems, and marine, mining, drilling, and (most important for our purposes) rail equipment. Following an under-performing quarter in 2018, shareholders of General Electric cannibalized the company and consolidated all efforts into becoming a defense contractor. GE Transportation was promptly sold to and consolidated into Wabtec, who have continued to produce GE Transportation's products virtually unchanged.
 
