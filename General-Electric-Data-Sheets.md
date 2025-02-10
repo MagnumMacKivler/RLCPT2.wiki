@@ -25,7 +25,7 @@ For the sake of clarity, I have added dates to these, since they were not all av
 * [U23B](https://github.com/MagnumMacKivler/RLCPT2/wiki/U23B)/U23C `[1968-1976]`
 * U33B/[U33C](https://github.com/MagnumMacKivler/RLCPT2/wiki/U33C) `[1968-1976]`
 * U36B/[U36C](https://github.com/MagnumMacKivler/RLCPT2/wiki/U36C) `[1968-1976]`
-* U18B/U18BT📄 `[1968-1976]`
+* U18B/U18BT📄 `[1972-1976]`
 * U50/U56📄 `[1963-1965 U50, 1966 U56]`
 * U50C `[1969-1971]`
 * U30CG `[1967]`(1)
