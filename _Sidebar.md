@@ -6,7 +6,7 @@
 * [БМЗ](https://github.com/MagnumMacKivler/RLCPT2/wiki/BMZ-Data-Sheet-Index)
 * [EMD & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/EMC-EMD-GMDD-EMC-Data-Sheet-Index)
 * [FM & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/FM-CLC-Data-Sheet-Index)
-* [General Electric](https://github.com/MagnumMacKivler/RLCPT2/wiki/General-Electric-Data-Sheets)
+* [GE & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/General-Electric-Data-Sheets)
 * [Lima-Hamilton](https://github.com/MagnumMacKivler/RLCPT2/wiki/Lima-Hamilton-Data-Sheet-Index)
 * [MK & Derivatives](https://github.com/MagnumMacKivler/RLCPT2/wiki/MK-MPI-Data-Sheet-Index)
 * [Tractive Power Co.](https://github.com/MagnumMacKivler/RLCPT2/wiki/TPC-Data-Sheet-Index)
