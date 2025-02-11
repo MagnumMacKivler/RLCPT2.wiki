@@ -1,8 +1,8 @@
-![the fourth word on the general electric wikipedia page](https://static.wikia.nocookie.net/logopedia/images/2/23/Old_GE_Transportation_Logo.png)
+![the fourth word on the general electric wikipedia page](https://3dprint.com/wp-content/uploads/2018/06/gewab.png)
 
 GE Transportation was a corporation that specialized in producing heavy industrial equipment. Originally founded in 1907 as an offshoot of American General Electric, GE Transportation became a titanic mega corporation producing wind turbines, stationary generators, energy storage systems, and marine, mining, drilling, and (most important for our purposes) rail equipment. Following an under-performing quarter in 2018, shareholders of General Electric cannibalized the company and consolidated all efforts into becoming a defense contractor. GE Transportation was promptly sold to and consolidated into Wabtec, who have continued to produce GE Transportation's products virtually unchanged.
 
-GE Transportation's first serious foray into the rail market was as a member of a cooperative [ALCO - GE - IR](https://github.com/MagnumMacKivler/RLCPT2/wiki/Alco-GE-IR-Consortium-Index) which produced the first production diesel electric locomotive in the United States; GE provided the electrical gear (vocabulary word- the traction motors, generator, and wiring) towards the project. Following the dissolution of the partnership, GE continued to work with Ingersoll-Rand until IR departed from the rail market in the mid-30's. GE then signed on to a partnership with [ALCO](https://github.com/MagnumMacKivler/RLCPT2/wiki/ALCO-MLW-BBD-Data-Sheet-Index), providing first choice electrical gear towards ALCO's diesel-electric products. GE was allowed to make locomotives of their own, but only of specific power ratings and size; GE capitalized on this by producing various critters and small industrial locomotives for customers in the US.
+GE Transportation's first serious foray into the rail market was as a member of a cooperative [ALCO - GE - IR](https://github.com/MagnumMacKivler/RLCPT2/wiki/Alco-GE-IR-Consortium-Index) consortium which produced the first production diesel electric locomotive in the United States; GE provided the electrical gear (vocabulary word- the traction motors, generator, and wiring) towards the project. Following the dissolution of the partnership, GE continued to work with Ingersoll-Rand until IR departed from the rail market in the mid-30's. GE then signed on to a partnership with [ALCO](https://github.com/MagnumMacKivler/RLCPT2/wiki/ALCO-MLW-BBD-Data-Sheet-Index), providing first choice electrical gear towards ALCO's diesel-electric products. GE was allowed to make locomotives of their own, but only of specific power ratings and size; GE capitalized on this by producing various critters and small industrial locomotives for customers in the US.
 
 A disastrous board meeting in 1952 led GE to dissolve their partnership with ALCO and strike out on their own. GE immediately set to work producing various export locomotives (these would become the foundation for the Universal series) and approached Cooper-Bessemer about engine technology, purchasing the FWL engine and refining it. Throughout the 1950's, GE produced various "export test beds" that slowly morphed into a 2400 horsepower road locomotive; in 1959 GE publically announced that they had entered the domestic rail market with the U25. From there, GE's massive capital and solid backing made them a formidable opponent to EMD, and while their early locomotives were not as successful as their competitors, they were ultimately successful in toppling EMD as the dominant locomotive maker. Beginning in the 1990's, GE held the market with an iron fist, producing the lion's share of new build locomotives for both the domestic and export markets. Today, under Wabtec, they still produce most new cars and locomotives for the domestic market.
 
@@ -19,7 +19,7 @@ These are a _lot_ harder to categorize than the others. There were many, many lo
 ### Domestic Universal: 1960-1976
 For the sake of clarity, I have added dates to these, since they were not all available concurrently.
 
-* [U25B](https://github.com/MagnumMacKivler/RLCPT2/wiki/U25B)/U25C `[1960-1965]`
+* [U25B](https://github.com/MagnumMacKivler/RLCPT2/wiki/U25B)/U25C `[1960-1965 U25B, 1963-1965 U25C]`
 * [U28B](https://github.com/MagnumMacKivler/RLCPT2/wiki/U28B)/[U28C](https://github.com/MagnumMacKivler/RLCPT2/wiki/U28C) `[1966]`
 * [U30B](https://github.com/MagnumMacKivler/RLCPT2/wiki/U30B)/[U30C](https://github.com/MagnumMacKivler/RLCPT2/wiki/U30C) `[1967-1976]`
 * [U23B](https://github.com/MagnumMacKivler/RLCPT2/wiki/U23B)/U23C `[1968-1976]`
@@ -32,7 +32,7 @@ For the sake of clarity, I have added dates to these, since they were not all av
 * [U34CH](https://github.com/MagnumMacKivler/RLCPT2/wiki/U34CH) `[1970-1973]`
 * [P30CH](https://github.com/MagnumMacKivler/RLCPT2/wiki/P30CH) `[1975]`
 
-(1) ATSF's U30CG. Electrically identical to a normal U30C of 1967 heritage, but in a _really_ wacky carbody.
+(1) ATSF's U30CG. Electrically and mechanically identical to a normal U30C of 1967 heritage, but in a _really_ wacky carbody.
 
 ### 1977 New Series and New Series 7: 1976-1983
 Does not include export only models.
