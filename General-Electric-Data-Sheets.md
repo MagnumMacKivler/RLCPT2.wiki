@@ -54,7 +54,7 @@ Does not include export only models.
 
 * B23-8📄
 * B32-8/C32-8
-* B39-8/C39-8
+* B39-8/[C39-8](https://github.com/MagnumMacKivler/RLCPT2/wiki/C39%E2%80%908)
 
 ## Dash 8: 1987-1994
 
