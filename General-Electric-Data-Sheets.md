@@ -9,12 +9,42 @@ A disastrous board meeting in 1952 led GE to dissolve their partnership with ALC
 📄 Denotes a "paper" engine: something that was designed and catalogued, but never built.
 
 ## GE/Wabtec Locomotive Models
-### Pre-1960
-These are a _lot_ harder to categorize than the others. There were many, many locomotives built during this era and most were unique; I have included the most common models here in case models are made of any in the future. This list is massively incomplete.
 
-* 44 Ton
-* 45 Ton
-* 70 Ton
+### Pre-Universal (1939-1956)
+These are a _lot_ harder to categorize than the others. There were many, many locomotives built during this era and most were unique; I have included the most common models here. This list also includes all the pre-Universal locomotives that would eventually become the foundation of the domestic Universal line. This list is incomplete.
+
+* B-B 88/88-4GE733 330 HP `[44 ton domestic locomotive. John Centercab. 2x CAT D17000.]`
+* B-B 100/100-2GE763 300 HP `[45 ton domestic locomotive. 2x Cummins HBI-600.]`
+* B-B 140/140-4GE748 600 HP `[70 ton domestic locomotive. Cooper Bessemer FWL6T at full rated HP.]`
+* C-C 140/140-6GE747 600 HP `[70 ton export locomotive. Functionally identical to the above 4 axle, but with lighter axle loading.]`
+* A1A-A1A 110/165-4GE756 985 HP `[The actual, honest to god grandfather of the entire Universal line. Cooper Bessemer FVL12T derated to 985 bhp, 900 traction.]`
+* C-B-C 240/240-8GE747 1200 HP `[Massive 3ft monster. 12-244 derated to 1200 hp.]`
+* C-C 200/200-6GE756 1400 HP `[Belgian Congo shovelnose. 12-244 derated to 1400 hp.]`
+* C-C 224/224-6GE731 1400 HP `[Uruguayan double ended shovelnose. 12-244 derated to 1400 hp.]`
+* C-C 200/200-6GE756 1320 HP `[QR 1150 class road switchers. Cooper Bessemer FVL12T rated at 1320 bhp, 1100 traction.]`
+* C-C 192/192-6GE756 1200 HP `[Follow-up order of shovelnoses for Argentinian broad gauge. 12-244 rated at 1200 for traction.]`
+* C-C 230/230-6GE731 1400 HP `[Meter gauge shovelnoses for Argentina. 12-244 rated at 1400 for traction.]`
+* B-B 110/110-4GE747 `[Little Giant! Narrow gauge endcab. Could be ordered with several variants of the CAT D397 engine.]`
+* C-C 220/220-6GE761 1600 HP `[Brazilian meter gauge road switcher. 12-244 at full rated hp.]`
+* C-2-C 158/211-6GE761 1600 HP `["The Yankee". Indonesian idler truck shovelnose. 12-244 at full rated hp.]`
+* C-C 255/255-6GE731 1600 HP `[Chilean shovelnose. Closely related to the Argentinian meter gauge shovels. 12-244 at full rated HP.]`
+* C-C 162/162-6GHM842 `[White Pass and Yukon's shovelnoses. 90 and 91 equipped with 6-251A rated at 800 hp, 92+ equipped with 6-251B rated at 900 hp.]`
+* A1A-A1A 90/134-4GE731 600 HP `[QR 1170 class. Miniature 1150's! Cooper Bessemer FWL6T at full rated hp.]`
+* C-C 182/182-6GE761 1325 HP `[This is actually two models of locomotives built for Manila Railroad; one is a derivative of the rolling laboratory, and the other is a proto-Universal. Cooper Bessemer FVBL8T at 1325 bhp, 1200 for traction.]`
+* C-C 236/236-6GE761 1600 HP `[NSW 43 Class. 12-244 at full rated hp.]`
+
+### Export Universal: 1956-1976
+This list is incomplete.
+
+* U4B
+* U6B
+* U9B
+* U9C
+* U12B
+* U12C
+* U18B
+* U18C
+* UD18
 
 ### Domestic Universal: 1960-1976
 For the sake of clarity, I have added dates to these, since they were not all available concurrently.
@@ -98,16 +128,7 @@ Does not include export only models.
 Place to put testbeds and weird oddities GE's made that don't really fit anywhere else.
 
 * Rolling Laboratory/UM20
-* UD18
 * MATE
 * C39-8CF
 * C39-9
 * BEL44C4D/FLXdrive
-
-### Export/Narrow Gauge: (various)
-This list is massively incomplete.
-
-* U18C
-* U26C
-* UM12C
-* White Pass Shovelnose
